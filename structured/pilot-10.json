@@ -1,0 +1,641 @@
+[
+  {
+    "id": "REGION-kuagen",
+    "type": "region",
+    "name_zh": "胯根",
+    "name_trad": "胯根",
+    "py": "Kua root",
+    "name_en": "Kua root · inner groin",
+    "meridian": "spleen",
+    "finding_guide": {
+      "find": "坐在椅子上，两只脚踩地，让一边膝盖往外倒。把同侧手的中指放进大腿根和小腹相连的那条折痕。让中指往深处轻轻探，摸到一条往下凹的槽。手掌盖住的这一片，差不多就是胯根。",
+      "findEn": "Sit on a chair, both feet on the floor, and let one knee fall out to the side. Lay the middle finger of the same-side hand in the crease where the thigh meets the belly. Let the middle finger feel gently deeper, into a groove that dips down. The area under your palm is roughly the kua root.",
+      "origin": "体系自己"
+    },
+    "classical_text": [
+      {
+        "src_id": "nanjing-31-xiajiao",
+        "book": "《难经·三十一难》",
+        "text": "下焦者，当膀胱上口，主分别清浊，主出而不内，以传道也。其治在脐下一寸。故名曰三焦，其府在气街。",
+        "provenance": "SRC 第 293 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "《难经》的说法：下焦「主出而不内」。后一句「其府在气街」，气街有两种解法，其中一种就在胯根这一带：",
+        "leadEn": "The Classic of Difficulties: the lower jiao \"lets out and never takes in\". The next line places the Sanjiao's seat at the qi street, which can be read two ways; one of them lies in the groin, where the kua root is:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "liver-route-jimai",
+        "book": "肝经循行（《中华传世藏书·子部·中医》所收注文）",
+        "text": "循股内之阴包、五里、阴廉，上会于足太阴之冲门、府舍，入阴毛中之急脉。",
+        "provenance": "SRC 第 281 行",
+        "flags": {
+          "zhu": true,
+          "todo": true
+        },
+        "textEn": null,
+        "lead": null,
+        "leadEn": null,
+        "note": null
+      }
+    ],
+    "source": {
+      "src": [
+        "nanjing-31-xiajiao",
+        "liver-route-jimai"
+      ]
+    },
+    "check_status": "ok",
+    "provenance": "P 第 396 行",
+    "status": "provisional",
+    "explicitly_not_claimed": {
+      "finding_guide": "这是体系自己的找法指导，不是古籍原文",
+      "classical_text": "记录的是古籍原文，以及带 flags 标记的注文、遗篇、转引条目。flags 标明每一条的性质，不把所有条目当作同等可信的经文。不主张穴位实体存在，不推导疗效。"
+    },
+    "trace": []
+  },
+  {
+    "id": "GB20",
+    "type": "point",
+    "name_zh": "风池",
+    "name_trad": "風池",
+    "py": "Fengchi",
+    "name_en": "Fengchi",
+    "meridian": "gb",
+    "finding_guide": {
+      "find": "双手十指交叉抱住后脑勺，两个拇指放在后脑勺最下沿，从中间往两边慢慢滑。大约滑到耳朵和脖子正中的一半，拇指落进一个凹窝，左右各一个。",
+      "findEn": "Interlace your fingers and cradle the back of your head, thumbs on the lower edge of the skull. Slide them slowly outwards from the middle. About halfway between the ear and the middle of the neck, each thumb drops into a hollow, one on each side.",
+      "origin": "体系自己"
+    },
+    "classical_text": [
+      {
+        "src_id": "jiayi-fengchi",
+        "book": "《针灸甲乙经》卷三·头自发际中央旁行凡五穴第六",
+        "text": "风池，在颞颥后发际陷者中，足少阳、阳维之会。……《气府论》注云：在后陷者中，按之引耳，手、足少阳脉之会。",
+        "provenance": "SRC 第 269 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "最早写出风池位置的条文。没有提任何肌肉，只说在发际的凹陷里；还给了古书里唯一的手感：按下去，感觉往耳朵里走。",
+        "leadEn": "The earliest text to locate Fengchi. It names no muscles, only a hollow at the hairline, and gives the one tactile sign in the old texts: press it and the feeling draws into the ear.",
+        "note": "这是体系自己的引语，不是古籍原文"
+      }
+    ],
+    "source": {
+      "src": [
+        "jiayi-fengchi"
+      ]
+    },
+    "check_status": "try",
+    "provenance": "P 第 422–423 行",
+    "status": "provisional",
+    "explicitly_not_claimed": {
+      "finding_guide": "这是体系自己的找法指导，不是古籍原文",
+      "classical_text": "记录的是古籍原文，以及带 flags 标记的注文、遗篇、转引条目。flags 标明每一条的性质，不把所有条目当作同等可信的经文。不主张穴位实体存在，不推导疗效。"
+    },
+    "trace": []
+  },
+  {
+    "id": "KI1",
+    "type": "point",
+    "name_zh": "涌泉",
+    "name_trad": "湧泉",
+    "py": "Yongquan",
+    "name_en": "Yongquan",
+    "meridian": "kidney",
+    "finding_guide": {
+      "find": "蜷起脚趾。找到脚底前面那块肉。摸它正后方凹下去的小窝。差不多就是涌泉。",
+      "findEn": "Curl your toes. Find the pad at the front of your sole. Feel the small hollow just behind it. That is roughly Yongquan.",
+      "origin": "体系自己"
+    },
+    "classical_text": [
+      {
+        "src_id": "lingshu-benshu-yongquan",
+        "book": "《灵枢·本输》",
+        "text": "肾出于涌泉，涌泉者，足心也。",
+        "provenance": "SRC 第 308 行",
+        "flags": null,
+        "textEn": null,
+        "lead": null,
+        "leadEn": null,
+        "note": null
+      }
+    ],
+    "source": {
+      "src": [
+        "lingshu-benshu-yongquan"
+      ]
+    },
+    "check_status": "ok",
+    "provenance": "P 第 330–331 行",
+    "status": "provisional",
+    "explicitly_not_claimed": {
+      "finding_guide": "这是体系自己的找法指导，不是古籍原文",
+      "classical_text": "记录的是古籍原文，以及带 flags 标记的注文、遗篇、转引条目。flags 标明每一条的性质，不把所有条目当作同等可信的经文。不主张穴位实体存在，不推导疗效。"
+    },
+    "trace": []
+  },
+  {
+    "id": "PC8",
+    "type": "point",
+    "name_zh": "劳宫",
+    "name_trad": "勞宮",
+    "py": "Laogong",
+    "name_en": "Laogong",
+    "meridian": "pc",
+    "finding_guide": {
+      "find": "轻轻握拳，中指尖碰到手心的地方。",
+      "findEn": "Make a loose fist: where the tip of your middle finger meets the palm.",
+      "origin": "体系自己"
+    },
+    "classical_text": [
+      {
+        "src_id": "lingshu-benshu-laogong",
+        "book": "《灵枢·本输》",
+        "text": "溜于劳宫，劳宫，掌中中指本节之内间也，为荥。",
+        "provenance": "SRC 第 314 行",
+        "flags": null,
+        "textEn": null,
+        "lead": null,
+        "leadEn": null,
+        "note": null
+      }
+    ],
+    "source": {
+      "src": [
+        "lingshu-benshu-laogong"
+      ]
+    },
+    "check_status": "ask",
+    "provenance": "P 第 385–386 行",
+    "status": "provisional",
+    "explicitly_not_claimed": {
+      "finding_guide": "这是体系自己的找法指导，不是古籍原文",
+      "classical_text": "记录的是古籍原文，以及带 flags 标记的注文、遗篇、转引条目。flags 标明每一条的性质，不把所有条目当作同等可信的经文。不主张穴位实体存在，不推导疗效。"
+    },
+    "trace": []
+  },
+  {
+    "id": "REGION-dantian",
+    "type": "region",
+    "name_zh": "丹田",
+    "name_trad": "丹田",
+    "py": "Dantian",
+    "name_en": "Lower Dantian",
+    "meridian": "ren",
+    "finding_guide": {
+      "find": "手掌横放在肚脐下面，掌心对着小腹。手掌盖住的这一片，就是下丹田。它不是一个点，是一片区域。",
+      "findEn": "Lay your palm across your belly just below the navel. The area under your hand is the lower dantian. It is an area, not a point.",
+      "origin": "体系自己"
+    },
+    "classical_text": [
+      {
+        "src_id": "huangting-wai-dantian",
+        "book": "《黄庭外景经》",
+        "text": "上有黄庭，下有关元，前有幽阙，后有命门。嘘吸庐外，出入丹田。",
+        "provenance": "SRC 第 272 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "现存较早的说法之一：呼吸出入丹田。王羲之的抄本落款永和十二年（356 年）：",
+        "leadEn": "One of the earliest surviving mentions: breath goes out and in through the dantian. A copy attributed to Wang Xizhi is dated 356 CE:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "suwen-shengqi-wuwei",
+        "book": "《素问·生气通天论》",
+        "text": "是故谨和五味，骨正筋柔，气血以流，腠理以密，如是则骨气以精。谨道如法，长有天命。",
+        "provenance": "SRC 第 282 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "《素问》把饮食和骨、筋连在一起说：",
+        "leadEn": "The Suwen ties what we eat to the bones and sinews:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "taijiquanlun-qichen",
+        "book": "《太极拳论》（通行题王宗岳作，学界对其成书与作者归属有不同意见）",
+        "text": "虚领顶劲，气沉丹田，不偏不倚，忽隐忽现。",
+        "provenance": "SRC 第 274 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "太极拳的说法：气沉丹田，和虚领顶劲一起说：",
+        "leadEn": "In tai chi, sinking the qi to the dantian goes together with lifting lightly through the crown:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "shisanshi-ge-songjing",
+        "book": "《十三势歌》（「净」，现代整理本多作「静」）",
+        "text": "刻刻留心在腰间，腹内松净气腾然。",
+        "provenance": "SRC 第 275 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "腹内要松净，不是收紧：",
+        "leadEn": "The belly stays relaxed and clear inside, not clenched:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "huangting-wai-jingqi",
+        "book": "《黄庭外景经》（「老」字，书法传本一系或作「志」；旧注多就「老」字解，以灵根为舌根）",
+        "text": "丹田之中精气微，玉池清水上生肥，灵根坚固老不衰。",
+        "provenance": "SRC 第 297 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "同一部经接着说：丹田里的精气是微细的。后面两句讲的是口中的津液：",
+        "leadEn": "The same text goes on: the essence and qi in the dantian are subtle. The next two lines turn to the saliva in the mouth:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "huangting-zhu-sancun",
+        "book": "务成子注《黄庭外景经》（《中华传世藏书·子部·道教》所收本）",
+        "text": "丹田中者，脐下三寸阴阳户，俗人以生子，道人以生身。",
+        "provenance": "SRC 第 299 行",
+        "flags": {
+          "zhu": true
+        },
+        "textEn": null,
+        "lead": "这是注，不是经文。务成子注《黄庭外景经》，把丹田定在脐下三寸：",
+        "leadEn": "This is a commentary, not the scripture itself. Wuchengzi's commentary on the Yellow Court Classic places the dantian three cun below the navel:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "lingshu-hanre-guanyuan",
+        "book": "《灵枢·寒热病》",
+        "text": "脐下三寸，关元也。",
+        "provenance": "SRC 第 273 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "医书里的位置：脐下三寸是关元：",
+        "leadEn": "The position in the medical classics: three cun below the navel is Guanyuan:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "zisheng-erchun",
+        "book": "王执中《针灸资生经》",
+        "text": "论丹田穴，当以脐下二寸为是。",
+        "provenance": "SRC 第 302 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "几寸，古人说法不一。宋代的《针灸资生经》要「纠正」成二寸，正说明当时有好几种说法：",
+        "leadEn": "The old texts disagree on the distance. The Song-dynasty Zhenjiu Zisheng Jing insists on two cun, which shows that several answers were in circulation:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "nanjing-66-dongqi",
+        "book": "《难经·六十六难》",
+        "text": "脐下肾间动气者，人之生命也，十二经之根本也，故名曰原。",
+        "provenance": "SRC 第 271 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "《难经》不用「丹田」这个词，它把脐下这个地方叫作「原」：",
+        "leadEn": "The Classic of Difficulties never uses the word dantian; it calls this place the source:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "lingshu-yingwei-sanjiao",
+        "book": "《灵枢·营卫生会》",
+        "text": "上焦如雾，中焦如沤，下焦如渎。",
+        "provenance": "SRC 第 298 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "三焦的三个样子：雾、沤、渎：",
+        "leadEn": "Three images of the Sanjiao: mist, steeping, and a drainage ditch:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "wanbing-huichun",
+        "book": "龚廷贤《万病回春》（见《中华传世藏书》所收本）",
+        "text": "气海穴在脐下一寸五分，丹田在脐下二寸，关元在脐下三寸。",
+        "provenance": "SRC 第 303 行",
+        "flags": {
+          "todo": true
+        },
+        "textEn": null,
+        "lead": null,
+        "leadEn": null,
+        "note": null
+      },
+      {
+        "src_id": "suwen-benbing-shang",
+        "book": "《素问·本病论》（遗篇）",
+        "text": "神失守位，即神游上丹田，在帝太一帝君泥丸宫下。",
+        "provenance": "SRC 第 304 行",
+        "flags": {
+          "todo": true,
+          "flag": "遗篇，非《内经》本文"
+        },
+        "textEn": null,
+        "lead": null,
+        "leadEn": null,
+        "note": null
+      }
+    ],
+    "source": {
+      "src": [
+        "huangting-wai-dantian",
+        "suwen-shengqi-wuwei",
+        "taijiquanlun-qichen",
+        "shisanshi-ge-songjing",
+        "huangting-wai-jingqi",
+        "huangting-zhu-sancun",
+        "lingshu-hanre-guanyuan",
+        "zisheng-erchun",
+        "nanjing-66-dongqi",
+        "lingshu-yingwei-sanjiao",
+        "wanbing-huichun",
+        "suwen-benbing-shang"
+      ]
+    },
+    "check_status": "ok",
+    "provenance": "P 第 363–382 行",
+    "status": "provisional",
+    "explicitly_not_claimed": {
+      "finding_guide": "这是体系自己的找法指导，不是古籍原文",
+      "classical_text": "记录的是古籍原文，以及带 flags 标记的注文、遗篇、转引条目。flags 标明每一条的性质，不把所有条目当作同等可信的经文。不主张穴位实体存在，不推导疗效。"
+    },
+    "trace": []
+  },
+  {
+    "id": "GB30",
+    "type": "point",
+    "name_zh": "环跳",
+    "name_trad": "環跳",
+    "py": "Huantiao",
+    "name_en": "Huantiao",
+    "meridian": "gb",
+    "finding_guide": {
+      "find": "侧躺，上面那条腿弯起来。摸到屁股外侧最鼓的那块骨头。从它最鼓的那一点，往尾骨的方向滑。指头会掉进一个深窝。差不多就是环跳。",
+      "findEn": "Lie on your side, top knee bent. Find the bone that sticks out most on the outside of your hip. From its highest point, slide towards your tailbone. Feel your finger drop into a deep hollow. That is roughly Huantiao.",
+      "origin": "体系自己"
+    },
+    "classical_text": [
+      {
+        "src_id": "jiayi-huantiao",
+        "book": "《针灸甲乙经》卷三",
+        "text": "环跳，在髀枢中，侧卧伸下足屈上足取之，足少阳脉气所发。",
+        "provenance": "SRC 第 279 行",
+        "flags": {
+          "todo": true,
+          "flag": "版本页码待核"
+        },
+        "textEn": null,
+        "lead": "《甲乙经》说环跳就在髀枢中，在大腿外侧，不是前面的胯根：",
+        "leadEn": "The Jiayi jing places Huantiao within the bi shu, on the outside of the thigh, not at the kua root in front:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "lingshu-gudu-bishu",
+        "book": "《灵枢·骨度》",
+        "text": "季胁以下至髀枢，长六寸，髀枢以下至膝中，长一尺九寸。",
+        "provenance": "SRC 第 278 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "《灵枢》量身体侧面，量到「髀枢」：",
+        "leadEn": "The Lingshu measures down the side of the body to the bi shu, the hip pivot:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      }
+    ],
+    "source": {
+      "src": [
+        "jiayi-huantiao",
+        "lingshu-gudu-bishu"
+      ]
+    },
+    "check_status": "ok",
+    "provenance": "P 第 341–342 行",
+    "status": "provisional",
+    "explicitly_not_claimed": {
+      "finding_guide": "这是体系自己的找法指导，不是古籍原文",
+      "classical_text": "记录的是古籍原文，以及带 flags 标记的注文、遗篇、转引条目。flags 标明每一条的性质，不把所有条目当作同等可信的经文。不主张穴位实体存在，不推导疗效。"
+    },
+    "trace": []
+  },
+  {
+    "id": "REGION-shangjiao",
+    "type": "region",
+    "name_zh": "上焦",
+    "name_trad": "上焦",
+    "py": "Shangjiao",
+    "name_en": "Upper jiao",
+    "meridian": "sjfu",
+    "finding_guide": {
+      "find": "手掌平放在胸骨上，两乳之间。手掌盖住的胸腔这一片，就是上焦。",
+      "findEn": "Lay your palm flat on your breastbone, between the breasts. The chest under your hand is the upper jiao.",
+      "origin": "体系自己"
+    },
+    "classical_text": [
+      {
+        "src_id": "lingshu-yingwei-shang",
+        "book": "《灵枢·营卫生会》",
+        "text": "上焦出于胃上口，并咽以上，贯膈而布胸中。",
+        "provenance": "SRC 第 288 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "上焦的位置：穿过膈，布满胸中：",
+        "leadEn": "Where the upper jiao lies: through the diaphragm and across the chest:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "lingshu-yingwei-wushidu",
+        "book": "《灵枢·营卫生会》",
+        "text": "常与营俱行于阳二十五度，行于阴亦二十五度，一周也。故五十度而复大会于手太阴矣。",
+        "provenance": "SRC 第 289 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "上焦的气和营气一起走，一天一夜五十周：它是一个过程，不只是一片地方：",
+        "leadEn": "The qi of the upper jiao travels with the nutritive qi, fifty circuits in a day and a night: a process, not just a place:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "lingshu-jueqi-shangjiao",
+        "book": "《灵枢·决气》",
+        "text": "上焦开发，宣五谷味，熏肤、充身、泽毛，若雾露之溉，是谓气。",
+        "provenance": "SRC 第 290 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "上焦像雾露一样散开：",
+        "leadEn": "The upper jiao spreads like mist and dew:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "lingshu-yingwei-sanjiao",
+        "book": "《灵枢·营卫生会》",
+        "text": "上焦如雾，中焦如沤，下焦如渎。",
+        "provenance": "SRC 第 298 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "三焦的三个样子：雾、沤、渎：",
+        "leadEn": "Three images of the Sanjiao: mist, steeping, and a drainage ditch:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "suwen-linglan-sanjiao",
+        "book": "《素问·灵兰秘典论》",
+        "text": "三焦者，决渎之官，水道出焉。",
+        "provenance": "SRC 第 283 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "三焦是通水道的官：",
+        "leadEn": "The Sanjiao is the official who keeps the waterways open:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "lingshu-benshu-gufu",
+        "book": "《灵枢·本输》",
+        "text": "三焦者，中渎之腑也，水道出焉，属膀胱，是孤之腑也。",
+        "provenance": "SRC 第 284 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "「孤之腑」：三焦没有配对的脏：",
+        "leadEn": "The \"solitary fu\": the Sanjiao has no zang organ to pair with:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "lingshu-wulong-sanjiao",
+        "book": "《灵枢·五癃津液别》",
+        "text": "三焦出气，以温肌肉，充皮肤，为其津。",
+        "provenance": "SRC 第 285 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "三焦的气一直到肌肉和皮肤。读到这句，我想到的是：这正是体式碰得到的地方：",
+        "leadEn": "The qi of the Sanjiao reaches the muscles and skin. Reading this, I think of where practice can meet it:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      },
+      {
+        "src_id": "lingshu-benzang-couli",
+        "book": "《灵枢·本藏》",
+        "text": "肾合三焦膀胱，三焦膀胱者，腠理毫毛其应。",
+        "provenance": "SRC 第 287 行",
+        "flags": null,
+        "textEn": null,
+        "lead": "这一条讲三焦整体，不是哪一焦：三焦和膀胱，在体表对应腠理毫毛：",
+        "leadEn": "This line is about the Sanjiao as a whole, not any one jiao: the Sanjiao and bladder show on the surface, in the skin and fine hair:",
+        "note": "这是体系自己的引语，不是古籍原文"
+      }
+    ],
+    "source": {
+      "src": [
+        "lingshu-yingwei-shang",
+        "lingshu-yingwei-wushidu",
+        "lingshu-jueqi-shangjiao",
+        "lingshu-yingwei-sanjiao",
+        "suwen-linglan-sanjiao",
+        "lingshu-benshu-gufu",
+        "lingshu-wulong-sanjiao",
+        "lingshu-benzang-couli"
+      ]
+    },
+    "check_status": "ok",
+    "provenance": "P 第 393 行",
+    "status": "provisional",
+    "explicitly_not_claimed": {
+      "finding_guide": "这是体系自己的找法指导，不是古籍原文",
+      "classical_text": "记录的是古籍原文，以及带 flags 标记的注文、遗篇、转引条目。flags 标明每一条的性质，不把所有条目当作同等可信的经文。不主张穴位实体存在，不推导疗效。"
+    },
+    "trace": []
+  },
+  {
+    "id": "KI3",
+    "type": "point",
+    "name_zh": "太溪",
+    "name_trad": "太溪",
+    "py": "Taixi",
+    "name_en": "Taixi",
+    "meridian": "kidney",
+    "finding_guide": {
+      "find": "找到脚踝内侧凸出来的那块骨头。从它往脚后跟的方向滑。碰到那根粗筋之前，指头会掉进一个小窝。差不多就是太溪。",
+      "findEn": "Find the bone that sticks out on the inside of your ankle. Slide from it towards your heel. Feel your finger drop into the small hollow before the thick cord. That is roughly Taixi.",
+      "origin": "体系自己"
+    },
+    "classical_text": [
+      {
+        "src_id": "lingshu-benshu-taixi",
+        "book": "《灵枢·本输》",
+        "text": "注于太溪，太溪，内踝之后，跟骨之上，陷中者也。",
+        "provenance": "SRC 第 309 行",
+        "flags": null,
+        "textEn": null,
+        "lead": null,
+        "leadEn": null,
+        "note": null
+      }
+    ],
+    "source": {
+      "src": [
+        "lingshu-benshu-taixi"
+      ]
+    },
+    "check_status": "try",
+    "provenance": "P 第 332–333 行",
+    "status": "provisional",
+    "explicitly_not_claimed": {
+      "finding_guide": "这是体系自己的找法指导，不是古籍原文",
+      "classical_text": "记录的是古籍原文，以及带 flags 标记的注文、遗篇、转引条目。flags 标明每一条的性质，不把所有条目当作同等可信的经文。不主张穴位实体存在，不推导疗效。"
+    },
+    "trace": []
+  },
+  {
+    "id": "SP21",
+    "type": "point",
+    "name_zh": "大包",
+    "name_trad": "大包",
+    "py": "Dabao",
+    "name_en": "Dabao",
+    "meridian": "spleen",
+    "finding_guide": {
+      "find": "坐着，左手臂举过头顶。右手手掌横放，手指并拢，食指一边贴着左腋窝正中。往下量两个手掌宽。用中指指肚在那里摸，会摸到两根骨头之间的一道软缝，就是这一片。",
+      "findEn": "Sit and raise your left arm over your head. Lay your right hand flat and sideways, fingers together, index-finger edge against the middle of your left armpit. Measure down two hand-widths. Feel there with the pad of your middle finger: a soft groove between two ribs. That is the place.",
+      "origin": "体系自己"
+    },
+    "classical_text": [
+      {
+        "src_id": "lingshu-jingmai-dabao",
+        "book": "《灵枢·经脉》",
+        "text": "脾之大络，名曰大包，出渊腋下三寸，布胸胁。",
+        "provenance": "SRC 第 313 行",
+        "flags": null,
+        "textEn": null,
+        "lead": null,
+        "leadEn": null,
+        "note": null
+      }
+    ],
+    "source": {
+      "src": [
+        "lingshu-jingmai-dabao"
+      ]
+    },
+    "check_status": "ok",
+    "provenance": "P 第 383–384 行",
+    "status": "provisional",
+    "explicitly_not_claimed": {
+      "finding_guide": "这是体系自己的找法指导，不是古籍原文",
+      "classical_text": "记录的是古籍原文，以及带 flags 标记的注文、遗篇、转引条目。flags 标明每一条的性质，不把所有条目当作同等可信的经文。不主张穴位实体存在，不推导疗效。"
+    },
+    "trace": []
+  },
+  {
+    "id": "REGION-xiongqiang",
+    "type": "region",
+    "name_zh": "胸腔",
+    "name_trad": "胸腔",
+    "py": "Thoracic cavity",
+    "name_en": "Thoracic cavity",
+    "meridian": "ren",
+    "finding_guide": {
+      "find": "手掌平放在胸骨上。掌心对着的里面，肋骨围起来的这一片，就是胸腔。",
+      "findEn": "Lay your palm flat on your breastbone. Inside, behind it, the space your ribs wrap around is the thoracic cavity.",
+      "origin": "体系自己"
+    },
+    "classical_text": null,
+    "source": {
+      "src": null
+    },
+    "check_status": "try",
+    "provenance": "P 第 412 行",
+    "status": "provisional",
+    "explicitly_not_claimed": {
+      "finding_guide": "这是体系自己的找法指导，不是古籍原文",
+      "classical_text": "记录的是古籍原文，以及带 flags 标记的注文、遗篇、转引条目。flags 标明每一条的性质，不把所有条目当作同等可信的经文。不主张穴位实体存在，不推导疗效。"
+    },
+    "trace": []
+  }
+]
