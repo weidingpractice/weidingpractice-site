@@ -221,6 +221,53 @@
             "evidence": "本人当时的身体感受"
           }
         ]
+      },
+      {
+        "trace_id": "T-2026-12-04-002",
+        "schema_version": "trace/0.1",
+        "acupoint_id": "PC8",
+        "date": "2026-12-04",
+        "kind": "body_record",
+        "source": "peer",
+        "actor": {
+          "who": "D82PSF"
+        },
+        "context": {
+          "posture": null,
+          "side": null,
+          "method": null,
+          "duration": null,
+          "attention": null
+        },
+        "steps": null,
+        "observation": {
+          "what": "有点感觉",
+          "where": null,
+          "how_observed": "同伴的回复（原话只有这一句）"
+        },
+        "outcome_type": null,
+        "evidence_level": "体感",
+        "confidence": {
+          "value": null,
+          "raises_if": "同伴补充当时的做法与感受，且与 T-2026-12-04-001 条件一致",
+          "lowers_if": "补充后发现条件不同，或感受另有所指"
+        },
+        "status": "provisional",
+        "conflict": false,
+        "resolution": null,
+        "linked_to": [
+          "T-2026-12-04-001"
+        ],
+        "how_to_challenge": "同伴或他人补充当时的做法与感受，作为新痕迹 linked_to 本条或 T-2026-12-04-001",
+        "explicitly_not_claimed": "单次回复记录。未说明是否照 T-2026-12-04-001 的 steps 做；不主张穴位实体存在，不推导疗效",
+        "revision_history": [
+          {
+            "date": "2026-12-04",
+            "by": "D82PSF",
+            "change": "创建",
+            "evidence": "同伴回复「有点感觉」"
+          }
+        ]
       }
     ]
   },
