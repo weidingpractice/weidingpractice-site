@@ -172,7 +172,57 @@
       "finding_guide": "这是体系自己的找法指导，不是古籍原文",
       "classical_text": "记录的是古籍原文，以及带 flags 标记的注文、遗篇、转引条目。flags 标明每一条的性质，不把所有条目当作同等可信的经文。不主张穴位实体存在，不推导疗效。"
     },
-    "trace": []
+    "trace": [
+      {
+        "trace_id": "T-2026-12-04-001",
+        "schema_version": "trace/0.1",
+        "acupoint_id": "PC8",
+        "date": "2026-12-04",
+        "kind": "body_record",
+        "actor": {
+          "who": "FRQHW3"
+        },
+        "context": {
+          "posture": "坐姿",
+          "side": "右手",
+          "method": "右手轻握拳，用中指指尖按在中指尖碰到掌心的那一点",
+          "duration": "30 秒",
+          "attention": null
+        },
+        "steps": [
+          "坐着。",
+          "右手轻轻握拳。",
+          "找到中指指尖碰到掌心的那一点。",
+          "用右手中指指尖按住这一点，按 30 秒。"
+        ],
+        "observation": {
+          "what": "掌心内侧酸胀",
+          "where": "偏拇指侧一点",
+          "how_observed": "按的人自己的感受"
+        },
+        "outcome_type": "found",
+        "evidence_level": "体感",
+        "confidence": {
+          "value": null,
+          "raises_if": "同条件下本人或他人再次出现同样感受",
+          "lowers_if": "同条件下照做没有出现这种感受"
+        },
+        "status": "provisional",
+        "conflict": false,
+        "resolution": null,
+        "linked_to": [],
+        "how_to_challenge": "照 steps 做一遍，留下一条同条件痕迹，linked_to 指向本条；结果不同时本条 conflict 改为 true",
+        "explicitly_not_claimed": "单次自身感受记录。不主张穴位实体存在，不主张按这里会有任何作用，不推导疗效",
+        "revision_history": [
+          {
+            "date": "2026-12-04",
+            "by": "FRQHW3",
+            "change": "创建",
+            "evidence": "本人当时的身体感受"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "REGION-dantian",
