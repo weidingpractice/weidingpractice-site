@@ -179,6 +179,7 @@
         "acupoint_id": "PC8",
         "date": "2026-12-04",
         "kind": "body_record",
+        "source": "self",
         "actor": {
           "who": "FRQHW3"
         },
@@ -219,6 +220,12 @@
             "by": "FRQHW3",
             "change": "创建",
             "evidence": "本人当时的身体感受"
+          },
+          {
+            "date": "2026-12-04",
+            "by": "FRQHW3",
+            "change": "补 source: self",
+            "evidence": "与第二条（source: peer）对齐"
           }
         ]
       },
@@ -266,6 +273,53 @@
             "by": "D82PSF",
             "change": "创建",
             "evidence": "同伴回复「有点感觉」"
+          }
+        ]
+      },
+      {
+        "trace_id": "T-2026-12-04-003",
+        "schema_version": "trace/0.1",
+        "acupoint_id": "PC8",
+        "date": "2026-12-04",
+        "kind": "body_record",
+        "source": "peer",
+        "actor": {
+          "who": "D82PSF"
+        },
+        "context": {
+          "posture": null,
+          "side": null,
+          "method": null,
+          "duration": null,
+          "attention": null
+        },
+        "steps": null,
+        "observation": {
+          "what": "感觉吸气的时候可以到右肩的前侧，然后绕着右边肩胛骨，走了一圈，又回到了掌心",
+          "where": "右肩前侧 → 绕右侧肩胛骨一圈 → 掌心",
+          "how_observed": "同伴的回复，owner 转述"
+        },
+        "outcome_type": null,
+        "evidence_level": "体感",
+        "confidence": {
+          "value": null,
+          "raises_if": "同伴补充当时的做法，且与 T-2026-12-04-001 条件一致",
+          "lowers_if": "补充后发现条件不同"
+        },
+        "status": "provisional",
+        "conflict": false,
+        "resolution": null,
+        "linked_to": [
+          "T-2026-12-04-002"
+        ],
+        "how_to_challenge": "同条件下照做，留下新痕迹 linked_to 本条",
+        "explicitly_not_claimed": "单次感受记录，是同伴对 T-2026-12-04-002「有点感觉」的补充。未说明做法是否与 T-2026-12-04-001 相同；不主张经络或气的路线实体存在，不推导疗效",
+        "revision_history": [
+          {
+            "date": "2026-12-04",
+            "by": "D82PSF",
+            "change": "创建",
+            "evidence": "同伴补充的原话"
           }
         ]
       }
