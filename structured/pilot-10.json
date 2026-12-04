@@ -175,7 +175,14 @@
     "trace": [
       {
         "trace_id": "T-2026-12-04-001",
-        "schema_version": "trace/0.1",
+        "schema_version": "trace/0.2",
+        "deprecated_fields": [
+          {
+            "field": "outcome_type",
+            "since": "trace/0.2",
+            "note": "不再给痕迹分类（找到／没找到／偏了等）。原话写在 observation.what，必填；在哪里感觉到写在 observation.where，可选。"
+          }
+        ],
         "acupoint_id": "PC8",
         "date": "2026-12-04",
         "kind": "body_record",
@@ -198,7 +205,6 @@
           "where": "偏拇指侧一点",
           "how_observed": "按的人自己的感受"
         },
-        "outcome_type": "found",
         "evidence_level": "体感",
         "conflict": false,
         "resolution": null,
@@ -220,12 +226,24 @@
             "date": "2026-12-04",
             "change": "去掉留痕者代号、状态与置信度三个字段；linked_to 写明关系",
             "evidence": "owner 定：痕迹是记录，不是判断，不记录谁留的"
+          },
+          {
+            "date": "2026-12-04",
+            "change": "去掉 outcome_type，列入 deprecated_fields；schema_version 升为 trace/0.2",
+            "evidence": "owner 定（G2）：以原话为主，不让人分类，也不由系统分类"
           }
         ]
       },
       {
         "trace_id": "T-2026-12-04-002",
-        "schema_version": "trace/0.1",
+        "schema_version": "trace/0.2",
+        "deprecated_fields": [
+          {
+            "field": "outcome_type",
+            "since": "trace/0.2",
+            "note": "不再给痕迹分类（找到／没找到／偏了等）。原话写在 observation.what，必填；在哪里感觉到写在 observation.where，可选。"
+          }
+        ],
         "acupoint_id": "PC8",
         "date": "2026-12-04",
         "kind": "body_record",
@@ -243,7 +261,6 @@
           "where": null,
           "how_observed": "同伴的回复（原话只有这一句）"
         },
-        "outcome_type": null,
         "evidence_level": "体感",
         "conflict": false,
         "resolution": null,
@@ -265,12 +282,24 @@
             "date": "2026-12-04",
             "change": "去掉留痕者代号、状态与置信度三个字段；linked_to 写明关系",
             "evidence": "owner 定：痕迹是记录，不是判断，不记录谁留的"
+          },
+          {
+            "date": "2026-12-04",
+            "change": "去掉 outcome_type，列入 deprecated_fields；schema_version 升为 trace/0.2",
+            "evidence": "owner 定（G2）：以原话为主，不让人分类，也不由系统分类"
           }
         ]
       },
       {
         "trace_id": "T-2026-12-04-003",
-        "schema_version": "trace/0.1",
+        "schema_version": "trace/0.2",
+        "deprecated_fields": [
+          {
+            "field": "outcome_type",
+            "since": "trace/0.2",
+            "note": "不再给痕迹分类（找到／没找到／偏了等）。原话写在 observation.what，必填；在哪里感觉到写在 observation.where，可选。"
+          }
+        ],
         "acupoint_id": "PC8",
         "date": "2026-12-04",
         "kind": "body_record",
@@ -288,7 +317,6 @@
           "where": "右肩前侧 → 绕右侧肩胛骨一圈 → 掌心",
           "how_observed": "同伴的回复，owner 转述"
         },
-        "outcome_type": null,
         "evidence_level": "体感",
         "conflict": false,
         "resolution": null,
@@ -310,6 +338,11 @@
             "date": "2026-12-04",
             "change": "去掉留痕者代号、状态与置信度三个字段；linked_to 写明关系",
             "evidence": "owner 定：痕迹是记录，不是判断，不记录谁留的"
+          },
+          {
+            "date": "2026-12-04",
+            "change": "去掉 outcome_type，列入 deprecated_fields；schema_version 升为 trace/0.2",
+            "evidence": "owner 定（G2）：以原话为主，不让人分类，也不由系统分类"
           }
         ]
       }
