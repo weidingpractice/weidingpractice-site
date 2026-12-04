@@ -1,51 +1,45 @@
 <!doctype html><html lang="zh-Hans" data-ticks="https://yishen-ticks.weidingpractice.workers.dev"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>劳宫 · 留一条痕迹 · 以身观身</title><meta name="robots" content="noindex"><link rel="stylesheet" href="style.css?v=e705bb79"><link rel="stylesheet" href="notes.css?v=13e514d4">
 <style>
-.lh{max-width:36rem;margin:0 auto;padding:0 1rem 3rem}
-.lh h1{font-weight:400;margin:1.2rem 0 .2rem}
-.lh .find{font-size:1.25rem;line-height:1.7;margin:.6rem 0 1.4rem}
-.lh .ask{border-left:3px solid #c9b98f;padding:.4rem .8rem;margin:0 0 1.2rem;background:#faf7ef}
-.lh label{display:block;margin:.9rem 0 .3rem}
-.lh textarea,.lh input[type=text]{width:100%;box-sizing:border-box;font:inherit;padding:.55rem .6rem;border:1px solid #bbb;border-radius:6px;background:#fff}
-.lh textarea{min-height:7rem;line-height:1.6}
-.lh details{margin:1rem 0}
-.lh summary{cursor:pointer;color:#555}
-.lh .consent{display:flex;gap:.5rem;align-items:flex-start;margin:1.2rem 0;font-size:.95rem;line-height:1.55}
-.lh .consent input{margin-top:.3rem}
-.lh button{font:inherit;padding:.6rem 1.2rem;border-radius:6px;border:1px solid #333;background:#333;color:#fff;cursor:pointer}
-.lh button[disabled]{opacity:.5;cursor:default}
-.lh button.light{background:#fff;color:#333;padding:.35rem .8rem;font-size:.9rem}
-.lh .msg{margin:.8rem 0;color:#8a4b2a}
-.lh .trace{border-top:1px solid #ddd;padding:1rem 0}
-.lh .trace .w{font-size:1.1rem;line-height:1.7;white-space:pre-wrap}
-.lh .trace .meta{color:#666;font-size:.88rem;margin:.35rem 0 .5rem;line-height:1.5}
-.lh .trace .acts{display:flex;gap:.5rem;flex-wrap:wrap}
-.lh .small{color:#666;font-size:.9rem;line-height:1.6}
+.lh{max-width:34rem;margin:0 auto;padding:0 1.1rem 4rem}
+.lh h1{font-weight:400;margin:1.4rem 0 .4rem;letter-spacing:.05em}
+.lh .bridge{color:#555;line-height:1.8;margin:0 0 2rem}
+.lh textarea,.lh input[type=text]{width:100%;box-sizing:border-box;font:inherit;padding:.6rem .7rem;border:1px solid #ccc;border-radius:6px;background:#fffdf8}
+.lh textarea{min-height:6.5rem;line-height:1.7}
+.lh .quiet{color:#888;font-size:.85rem;line-height:1.6;margin:.5rem 0 1rem}
+.lh details{margin:.2rem 0 1rem}.lh summary{cursor:pointer;color:#888;font-size:.9rem}
+.lh details label{display:block;margin:.7rem 0 .25rem;color:#666;font-size:.9rem}
+.lh button{font:inherit;padding:.5rem 1.3rem;border-radius:6px;border:1px solid #444;background:#444;color:#fff;cursor:pointer}
+.lh button[disabled]{opacity:.4;cursor:default}
+.lh .msg{color:#8a4b2a;margin:.6rem 0}
+.lh .stele{margin:2.2rem 0 2.6rem;padding:1.4rem 1.2rem;border-top:1px solid #d9d2c0;border-bottom:1px solid #d9d2c0;font-family:"Yishen Serif SC",serif;font-size:1.2rem;line-height:2;letter-spacing:.06em;text-align:center;color:#3d372b}
+.lh .tr{padding:1.1rem 0;border-top:1px solid #eee;cursor:pointer}
+.lh .tr .w{font-size:1.08rem;line-height:1.8;white-space:pre-wrap}
+.lh .tr .where{color:#888;font-size:.85rem;margin-top:.25rem}
+.lh .tr .kids{margin:.6rem 0 0 1.1rem;padding-left:.9rem;border-left:1px solid #e4ddcc}
+.lh .tr .kids .tr{border-top:none;padding:.6rem 0}
+.lh .walk{margin:.8rem 0 0;cursor:default}
+.lh .walk p{color:#888;font-size:.88rem;margin:0 0 .4rem}
+.lh .walk button{margin-top:.5rem}
 </style></head><body><div class="wrap"><nav class="top" aria-label="主导航"><a class="brand" href="index.html"><span>以身观身</span><small lang="en">Seeing Through One Body</small></a><span class="links"><a href="index.html"><span>林子</span><small lang="en">Forest</small></a><a href="sources.html"><span>原文</span><small lang="en">Sources</small></a><a href="checks.html"><span>核查</span><small lang="en">Checks</small></a><a href="glossary.html"><span>词汇</span><small lang="en">Glossary</small></a><a href="journal.html"><span>手记</span><small lang="en">Journal</small></a><a href="gallery.html"><span>画廊</span><small lang="en">Galleries</small></a></span></nav>
 <main class="lh">
 <h1>劳宫</h1>
-<p class="find" id="find">轻轻握拳，中指尖碰到手心的地方。</p>
-
-<div class="ask" id="ask" hidden></div>
+<p class="bridge" id="find">轻轻握拳，中指尖碰到手心的地方。</p>
 
 <section id="leave">
-<p class="small">先按。按完，用你自己的话写下身体里发生了什么。没感觉、说不清、没做成，也照实写。写完才会看到别人留下的。</p>
-<label for="what">发生了什么（必填）</label>
-<textarea id="what" maxlength="1000" placeholder="用你自己的话"></textarea>
-<details><summary>还想多写一点（都可以不填）</summary>
+<textarea id="what" maxlength="1000" placeholder="按了以后，身体里发生了什么"></textarea>
+<p class="quiet">没感觉、说不清，也是一句。留下的话没有名字，和林子里别的话放在一起，谁都能读到。</p>
+<details><summary>还想多说一点</summary>
 <label for="where">在哪里感觉到</label><input type="text" id="where" maxlength="200">
-<label for="posture">姿势</label><input type="text" id="posture" maxlength="100" placeholder="比如：坐着、站着、在某个体式里">
-<label for="side">哪只手</label><input type="text" id="side" maxlength="50">
+<label for="posture">当时的姿势</label><input type="text" id="posture" maxlength="100">
 <label for="method">怎么按的</label><input type="text" id="method" maxlength="300">
-<label for="duration">按了多久</label><input type="text" id="duration" maxlength="100">
+<label for="duration">多久</label><input type="text" id="duration" maxlength="100">
 </details>
-<div class="consent"><input type="checkbox" id="consent"><label for="consent" style="margin:0">我知道：我写的话会原样公开在这个网站上，不写名字；任何人和机器都能读到，也可能被用来训练 AI。</label></div>
 <button id="send" disabled>留下</button>
 <p class="msg" id="msg" hidden></p>
 </section>
 
 <section id="after" hidden>
-<p>留下了。</p>
-<p class="small">下面是这里所有的痕迹，没有先后高低。想请一个人照着试，复制那一条的链接发给他。</p>
+<div class="stele" id="stele"></div>
 <div id="list"></div>
 </section>
 </main>
@@ -55,10 +49,19 @@
 (function(){
   var API=document.documentElement.getAttribute('data-ticks'), POINT='PC8';
   var $=function(id){return document.getElementById(id)};
-  var params=new URLSearchParams(location.search), RT=params.get('r');
-  if(RT&&!/^T-\d{4}-\d{2}-\d{2}-[a-z0-9]{3,6}$/.test(RT))RT=null;
+  // 石碑：练完读一段。四库本《老子道德經》王弼注，原字照录，标点为整理者所加。同一天谁来都是同一段。
+  var STELE=[
+    '故有無相生，難易相成，長短相較，高下相傾，音聲相和，前後相隨。',
+    '功遂身退，天之道。',
+    '三十輻共一轂，當其無，有車之用。',
+    '孰能濁以靜之徐清？孰能安以久動之徐生？',
+    '致虛極，守靜篤。萬物並作，吾以觀復。夫物芸芸，各復歸其根。歸根曰靜，是謂復命。',
+    '周行而不殆。',
+    '上德不德，是以有德；下德不失德，是以無德。',
+    '為學日益，為道日損。損之又損，以至於無為。無為而無不為。'
+  ];
+  var day=Math.floor((Date.now()-new Date().getTimezoneOffset()*60000)/86400000);
   var pilot=[], live=[];
-  function all(){return pilot.concat(live)}
   function load(){
     var a=fetch('structured/pilot-10.json').then(function(r){return r.json()}).then(function(d){
       var o=d.filter(function(x){return x.id===POINT})[0]||{};
@@ -67,48 +70,54 @@
     var b=fetch(API+'/traces?point='+POINT).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){live=d}).catch(function(){});
     return Promise.all([a,b]);
   }
-  function ctxLine(t){var c=t.context||{},p=[];
-    if(c.posture)p.push(c.posture);if(c.side)p.push(c.side);if(c.method)p.push(c.method);if(c.duration)p.push(c.duration);
-    return p.join(' · ');}
-  // someone sent you a trace: show how they did it, not what they felt
-  function showAsk(){
-    if(!RT)return;var t=all().filter(function(x){return x.trace_id===RT})[0];if(!t)return;
-    var box=$('ask');box.hidden=false;
-    var how=(t.steps&&t.steps.length)?t.steps.join(' '):ctxLine(t);
-    box.textContent='有人请你照着试一次。'+(how?'他是这样做的：'+how:'他没写怎么做的，按你自己的方式。')+' 他感觉到什么，你留下自己的之后才会看到。';
-  }
-  function render(){
-    var list=$('list');list.textContent='';
-    all().forEach(function(t){
-      var d=document.createElement('div');d.className='trace';d.id=t.trace_id;
-      var w=document.createElement('div');w.className='w';w.textContent=(t.observation&&t.observation.what)||'';d.appendChild(w);
-      var m=[];if(t.observation&&t.observation.where)m.push('在：'+t.observation.where);
-      var c=ctxLine(t);if(c)m.push(c);m.push(t.date||'');
-      (t.linked_to||[]).forEach(function(l){m.push((l.relation==='response'?'回应 ':l.relation==='supplement'?'补充 ':'更正 ')+l.trace_id)});
-      var meta=document.createElement('div');meta.className='meta';meta.textContent=m.filter(Boolean).join(' · ');d.appendChild(meta);
-      var acts=document.createElement('div');acts.className='acts';
-      var b=document.createElement('button');b.className='light';b.textContent='复制链接，发给一个人';
-      b.onclick=function(){var u=location.origin+location.pathname+'?r='+t.trace_id;
-        (navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){b.textContent='已复制'},function(){prompt('复制这个链接',u)})};
-      acts.appendChild(b);
-      var a=document.createElement('a');a.href='?r='+t.trace_id;a.textContent='我也照着试一次';a.className='small';acts.appendChild(a);
-      d.appendChild(acts);list.appendChild(d);
-    });
-  }
-  function ready(){$('send').disabled=!($('what').value.trim()&&$('consent').checked)}
-  $('what').addEventListener('input',ready);$('consent').addEventListener('change',ready);
-  $('send').addEventListener('click',function(){
-    var btn=this;btn.disabled=true;$('msg').hidden=true;
-    var body={point:POINT,what:$('what').value,consent:$('consent').checked};
-    ['where','posture','side','method','duration'].forEach(function(k){var v=$(k).value.trim();if(v)body[k]=v});
-    if(RT)body.response_to=RT;
+  function send(body,onok,btn,msg){
+    btn.disabled=true;msg.hidden=true;body.point=POINT;body.consent=true;
     fetch(API+'/trace',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
     .then(function(r){if(!r.ok)throw r.status;return r.json()})
-    .then(function(t){live.push(t);$('leave').hidden=true;$('ask').hidden=true;$('after').hidden=false;render();
-      var me=document.getElementById(t.trace_id);if(me)me.scrollIntoView({block:'center'});})
-    .catch(function(e){$('msg').hidden=false;$('msg').textContent=e===429?'刚才留的人有点多，过一分钟再点一次。你写的字还在。':'没记上，你写的字还在，再点一次。';btn.disabled=false;});
+    .then(function(t){live.push(t);onok(t)})
+    .catch(function(e){msg.hidden=false;msg.textContent=e===429?'林子里这会儿人多，过一分钟再留。你写的字还在。':'没留下，你写的字还在，再试一次。';btn.disabled=false});
+  }
+  function node(t,byParent){
+    var d=document.createElement('div');d.className='tr';
+    var w=document.createElement('div');w.className='w';w.textContent=(t.observation&&t.observation.what)||'';d.appendChild(w);
+    if(t.observation&&t.observation.where){var e=document.createElement('div');e.className='where';e.textContent=t.observation.where;d.appendChild(e)}
+    var kids=document.createElement('div');kids.className='kids';
+    (byParent[t.trace_id]||[]).forEach(function(k){kids.appendChild(node(k,byParent))});
+    if(kids.childNodes.length)d.appendChild(kids);
+    // 点一条话，就在它下面留自己的
+    d.addEventListener('click',function(ev){
+      ev.stopPropagation();if(ev.target.closest('.walk')||d.querySelector(':scope > .walk'))return;
+      document.querySelectorAll('.walk').forEach(function(x){x.remove()});
+      var f=document.createElement('div');f.className='walk';
+      f.innerHTML='<p>你也走一遍，留下你的</p><textarea maxlength="1000"></textarea><button disabled>留下</button><p class="msg" hidden></p>';
+      var ta=f.querySelector('textarea'),bt=f.querySelector('button'),ms=f.querySelector('.msg');
+      ta.addEventListener('input',function(){bt.disabled=!ta.value.trim()});
+      bt.addEventListener('click',function(){send({what:ta.value,response_to:t.trace_id},function(){render()},bt,ms)});
+      d.insertBefore(f,kids.parentNode===d?kids:null);ta.focus();
+    });
+    return d;
+  }
+  function render(){
+    var all=pilot.concat(live),ids={},byParent={},roots=[];
+    all.forEach(function(t){ids[t.trace_id]=1});
+    all.forEach(function(t){
+      var l=(t.linked_to||[])[0];
+      if(l&&ids[l.trace_id]){(byParent[l.trace_id]=byParent[l.trace_id]||[]).push(t)}else roots.push(t);
+    });
+    var list=$('list');list.textContent='';
+    roots.forEach(function(t){list.appendChild(node(t,byParent))});
+  }
+  $('what').addEventListener('input',function(){$('send').disabled=!this.value.trim()});
+  $('send').addEventListener('click',function(){
+    var body={what:$('what').value};
+    ['where','posture','method','duration'].forEach(function(k){var v=$(k).value.trim();if(v)body[k]=v});
+    send(body,function(){
+      $('leave').hidden=true;$('after').hidden=false;
+      $('stele').textContent=STELE[((day%STELE.length)+STELE.length)%STELE.length];
+      render();window.scrollTo({top:0,behavior:'smooth'});
+    },$('send'),$('msg'));
   });
-  load().then(showAsk);
+  load();
 })();
 </script>
 </body></html>
