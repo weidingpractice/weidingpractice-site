@@ -94,7 +94,7 @@ const OLD = [
 ];
 /* ---- 存：一次来这里＝一条痕迹（按过、画的线、我说）。「我也是」各自是一条小痕迹。不存名字、IP、cookie ---- */
 const API = document.documentElement.dataset.ticks, POINT = 'PC8';
-const CONSENT = '留下的没有名字，和林子里别的放在一起，谁都能看到；机器也会读到，可能用来训练 AI。';
+const CONSENT = '留下的没有名字，和林子里别的放在一起，谁都能看到；机器也会读到，可能用来训练 AI。留下后不能单独撤回。';
 const consentHtml = '<div class="quiet">' + CONSENT + ' <a href="privacy.html">怎么存</a></div>';
 let myId = null, myToken = null, dirty = false, syncTimer = 0;
 const post = (path, body, keepalive) => fetch(API + path, {method:'POST', keepalive:!!keepalive, headers:{'Content-Type':'application/json'}, body:JSON.stringify(Object.assign({point:POINT}, body))})
