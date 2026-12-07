@@ -9,7 +9,7 @@ with sync_playwright() as p:
     b = p.chromium.launch()
     pg = b.new_page(viewport={'width': 540, 'height': 960}, device_scale_factor=2)
     pg.add_init_script("try{sessionStorage.setItem('forest-lang','en')}catch(e){}")
-    pg.goto(f"file://{root}/index.html?story&date={date}")
+    pg.goto(f"file://{root}/map.html?story&date={date}")
     pg.wait_for_timeout(5000)
     pg.screenshot(path=os.path.join(root, 'story', 'today.png'))
     b.close()
