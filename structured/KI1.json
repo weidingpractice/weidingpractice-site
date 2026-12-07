@@ -653,7 +653,8 @@
     "items": [
      {
       "as_written": "换仪式",
-      "likely": "幻椅式"
+      "likely": "幻椅式",
+      "confidence": "confirmed"
      }
     ]
    },
@@ -746,7 +747,8 @@
     "items": [
      {
       "as_written": "胯跟",
-      "likely": "胯根"
+      "likely": "胯根",
+      "confidence": "inferred"
      }
     ]
    },
@@ -754,8 +756,9 @@
   }
  ],
  "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=KI1",
+ "likely_intent_live": "structured/likely-intent-traces.json",
  "trace_optional_fields": {
-  "likely_intent": "可选。语音输入可能把字听成同音字，这里放系统推断的本意（as_written 原话里的字 → likely 可能想说的字），system_inference 恒为 true。只给机器读，页面不显示；observation.what 原话一字不改。"
+  "likely_intent": "可选。语音输入可能把字听成同音字，这里放系统推断的本意（as_written 原话里的字 → likely 可能想说的字），system_inference 恒为 true；confidence：confirmed＝留痕的人确认过，inferred＝系统推测。Worker 里新痕迹的同音字另放 structured/likely-intent-traces.json（按 trace_id 对），Worker 原始痕迹不动。只给机器读，页面不显示；observation.what 原话一字不改。"
  },
  "grades": {
   "A": "逐字对过原文或原叶",

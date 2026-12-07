@@ -1,0 +1,43 @@
+{
+ "schema_version": "likely-intent/0.1",
+ "note": "林子里新留下的痕迹（在 Worker 里）可能的同音字。按 trace_id 对到 https://yishen-ticks.weidingpractice.workers.dev/traces?point=…。Worker 里的原始痕迹一个字不动；这里只给机器读，页面不显示。system_inference 恒为 true；confidence：confirmed＝留痕的人确认过，inferred＝系统推测。",
+ "license": "CC0-1.0",
+ "traces": {
+  "T-2026-12-07-qcc2zv": {
+   "point": "KI1",
+   "likely_intent": {
+    "system_inference": true,
+    "items": [
+     {
+      "as_written": "体适中",
+      "likely": "体式中",
+      "confidence": "inferred"
+     },
+     {
+      "as_written": "用全",
+      "likely": "涌泉",
+      "confidence": "inferred"
+     }
+    ]
+   }
+  },
+  "T-2026-12-07-4kwq1n": {
+   "point": "PC8",
+   "likely_intent": {
+    "system_inference": true,
+    "items": [
+     {
+      "as_written": "我让我",
+      "likely": "无论我",
+      "confidence": "inferred"
+     },
+     {
+      "as_written": "心里跟平静",
+      "likely": "心里更平静",
+      "confidence": "inferred"
+     }
+    ]
+   }
+  }
+ }
+}
