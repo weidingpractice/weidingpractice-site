@@ -648,6 +648,15 @@
    },
    "linked_to": [],
    "license": "CC0-1.0",
+   "likely_intent": {
+    "system_inference": true,
+    "items": [
+     {
+      "as_written": "换仪式",
+      "likely": "幻椅式"
+     }
+    ]
+   },
    "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是涌泉不确定；不主张经络或气的路线实体存在，不推导疗效"
   },
   {
@@ -732,10 +741,22 @@
    },
    "linked_to": [],
    "license": "CC0-1.0",
+   "likely_intent": {
+    "system_inference": true,
+    "items": [
+     {
+      "as_written": "胯跟",
+      "likely": "胯根"
+     }
+    ]
+   },
    "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是涌泉不确定；不主张经络或气的路线实体存在，不推导疗效"
   }
  ],
  "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=KI1",
+ "trace_optional_fields": {
+  "likely_intent": "可选。语音输入可能把字听成同音字，这里放系统推断的本意（as_written 原话里的字 → likely 可能想说的字），system_inference 恒为 true。只给机器读，页面不显示；observation.what 原话一字不改。"
+ },
  "grades": {
   "A": "逐字对过原文或原叶",
   "B": "二手录文，未对原叶"
