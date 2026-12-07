@@ -1,0 +1,744 @@
+{
+ "schema_version": "point/0.1",
+ "id": "KI1",
+ "type": "point",
+ "names": {
+  "zh": "涌泉",
+  "trad": "湧泉",
+  "pinyin": "Yongquan"
+ },
+ "license": {
+  "traces": "CC0-1.0",
+  "site_text": "CC-BY-4.0",
+  "classical_text": "公有领域",
+  "leaf_images": "各收藏馆条款；元刻《灵枢》影像为公有领域"
+ },
+ "finding_paths": [
+  {
+   "id": "F9",
+   "text": "坐在地上，双手抱膝。脚趾像手指一样往内卷，足心里那个窝，差不多就是涌泉。",
+   "en": "Sit on the floor. Hug your knees. Curl your toes in, the way you curl your fingers. Find the hollow in the centre of your sole. That is roughly Yongquan.",
+   "origin": "身体痕迹（一个人在林子里这样找到的）",
+   "shown_first": true
+  },
+  {
+   "id": "F1",
+   "text": "湧泉者足心也。",
+   "origin": "《灵枢·本輸第二》 · 元刻本 · 第1册第9张左叶 · A · 只说位置",
+   "leaf_image": "yuanye/lingshu-yuan-1-09.jpg"
+  },
+  {
+   "id": "F2",
+   "text": "在足心陷者中，屈足捲指宛宛中。",
+   "origin": "《针灸甲乙经》卷三 · 四库全书本 · A",
+   "leaf_url": "https://archive.org/details/06049929.cn/page/n106"
+  },
+  {
+   "id": "F4",
+   "text": "在足心，屈足踡指取之宛宛中白肉際。",
+   "origin": "《针灸大成》卷八 · 转引《神應經》 · A",
+   "leaf_url": "https://archive.org/details/02093073.cn/page/n29"
+  },
+  {
+   "id": "F5",
+   "text": "在足底，屈足卷趾时足心最凹陷中。",
+   "origin": "国家标准 GB/T 12346—2021 第 5.8.1 条 · A"
+  },
+  {
+   "id": "F6",
+   "text": "卧位或伸腿坐位，卷足，约当足底第2、3趾蹼缘与足跟连线的前1/3与后2/3交点凹陷中。",
+   "origin": "国家标准 GB/T 12346—2021 第 5.8.1 条的注 · A · 还没有人试过"
+  },
+  {
+   "id": "F7",
+   "text": "蜷起脚趾。找到脚底前面那块肉。摸它正后方凹下去的小窝。差不多就是涌泉。",
+   "origin": "这个网站原来的写法 · 有人试过，找到了"
+  },
+  {
+   "id": "F8",
+   "text": "大脚球后面一点。",
+   "origin": "练习笔记里的说法"
+  }
+ ],
+ "finding_paths_not_on_site": [
+  {
+   "id": "F3",
+   "why": "《针灸大成》卷六「跪取之」那句还没对原叶（B），第一版不放；照着跪着找的人没找到，见痕迹 T-KI1-009"
+  }
+ ],
+ "classical": [
+  {
+   "id": "KC-01",
+   "text": "湧泉者足心也",
+   "punctuated": "湧泉者，足心也。",
+   "punctuation": "标点是我们加的，原叶无标点",
+   "source": {
+    "book": "《灵枢》",
+    "chapter": "本輸第二",
+    "base_text": "元刻《新刊黄帝内经灵枢》",
+    "page": "第1册第9张左叶",
+    "grade": "A",
+    "leaf_image": "yuanye/lingshu-yuan-1-09.jpg",
+    "frame_percent": [
+     [
+      24.2,
+      59.8,
+      27.3,
+      79.8
+     ]
+    ],
+    "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+   }
+  },
+  {
+   "id": "KC-13",
+   "text": "少隂根于湧泉結于廉泉",
+   "punctuated": "少隂根于湧泉，結于廉泉。",
+   "punctuation": "标点是我们加的，原叶无标点",
+   "source": {
+    "book": "《灵枢》",
+    "chapter": "根結第五",
+    "base_text": "元刻《新刊黄帝内经灵枢》",
+    "page": "第1册第18张右叶",
+    "grade": "A",
+    "leaf_image": "yuanye/lingshu-yuan-1-18.jpg",
+    "frame_percent": [
+     [
+      85.2,
+      43.8,
+      87.9,
+      76.9
+     ]
+    ],
+    "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+   }
+  },
+  {
+   "id": "KC-05",
+   "text": "項背腰尻膕踹脚皆痛小指不用",
+   "punctuated": "……項、背、腰、尻、膕、踹、脚皆痛，小指不用。",
+   "punctuation": "标点是我们加的，原叶无标点",
+   "source": {
+    "book": "《灵枢》",
+    "chapter": "經脈第十",
+    "base_text": "元刻《新刊黄帝内经灵枢》",
+    "page": "第1册第30张右叶",
+    "grade": "A",
+    "leaf_image": "yuanye/lingshu-yuan-1-30.jpg",
+    "frame_percent": [
+     [
+      83.5,
+      63.5,
+      86.6,
+      90.0
+     ],
+     [
+      80.5,
+      9.6,
+      83.6,
+      25.4
+     ]
+    ],
+    "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+   }
+  },
+  {
+   "id": "KC-02",
+   "text": "腎足少陰之脉起于小指之下邪走足心出于然谷之下循內踝之後别入跟中以上踹內出膕內廉上股內後廉貫脊屬腎絡膀胱",
+   "punctuated": "腎足少陰之脉，起于小指之下，邪走足心，出于然谷之下，循內踝之後，别入跟中，以上踹內，出膕內廉，上股內後廉，貫脊，屬腎，絡膀胱。",
+   "punctuation": "标点是我们加的，原叶无标点",
+   "source": {
+    "book": "《灵枢》",
+    "chapter": "經脈第十",
+    "base_text": "元刻《新刊黄帝内经灵枢》",
+    "page": "第1册第30张右叶",
+    "grade": "A",
+    "leaf_image": "yuanye/lingshu-yuan-1-30.jpg",
+    "frame_percent": [
+     [
+      74.5,
+      46.6,
+      77.7,
+      90.0
+     ],
+     [
+      71.4,
+      9.6,
+      74.6,
+      90.0
+     ],
+     [
+      68.4,
+      9.6,
+      71.5,
+      55.2
+     ]
+    ],
+    "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+   }
+  },
+  {
+   "id": "KC-03",
+   "text": "痿厥嗜卧足下熱而痛",
+   "punctuated": "……痿厥，嗜卧，足下熱而痛。",
+   "punctuation": "标点是我们加的，原叶无标点",
+   "source": {
+    "book": "《灵枢》",
+    "chapter": "經脈第十",
+    "base_text": "元刻《新刊黄帝内经灵枢》",
+    "page": "第1册第30张右叶",
+    "grade": "A",
+    "leaf_image": "yuanye/lingshu-yuan-1-30.jpg",
+    "frame_percent": [
+     [
+      52.9,
+      48.2,
+      56.2,
+      80.4
+     ]
+    ],
+    "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+   }
+  },
+  {
+   "id": "KC-07",
+   "text": "其病小指支跟腫痛膕攣脊反折",
+   "punctuated": "其病小指支，跟腫痛，膕攣，脊反折……",
+   "punctuation": "标点是我们加的，原叶无标点",
+   "source": {
+    "book": "《灵枢》",
+    "chapter": "經筋第十三",
+    "base_text": "元刻《新刊黄帝内经灵枢》",
+    "page": "第1册第37张左叶",
+    "grade": "A",
+    "leaf_image": "yuanye/lingshu-yuan-1-37.jpg",
+    "frame_percent": [
+     [
+      20.2,
+      48.0,
+      23.4,
+      89.8
+     ]
+    ],
+    "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+   }
+  },
+  {
+   "id": "KC-06",
+   "text": "其病足中指支脛轉筋脚跳堅伏兎轉筋",
+   "punctuated": "其病足中指支，脛轉筋，脚跳堅，伏兎轉筋……",
+   "punctuation": "标点是我们加的，原叶无标点",
+   "source": {
+    "book": "《灵枢》",
+    "chapter": "經筋第十三",
+    "base_text": "元刻《新刊黄帝内经灵枢》",
+    "page": "第1册第38张右叶",
+    "grade": "A",
+    "leaf_image": "yuanye/lingshu-yuan-1-38.jpg",
+    "frame_percent": [
+     [
+      60.2,
+      32.6,
+      63.4,
+      86.2
+     ]
+    ],
+    "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+   }
+  },
+  {
+   "id": "KC-04",
+   "text": "其病足下轉筋及所過而結者皆痛及轉筋",
+   "punctuated": "其病足下轉筋，及所過而結者皆痛及轉筋。",
+   "punctuation": "标点是我们加的，原叶无标点",
+   "source": {
+    "book": "《灵枢》",
+    "chapter": "經筋第十三",
+    "base_text": "元刻《新刊黄帝内经灵枢》",
+    "page": "第1册第38张左叶",
+    "grade": "A",
+    "leaf_image": "yuanye/lingshu-yuan-1-38.jpg",
+    "frame_percent": [
+     [
+      14.6,
+      54.2,
+      17.8,
+      90.0
+     ],
+     [
+      11.6,
+      9.4,
+      14.8,
+      31.8
+     ]
+    ],
+    "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+   }
+  },
+  {
+   "id": "KC-10",
+   "text": "合足太陽循脊下尻下行注小指之端循足心注足少隂上行注腎從腎注心外散于胷中循心主脉出腋下臂出兩筋之間入掌中出中指之端",
+   "punctuated": "……合足太陽，循脊下尻，下行注小指之端，循足心，注足少隂，上行注腎，從腎注心，外散于胷中，循心主脉，出腋下臂，出兩筋之間，入掌中，出中指之端……",
+   "punctuation": "标点是我们加的，原叶无标点",
+   "source": {
+    "book": "《灵枢》",
+    "chapter": "營氣第十六",
+    "base_text": "元刻《新刊黄帝内经灵枢》",
+    "page": "第1册第41张左叶",
+    "grade": "A",
+    "leaf_image": "yuanye/lingshu-yuan-1-41.jpg",
+    "frame_percent": [
+     [
+      14.2,
+      76.8,
+      17.2,
+      90.0
+     ],
+     [
+      11.3,
+      9.2,
+      14.3,
+      90.0
+     ],
+     [
+      8.4,
+      9.2,
+      11.4,
+      90.0
+     ],
+     [
+      5.5,
+      9.2,
+      8.5,
+      23.5
+     ]
+    ],
+    "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+   }
+  },
+  {
+   "id": "KC-12",
+   "text": "與少隂之大絡起于腎下出于氣街循隂股内廉邪入腘中循脛骨内廉並少隂之經下入内踝之後入足下其别者邪入踝出屬跗上入大指之間注諸絡以溫足脛",
+   "punctuated": "……與少隂之大絡，起于腎下，出于氣街，循隂股内廉，邪入腘中，循脛骨内廉，並少隂之經，下入内踝之後，入足下；其别者，邪入踝，出屬跗上，入大指之間，注諸絡以溫足脛。",
+   "punctuation": "标点是我们加的，原叶无标点",
+   "source": {
+    "book": "《灵枢》",
+    "chapter": "動輸第六十二",
+    "base_text": "元刻《新刊黄帝内经灵枢》",
+    "page": "第2册第23张右叶",
+    "grade": "A",
+    "leaf_image": "yuanye/lingshu-yuan-2-23.jpg",
+    "frame_percent": [
+     [
+      75.8,
+      49.0,
+      79.0,
+      90.0
+     ],
+     [
+      72.8,
+      9.3,
+      75.9,
+      90.0
+     ],
+     [
+      69.7,
+      9.3,
+      72.8,
+      90.0
+     ],
+     [
+      66.9,
+      9.3,
+      69.8,
+      24.0
+     ]
+    ],
+    "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383328，公有领域）"
+   }
+  },
+  {
+   "id": "KC-09",
+   "text": "足指少肉足善寒",
+   "punctuated": "……足指少肉，足善寒。",
+   "punctuation": "标点是我们加的，原叶无标点",
+   "source": {
+    "book": "《灵枢》",
+    "chapter": "陰陽二十五人第六十四",
+    "base_text": "元刻《新刊黄帝内经灵枢》",
+    "page": "第2册第26张右叶",
+    "grade": "A",
+    "leaf_image": "yuanye/lingshu-yuan-2-26.jpg",
+    "frame_percent": [
+     [
+      90.9,
+      42.0,
+      94.5,
+      66.8
+     ]
+    ],
+    "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383328，公有领域）"
+   }
+  },
+  {
+   "id": "KC-08",
+   "text": "血氣皆少則喜轉筋踵下痛",
+   "punctuated": "血氣皆少，則喜轉筋，踵下痛。",
+   "punctuation": "标点是我们加的，原叶无标点",
+   "source": {
+    "book": "《灵枢》",
+    "chapter": "陰陽二十五人第六十四",
+    "base_text": "元刻《新刊黄帝内经灵枢》",
+    "page": "第2册第26张右叶",
+    "grade": "A",
+    "leaf_image": "yuanye/lingshu-yuan-2-26.jpg",
+    "frame_percent": [
+     [
+      67.0,
+      72.5,
+      70.5,
+      90.8
+     ],
+     [
+      63.8,
+      9.0,
+      67.1,
+      26.0
+     ]
+    ],
+    "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383328，公有领域）"
+   }
+  },
+  {
+   "id": "KC-11",
+   "text": "入掌中其至於足也入足心出内踝下行隂分復合於目",
+   "punctuated": "……入掌中。其至於足也，入足心，出内踝下，行隂分，復合於目……",
+   "punctuation": "标点是我们加的，原叶无标点",
+   "source": {
+    "book": "《灵枢》",
+    "chapter": "衛氣行第七十六",
+    "base_text": "元刻《新刊黄帝内经灵枢》",
+    "page": "第2册第42张左叶",
+    "grade": "A",
+    "leaf_image": "yuanye/lingshu-yuan-2-42.jpg",
+    "frame_percent": [
+     [
+      5.5,
+      33.6,
+      8.7,
+      90.3
+     ],
+     [
+      2.6,
+      9.5,
+      5.8,
+      25.3
+     ]
+    ],
+    "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383328，公有领域）"
+   }
+  }
+ ],
+ "traces": [
+  {
+   "trace_id": "T-KI1-001",
+   "schema_version": "trace/0.3",
+   "acupoint_id": "KI1",
+   "date": null,
+   "kind": "body_record",
+   "context": {
+    "posture": "下犬式",
+    "method": null,
+    "attention": null,
+    "entered_via": null
+   },
+   "observation": {
+    "what": "气从涌泉起，经腿、腰、脊，一路走到手指尖和手心。手不主动往外推，而是被这条路上来的力带着伸开——这就是顺抽。",
+    "where": null,
+    "how_observed": "留痕的身体自己说的"
+   },
+   "linked_to": [],
+   "license": "CC0-1.0",
+   "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是涌泉不确定；不主张经络或气的路线实体存在，不推导疗效"
+  },
+  {
+   "trace_id": "T-KI1-002",
+   "schema_version": "trace/0.3",
+   "acupoint_id": "KI1",
+   "date": null,
+   "kind": "body_record",
+   "context": {
+    "posture": "下犬式",
+    "method": null,
+    "attention": null,
+    "entered_via": null
+   },
+   "observation": {
+    "what": "手指和手心往回吸，力气经手臂、腰、腿，回到涌泉——这就是逆抽。",
+    "where": null,
+    "how_observed": "留痕的身体自己说的"
+   },
+   "linked_to": [],
+   "license": "CC0-1.0",
+   "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是涌泉不确定；不主张经络或气的路线实体存在，不推导疗效"
+  },
+  {
+   "trace_id": "T-KI1-003",
+   "schema_version": "trace/0.3",
+   "acupoint_id": "KI1",
+   "date": null,
+   "kind": "body_record",
+   "context": {
+    "posture": "高弓步",
+    "method": "attention",
+    "attention": null,
+    "entered_via": null
+   },
+   "observation": {
+    "what": "进入时守环跳，后腿守涌泉；涌泉往下、往内，太白就有了。",
+    "where": null,
+    "how_observed": "留痕的身体自己说的"
+   },
+   "linked_to": [],
+   "license": "CC0-1.0",
+   "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是涌泉不确定；不主张经络或气的路线实体存在，不推导疗效"
+  },
+  {
+   "trace_id": "T-KI1-004",
+   "schema_version": "trace/0.3",
+   "acupoint_id": "KI1",
+   "date": null,
+   "kind": "body_record",
+   "context": {
+    "posture": "高弓步",
+    "method": "attention",
+    "attention": "涌泉",
+    "entered_via": null
+   },
+   "observation": {
+    "what": "觉知放在涌泉。涌泉一旦对上太白，你就知道该怎么用后腿的力了，alignment 也有了。",
+    "where": null,
+    "how_observed": "留痕的身体自己说的"
+   },
+   "linked_to": [],
+   "license": "CC0-1.0",
+   "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是涌泉不确定；不主张经络或气的路线实体存在，不推导疗效"
+  },
+  {
+   "trace_id": "T-KI1-005",
+   "schema_version": "trace/0.3",
+   "acupoint_id": "KI1",
+   "date": null,
+   "kind": "body_record",
+   "context": {
+    "posture": "站立下轮",
+    "method": null,
+    "attention": null,
+    "entered_via": null
+   },
+   "observation": {
+    "what": "站立下轮的力线是从涌泉到太白到膝盖内侧，再到胯根前面的那个穴位。这个力线又对了，而且都是成对出现的。",
+    "where": null,
+    "how_observed": "留痕的身体自己说的"
+   },
+   "linked_to": [],
+   "license": "CC0-1.0",
+   "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是涌泉不确定；不主张经络或气的路线实体存在，不推导疗效"
+  },
+  {
+   "trace_id": "T-KI1-006",
+   "schema_version": "trace/0.3",
+   "acupoint_id": "KI1",
+   "date": null,
+   "kind": "body_record",
+   "context": {
+    "posture": "战士三、扭转半月",
+    "method": "attention",
+    "attention": null,
+    "entered_via": null
+   },
+   "observation": {
+    "what": "支撑脚守涌泉，后腿守太白，两个点同时在。",
+    "where": null,
+    "how_observed": "留痕的身体自己说的"
+   },
+   "linked_to": [],
+   "license": "CC0-1.0",
+   "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是涌泉不确定；不主张经络或气的路线实体存在，不推导疗效"
+  },
+  {
+   "trace_id": "T-KI1-008",
+   "schema_version": "trace/0.3",
+   "acupoint_id": "KI1",
+   "date": "2026-12-06",
+   "kind": "body_record",
+   "context": {
+    "posture": "坐地抱膝",
+    "method": null,
+    "attention": null,
+    "entered_via": "找到了"
+   },
+   "observation": {
+    "what": "坐在地上，双手抱膝。脚趾像手指一样往内卷，足心里的那个窝就是涌泉。",
+    "where": null,
+    "how_observed": "留痕的身体自己说的"
+   },
+   "linked_to": [],
+   "license": "CC0-1.0",
+   "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是涌泉不确定；不主张经络或气的路线实体存在，不推导疗效"
+  },
+  {
+   "trace_id": "T-KI1-009",
+   "schema_version": "trace/0.3",
+   "acupoint_id": "KI1",
+   "date": "2026-12-06",
+   "kind": "body_record",
+   "context": {
+    "posture": "跪",
+    "method": null,
+    "attention": null,
+    "entered_via": "没找到"
+   },
+   "observation": {
+    "what": "首先跪着的时候是找不到的，因为跪着的时候你在卷很困难，基本上脚底是平的。",
+    "where": null,
+    "how_observed": "留痕的身体自己说的"
+   },
+   "linked_to": [],
+   "license": "CC0-1.0",
+   "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是涌泉不确定；不主张经络或气的路线实体存在，不推导疗效"
+  },
+  {
+   "trace_id": "T-KI1-010",
+   "schema_version": "trace/0.3",
+   "acupoint_id": "KI1",
+   "date": "2026-12-06",
+   "kind": "body_record",
+   "context": {
+    "posture": "下犬式",
+    "method": null,
+    "attention": null,
+    "entered_via": null
+   },
+   "observation": {
+    "what": "通过涌泉到腿，整个的后背链腿后侧到背，一直到了头颈，然后头自然往前抬",
+    "where": null,
+    "how_observed": "留痕的身体自己说的"
+   },
+   "linked_to": [],
+   "license": "CC0-1.0",
+   "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是涌泉不确定；不主张经络或气的路线实体存在，不推导疗效"
+  },
+  {
+   "trace_id": "T-KI1-011",
+   "schema_version": "trace/0.3",
+   "acupoint_id": "KI1",
+   "date": "2026-12-06",
+   "kind": "body_record",
+   "context": {
+    "posture": "幻椅式",
+    "method": "attention",
+    "attention": "两个涌泉",
+    "entered_via": null
+   },
+   "observation": {
+    "what": "在做换仪式的时候，当我把意识放在涌泉的2个点，感觉到膝盖更容易向前，力线更容易建立。",
+    "where": null,
+    "how_observed": "留痕的身体自己说的"
+   },
+   "linked_to": [],
+   "license": "CC0-1.0",
+   "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是涌泉不确定；不主张经络或气的路线实体存在，不推导疗效"
+  },
+  {
+   "trace_id": "T-KI1-012",
+   "schema_version": "trace/0.3",
+   "acupoint_id": "KI1",
+   "date": "2026-12-06",
+   "kind": "body_record",
+   "context": {
+    "posture": "站桩",
+    "method": "attention",
+    "attention": "涌泉",
+    "entered_via": null
+   },
+   "observation": {
+    "what": "站桩时把意识放到涌泉，感觉力从后背往上，下巴自然往下，产生低头的动作。",
+    "where": null,
+    "how_observed": "留痕的身体自己说的"
+   },
+   "linked_to": [],
+   "license": "CC0-1.0",
+   "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是涌泉不确定；不主张经络或气的路线实体存在，不推导疗效"
+  },
+  {
+   "trace_id": "T-KI1-013",
+   "schema_version": "trace/0.3",
+   "acupoint_id": "KI1",
+   "date": "2026-12-06",
+   "kind": "body_record",
+   "context": {
+    "posture": "下蹲",
+    "method": null,
+    "attention": null,
+    "entered_via": null
+   },
+   "observation": {
+    "what": "后背温暖",
+    "where": null,
+    "how_observed": "留痕的身体自己说的"
+   },
+   "linked_to": [],
+   "license": "CC0-1.0",
+   "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是涌泉不确定；不主张经络或气的路线实体存在，不推导疗效"
+  },
+  {
+   "trace_id": "T-KI1-014",
+   "schema_version": "trace/0.3",
+   "acupoint_id": "KI1",
+   "date": "2026-12-06",
+   "kind": "body_record",
+   "context": {
+    "posture": null,
+    "method": "按压",
+    "attention": null,
+    "entered_via": null
+   },
+   "observation": {
+    "what": "按下去的地方有点酸",
+    "where": null,
+    "how_observed": "留痕的身体自己说的"
+   },
+   "linked_to": [],
+   "license": "CC0-1.0",
+   "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是涌泉不确定；不主张经络或气的路线实体存在，不推导疗效"
+  },
+  {
+   "trace_id": "T-KI1-015",
+   "schema_version": "trace/0.3",
+   "acupoint_id": "KI1",
+   "date": "2026-12-06",
+   "kind": "body_record",
+   "context": {
+    "posture": "坐立前屈 A",
+    "method": null,
+    "attention": null,
+    "entered_via": null
+   },
+   "observation": {
+    "what": "脚到胯跟到身体和手臂的力线",
+    "where": null,
+    "how_observed": "留痕的身体自己说的"
+   },
+   "linked_to": [],
+   "license": "CC0-1.0",
+   "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是涌泉不确定；不主张经络或气的路线实体存在，不推导疗效"
+  }
+ ],
+ "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=KI1",
+ "grades": {
+  "A": "逐字对过原文或原叶",
+  "B": "二手录文，未对原叶"
+ },
+ "explicitly_not_claimed": "不主张穴位实体存在，不推导疗效；找法、断句、相邻表、字表都是可被推翻的整理或判断；「找到了」只说找到了一个点，那个点是不是涌泉不确定"
+}
