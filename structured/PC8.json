@@ -1,0 +1,353 @@
+{
+ "schema_version": "point/0.2",
+ "id": "PC8",
+ "type": "point",
+ "names": {
+  "zh": "劳宫",
+  "trad": "勞宮",
+  "pinyin": "Laogong"
+ },
+ "license": {
+  "traces": "CC0-1.0",
+  "site_text": "CC-BY-4.0",
+  "classical_text": "公有领域",
+  "leaf_images": "各收藏馆条款；元刻《灵枢》影像为公有领域"
+ },
+ "finding_paths": [
+  {
+   "id": "PF5",
+   "text": "轻轻握拳。看中指尖、无名指尖，各落在手心哪里。差不多就是劳宫。",
+   "origin": "身体痕迹（一个人在林子里这样找到的：左手是无名指，右手是中指）",
+   "shown_first": true
+  },
+  {
+   "id": "PF1",
+   "text": "勞宮，掌中中指本節之内間也。",
+   "origin": "《灵枢·本輸第二》 · 元刻本 · 内容 A，字可辨但墨迹不清，字形未逐笔核 · 只说位置 · 这是古书写的，不是国标定位",
+   "grade": "A",
+   "grade_level": "recognizable_but_ink_unclear",
+   "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+   "glyph_pending": false,
+   "note": "「勞」「宮」墨重，笔画未逐笔核",
+   "leaf_image": "yuanye/lingshu-yuan-1-09.jpg",
+   "scan_page": "第1册第9张右叶",
+   "page_note": "这是扫描件页序，不是原书叶码"
+  },
+  {
+   "id": "PF2",
+   "text": "在掌中央動脈中。",
+   "origin": "《针灸甲乙经》卷三 · 四库全书本 · 逐字照录 A · 只说位置 · 这是古书写的，不是国标定位",
+   "grade": "A",
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
+   "glyph_pending": false,
+   "leaf_url": "https://archive.org/details/06049929.cn/page/n85"
+  },
+  {
+   "id": "PF3",
+   "text": "在掌心，屈無名指尖盡處是。",
+   "origin": "《针灸大成》卷八 · 转引《神應經》 · 内容 A，字可辨但墨迹不清，字形未逐笔核 · 这是古书写的，不是国标定位",
+   "grade": "A",
+   "grade_level": "recognizable_but_ink_unclear",
+   "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+   "glyph_pending": false,
+   "note": "「屈」墨断（同涌泉 F4 那一册），「盡」墨糊；字可辨，字形未逐笔核；Claude 按 F4 先例定级，待 owner 确认",
+   "leaf_url": "https://archive.org/details/02093073.cn/page/n31"
+  },
+  {
+   "id": "PF4",
+   "text": "轻轻握拳，中指尖碰到手心的地方。",
+   "origin": "曾经有人这样找到过"
+  }
+ ],
+ "finding_paths_not_on_site": [
+  {
+   "id": "大成卷六",
+   "why": "《针灸大成》卷六劳宫条（有「屈中指」一说，B）在北京大学图书馆藏本第五册，还没对原叶，不放"
+  },
+  {
+   "id": "国标",
+   "why": "GB/T 12346—2021 劳宫定位原文与注；国标文本受著作权保护，因版权限制不公开，后台留档"
+  }
+ ],
+ "here": {
+  "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
+  "classical": [
+   {
+    "id": "PC-01",
+    "text": "溜於勞宮勞宮掌中中指本節之内間也爲滎",
+    "punctuated": "溜於勞宮，勞宮，掌中中指本節之内間也，爲滎。",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "本輸第二",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第9张右叶",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "recognizable_but_ink_unclear",
+     "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+     "glyph_pending": false,
+     "note": "「勞」「宮」字可辨，墨重，笔画未逐笔核；保留现写法，不猜",
+     "leaf_image": "yuanye/lingshu-yuan-1-09.jpg",
+     "frame_percent": [
+      [
+       63.7,
+       15,
+       67.2,
+       78
+      ]
+     ],
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "PC-02",
+    "text": "下臂行兩筋之間入掌中循中指出其端其支者别掌中循小指次指出其端",
+    "punctuated": "……下臂，行兩筋之間，入掌中，循中指，出其端；其支者，别掌中，循小指次指，出其端。",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經脈第十",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第30张左叶",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "recognizable_but_ink_unclear",
+     "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+     "glyph_pending": false,
+     "note": "第一个「入掌中」的「中」墨极淡，只见一竖两点；owner 2026-12-09 06:39 认作「中」，笔画未逐笔核；「循」也淡",
+     "leaf_image": "yuanye/lingshu-yuan-1-30.jpg",
+     "frame_percent": [
+      [
+       33.4,
+       9,
+       36.3,
+       91
+      ],
+      [
+       30.4,
+       9,
+       33.4,
+       29.5
+      ]
+     ],
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "PC-03",
+    "text": "循心主脉出腋下臂出兩筋之間入掌中出中指之端還注小指次指之端",
+    "punctuated": "……循心主脉，出腋下臂，出兩筋之間，入掌中，出中指之端，還注小指次指之端……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "營氣第十六",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第41张左叶",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-41.jpg",
+     "frame_percent": [
+      [
+       8.0,
+       25.5,
+       11.5,
+       91
+      ],
+      [
+       5.0,
+       9,
+       8.8,
+       49
+      ]
+     ],
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "PC-04",
+    "text": "心主之脉出於中指之端内屈循中指内廉以上留於掌中伏行兩骨之間",
+    "punctuated": "心主之脉，出於中指之端，内屈，循中指内廉以上，留於掌中，伏行兩骨之間……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "邪客第七十一",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第2册第33张左叶",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "recognizable_but_ink_unclear",
+     "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+     "glyph_pending": false,
+     "note": "「心主之脉」「屈折」一栏墨淡，字可辨，「脉」笔画未逐笔核；Claude 按先例定级",
+     "leaf_image": "yuanye/lingshu-yuan-2-33.jpg",
+     "frame_percent": [
+      [
+       25.0,
+       33.5,
+       28.1,
+       92
+      ],
+      [
+       22.2,
+       9,
+       25.0,
+       55.5
+      ]
+     ],
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383328，公有领域）"
+    }
+   },
+   {
+    "id": "PC-05",
+    "text": "其散者從耳下下手陽明入大指之間入掌中其至於足也入足心",
+    "punctuated": "……其散者，從耳下下手陽明，入大指之間，入掌中。其至於足也，入足心……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "衛氣行第七十六",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第2册第42张左叶",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-2-42.jpg",
+     "frame_percent": [
+      [
+       8.5,
+       63,
+       12.0,
+       92
+      ],
+      [
+       4.5,
+       9,
+       8.5,
+       70.5
+      ]
+     ],
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383328，公有领域）"
+    }
+   }
+  ],
+  "traces": [
+   {
+    "trace_id": "T-PC8-D01",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "PC8",
+    "date": "2026-12-09",
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": "轻轻握拳，先看中指尖落在手心哪里，再看无名指尖落在哪里（对照找法 PF3 古书无名指、PF4 笔记中指）",
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "有意思啊，左手我觉得是无名指，右手是中指。",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   },
+   {
+    "trace_id": "T-PC8-D02",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "PC8",
+    "date": "2026-12-09",
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": null,
+     "entered_via": null
+    },
+    "observation": {
+     "what": "为什么？我觉得有可能因为我是右撇子，然后呢，我的右手的话，可能它的本身的用力就和左手不一样，完全有可能的。我们人本来就不是对称的，为什么左手和右手是要一样呢？",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [
+     {
+      "trace_id": "T-PC8-D01",
+      "relation": "supplement"
+     }
+    ],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   },
+   {
+    "trace_id": "T-PC8-003",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "PC8",
+    "date": null,
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": null,
+     "entered_via": null
+    },
+    "observation": {
+     "what": "感觉吸气的时候可以到右肩的前侧，然后绕着右边肩胛骨，走了一圈，又回到了掌心",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   },
+   {
+    "trace_id": "T-PC8-004",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "PC8",
+    "date": null,
+    "kind": "body_record",
+    "context": {
+     "posture": "唱诵",
+     "method": null,
+     "attention": null,
+     "entered_via": null
+    },
+    "observation": {
+     "what": "2026 年 9 月阴瑜伽教师培训，每次上课前有 10 分钟唱诵。我发现，只要把中指放在劳宫，我的声音立马变得柔和、轻，非常奇妙。",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   },
+   {
+    "trace_id": "T-PC8-006",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "PC8",
+    "date": null,
+    "kind": "body_record",
+    "context": {
+     "posture": "四柱支撑",
+     "method": null,
+     "attention": null,
+     "entered_via": null
+    },
+    "observation": {
+     "what": "手指放在地上就可以了，但注意力要放在劳宫，放在劳宫的力线上，这样手腕到肩膀的力线就非常顺。",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   }
+  ]
+ },
+ "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=PC8",
+ "grades": {
+  "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
+  "B": "二手录文，未对原叶"
+ },
+ "explicitly_not_claimed": "记录的是古书原文和身体痕迹；不主张穴位实体存在，不推导疗效；「找到了」只说找到了一个点，那个点是不是劳宫不确定"
+}

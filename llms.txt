@@ -615,5 +615,6 @@ Each line: Chinese name, pinyin, code, channel. The body region is the one the C
 Under each place, sentences from the classics and present-day words left by people sit side by side and do not explain each other. The classical sentences carry source, edition, page and grade; the traces are the words as left, not sorted into kinds.
 
 - 涌泉 Yongquan KI1: https://weidingpractice.com/structured/KI1.json （"here": classical + traces）
+- 劳宫 Laogong PC8: https://weidingpractice.com/structured/PC8.json （"here": classical + traces）
 - 胯根 Kua root: https://weidingpractice.com/structured/REGION-kuagen.json （"here": classical + traces）
 
