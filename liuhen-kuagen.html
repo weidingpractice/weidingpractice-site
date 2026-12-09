@@ -57,6 +57,7 @@ textarea,input[type=text]{width:100%;font:inherit;font-size:16px;background:#0b1
 textarea{min-height:6rem}
 .quiet{font-size:12.5px;color:#7f918a;line-height:1.6;margin-top:.4rem}.quiet a{color:#9fb0a8}
 .mine{border-left:2px solid #e9c98f;padding-left:.8rem;margin:.4rem 0 .8rem}
+.ddj{margin:1.2rem 0 .4rem;padding:.9rem 0 .2rem;border-top:1px solid rgba(201,214,207,.14)}.ddj .gu{font-size:17px;line-height:1.9;letter-spacing:.06em}.ddj .sup{margin-top:.5rem;background:none;border:0;padding:.3rem 0;color:#c9b27f;font-size:13px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:32px}
 .again{margin-top:1.4rem;padding-top:.8rem;border-top:1px solid rgba(201,214,207,.14)}
 .poses{display:flex;flex-wrap:wrap;gap:.2rem .1rem;align-items:center}
 .poses button{font:inherit;font-size:15px;color:#dfe8e3;background:none;border:0;padding:.2rem .45rem;min-height:40px;cursor:pointer;text-decoration:underline;text-decoration-color:rgba(201,214,207,.35);text-underline-offset:5px}
@@ -287,7 +288,7 @@ function darkName(n){ const box = $('dark'), dk = $('dk'); dk.innerHTML = '';
 function fit(){ const vv = window.visualViewport, h = Math.min(innerHeight, vv ? vv.height : innerHeight);
   const top = Math.round(h*.38 + 8); document.documentElement.style.setProperty('--top', top + 'px'); }
 let layer = 1, first = null, posture = null, entered = null, sent = null;
-function openPoint(pid){ if (document.body.classList.contains('walk')) return;
+function openPoint(pid){ if (document.body.classList.contains('walk')) return; supDone = false;
   if ($('dark')) { $('dark').classList.remove('on'); if ($('dk')) $('dk').innerHTML = ''; }
   if (pid && PL[pid]) { D = PL[pid]; POINT = D.id; live = null; }
   fig.querySelectorAll('.spot').forEach(g => g.classList.toggle('off', g.dataset.pid !== D.id));
@@ -353,6 +354,20 @@ function guHtml(open){ const N = 5, a = D.classical;
   return '<details' + (open ? ' open' : '') + '><summary>古书里写到' + D.name + '的（' + a.length + '）</summary>' + a.slice(0, N).map(cl).join('') +
     (a.length > N ? '<details><summary>还有 ' + (a.length - N) + ' 句</summary>' + a.slice(N).map(cl).join('') + '</details>' : '') +
     '<div class="quiet">标点是我们加的，原叶没有标点。</div></details>'; }
+/* ---- 留痕之后：一段《道德经》。全站同一天同一段（UTC 自然日），不做个人化；只放原文和出处 ---- */
+const DDJ = [[2, "上篇", "10", "故有無相生，難易相成，長短相較，高下相傾，音聲相和，前後相隨。"], [9, "上篇", "23", "功遂身退，天之道。"], [11, "上篇", "27", "三十輻共一轂，當其無，有車之用。"], [15, "上篇", "35", "孰能濁以靜之徐清？孰能安以久動之徐生？"], [16, "上篇", "36–37", "致虛極，守靜篤。萬物並作，吾以觀復。夫物芸芸，各復歸其根。歸根曰靜，是謂復命。"], [25, "上篇", "61", "周行而不殆。"], [29, "上篇", "73–74", "將欲取天下而為之，吾見其不得已。天下神器，不可為也。為者敗之，執者失之。故物或行或隨，或歔或吹，或強或羸，或挫或隳。是以聖人去甚，去奢，去泰。"], [37, "上篇", "89–91", "道常無為而無不為。侯王若能守之，萬物將自化。化而欲作，吾將鎮之以無名之樸。無名之樸，夫亦將無欲。不欲以靜，天下將自定。"], [38, "下篇", "3", "上德不德，是以有德；下德不失德，是以無德。"], [48, "下篇", "30", "為學日益，為道日損。損之又損，以至於無為。無為而無不為。"], [63, "下篇", "69", "為無為，事無事，味無味。大小多少，報怨以德。圖難於其易，為大於其細；天下難事，必作於易；天下大事，必作於細。是以聖人終不為大，故能成其大。"], [64, "下篇", "72", "合抱之木，生於毫末；九層之臺，起於累土；千里之行，始於足下。為者敗之，執者失之。是以聖人無為，故無敗；無執，故無失。"]];
+const ddjToday = () => { const k = new Date().toISOString().slice(0, 10); let h = 7; for (const c of k) h = (h*31 + c.charCodeAt(0)) % 1000003; return DDJ[h % DDJ.length]; };
+function ddjHtml(){ if (!DDJ.length) return ''; const d = ddjToday();
+  return '<div class="ddj"><div class="gu" lang="lzh">' + esc(d[3]) + '</div><div class="src">《老子道德經》王弼注 · 第' + d[0] + '章 · 四库全书本 · ' + d[1] + ' PDF 第 ' + d[2] + ' 页</div>' +
+    (first && !supDone ? '<button type="button" class="sup" id="sup">再补一句</button>' : '') + '</div>'; }
+let supDone = false;
+function supWrite(){ show('<div class="name">' + D.name + '</div>' + (sent && sent.w ? '<div class="mine"><div class="t">「' + esc(sent.w) + '」</div></div>' : '') +
+  '<textarea id="w" aria-label="再补一句" maxlength="1000"></textarea>' + SAY + '<div class="row"><button type="button" class="b solid" id="put">放下</button></div>');
+  const ta = $('w'); setTimeout(() => ta.focus({preventScroll:true}), 60);
+  $('put').onclick = () => { const w = ta.value.trim(); if (!w) { ta.focus(); return; }
+    post('/trace', {consent:true, what:w, supplement_to:first, context:{entered_via:null, attention:'attention', posture:posture}}).then(r => {
+      supDone = true; show('<div class="name">' + D.name + '</div><div class="mine"><div class="t">「' + esc(w) + '」</div></div>' +
+        (r ? '' : '<div class="quiet">这句没存上（网络不通）。</div>') + '<button type="button" class="back" id="bk">回到林子</button>'); $('bk').onclick = closePoint; }); }; }
 function echo(L){
   const all = D.seed.concat(L);
   let h = '<div class="name">' + D.name + '</div>';
@@ -370,12 +385,14 @@ function echo(L){
   } else {
     h += guHtml(true) + '<details><summary>林子里留下的（' + all.length + '）</summary>' + all.map(tr).join('') + '</details>';
   }
+  h += ddjHtml();
   if (layer === 1) h += '<div class="again"><p class="t">换个姿势，再找它一次？</p><div class="poses">' +
     (D.shufflePostures ? D.postures.slice().sort(() => Math.random() - .5) : D.postures).map(p => '<button type="button" data-pose="' + esc(p) + '">' + esc(p) + '</button><span>·</span>').join('') + '<button type="button" data-pose="">别的……</button></div></div>';
   h += '<button type="button" class="back" id="bk">回到林子</button>';
   show(h); wireLeaves();
   $('bk').onclick = closePoint;
   if ($('retry')) $('retry').onclick = () => { posture = posture; leave(sent.w); };
+  if ($('sup')) $('sup').onclick = supWrite;
   panel.querySelectorAll('[data-pose]').forEach(b => b.onclick = () => {
     if (b.dataset.pose) { layer = 2; posture = b.dataset.pose; entered = null; show(writeHtml()); wireWrite(); return; }
     const row = b.parentNode; row.innerHTML = '<input type="text" id="pn" maxlength="40" placeholder="什么姿势" aria-label="什么姿势"><div class="row"><button type="button" class="b solid" id="pok">好</button></div>';
