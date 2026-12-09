@@ -78,6 +78,7 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第9张左叶",
      "grade": "A",
+     "grade_level": "逐字照录 A",
      "leaf_image": "yuanye/lingshu-yuan-1-09.jpg",
      "frame_percent": [
       [
@@ -101,6 +102,7 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第18张右叶",
      "grade": "A",
+     "grade_level": "逐字照录 A",
      "leaf_image": "yuanye/lingshu-yuan-1-18.jpg",
      "frame_percent": [
       [
@@ -124,6 +126,7 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第30张右叶",
      "grade": "A",
+     "grade_level": "逐字照录 A",
      "leaf_image": "yuanye/lingshu-yuan-1-30.jpg",
      "frame_percent": [
       [
@@ -153,6 +156,7 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第30张右叶",
      "grade": "A",
+     "grade_level": "逐字照录 A",
      "leaf_image": "yuanye/lingshu-yuan-1-30.jpg",
      "frame_percent": [
       [
@@ -188,6 +192,7 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第30张右叶",
      "grade": "A",
+     "grade_level": "逐字照录 A",
      "leaf_image": "yuanye/lingshu-yuan-1-30.jpg",
      "frame_percent": [
       [
@@ -211,6 +216,7 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第37张左叶",
      "grade": "A",
+     "grade_level": "逐字照录 A",
      "leaf_image": "yuanye/lingshu-yuan-1-37.jpg",
      "frame_percent": [
       [
@@ -234,6 +240,14 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第38张右叶",
      "grade": "A",
+     "grade_level": "内容 A，「兎」字原叶不清，字形待核",
+     "glyph_pending": [
+      {
+       "written": "兎",
+       "alt": "兔",
+       "why": "原叶不清，字形待核"
+      }
+     ],
      "leaf_image": "yuanye/lingshu-yuan-1-38.jpg",
      "frame_percent": [
       [
@@ -257,6 +271,7 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第38张左叶",
      "grade": "A",
+     "grade_level": "逐字照录 A",
      "leaf_image": "yuanye/lingshu-yuan-1-38.jpg",
      "frame_percent": [
       [
@@ -286,6 +301,7 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第41张左叶",
      "grade": "A",
+     "grade_level": "逐字照录 A",
      "leaf_image": "yuanye/lingshu-yuan-1-41.jpg",
      "frame_percent": [
       [
@@ -327,6 +343,14 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第2册第23张右叶",
      "grade": "A",
+     "grade_level": "内容 A，「溫」字原叶不清，字形待核",
+     "glyph_pending": [
+      {
+       "written": "溫",
+       "alt": "温",
+       "why": "原叶不清，字形待核"
+      }
+     ],
      "leaf_image": "yuanye/lingshu-yuan-2-23.jpg",
      "frame_percent": [
       [
@@ -368,6 +392,7 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第2册第26张右叶",
      "grade": "A",
+     "grade_level": "逐字照录 A",
      "leaf_image": "yuanye/lingshu-yuan-2-26.jpg",
      "frame_percent": [
       [
@@ -391,6 +416,7 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第2册第26张右叶",
      "grade": "A",
+     "grade_level": "逐字照录 A",
      "leaf_image": "yuanye/lingshu-yuan-2-26.jpg",
      "frame_percent": [
       [
@@ -420,6 +446,7 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第2册第42张左叶",
      "grade": "A",
+     "grade_level": "逐字照录 A",
      "leaf_image": "yuanye/lingshu-yuan-2-42.jpg",
      "frame_percent": [
       [
@@ -762,7 +789,7 @@
   "likely_intent": "可选。语音输入可能把字听成同音字，这里放系统推断的本意（as_written 原话里的字 → likely 可能想说的字），system_inference 恒为 true；confidence：confirmed＝留痕的人确认过，inferred＝系统推测。Worker 里新痕迹的同音字另放 structured/likely-intent-traces.json（按 trace_id 对），Worker 原始痕迹不动。只给机器读，页面不显示；observation.what 原话一字不改。"
  },
  "grades": {
-  "A": "逐字对过原文或原叶",
+  "A": "对过原叶。分两级：逐字照录 A＝内容和字形都逐字对过原叶；内容 A、字形待核＝内容、出处、页码对过，个别字原叶不清，保留现写法不猜，见 glyph_pending",
   "B": "二手录文，未对原叶"
  },
  "explicitly_not_claimed": "不主张穴位实体存在，不推导疗效；找法、断句、相邻表、字表都是可被推翻的整理或判断；「找到了」只说找到了一个点，那个点是不是涌泉不确定"
