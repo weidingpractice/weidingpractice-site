@@ -616,5 +616,6 @@ Under each place, sentences from the classics and present-day words left by peop
 
 - 涌泉 Yongquan KI1: https://weidingpractice.com/structured/KI1.json （"here": classical + traces）
 - 劳宫 Laogong PC8: https://weidingpractice.com/structured/PC8.json （"here": classical + traces）
+- 脖子 Neck: https://weidingpractice.com/structured/REGION-bozi.json （"here": classical + traces）
 - 胯根 Kua root: https://weidingpractice.com/structured/REGION-kuagen.json （"here": classical + traces）
 
