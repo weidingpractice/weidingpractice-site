@@ -1,5 +1,5 @@
 {
- "schema_version": "region/0.1",
+ "schema_version": "region/0.2",
  "id": "REGION-kuagen",
  "type": "region",
  "names": {
@@ -42,8 +42,314 @@
    "shown_first": true
   }
  ],
- "classical": [],
- "classical_note": "古书里没有这个词。",
+ "here": {
+  "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
+  "classical": [],
+  "classical_note": "古书里没有这个词。",
+  "traces": [
+   {
+    "trace_id": "T-KUAGEN-001",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-kuagen",
+    "place_type": "region",
+    "date": "2026-11-17",
+    "kind": "body_record",
+    "context": {
+     "posture": "乌鸦式",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "只要肩窝没有挤压，把觉知放在肩窝，一个吸气，肩膀往前，胯根用一点收的力，上身其实很轻。膝盖抵住手臂后侧，几乎感觉不到重量。",
+     "where": "胯根",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
+   },
+   {
+    "trace_id": "T-KUAGEN-002",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-kuagen",
+    "place_type": "region",
+    "date": "2026-11-17",
+    "kind": "body_record",
+    "context": {
+     "posture": "简易坐",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "绕圈的时候把意识放在心脏处，胸骨和后背当中。绕圈要用肩膀，也要用腰椎，当中那个点就在胸腔的中心。这样绕圈更顺，呼吸顺畅。",
+     "where": "胯根",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
+   },
+   {
+    "trace_id": "T-KUAGEN-003",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-kuagen",
+    "place_type": "region",
+    "date": "2026-11-18",
+    "kind": "body_record",
+    "context": {
+     "posture": "简易坐",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "简易坐的觉知我一般放在胯根，不是上焦。我大腿的外旋能力比较差，所以比较在意膝盖能不能打开，靠近地面一点。",
+     "where": "胯根",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
+   },
+   {
+    "trace_id": "T-KUAGEN-004",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-kuagen",
+    "place_type": "region",
+    "date": "2026-11-18",
+    "kind": "body_record",
+    "context": {
+     "posture": "乌鸦式",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "今天的 Bakasana 非常好，停留的时间比以往都长，觉知在肩窝上，没有任何卡住。我在用呼吸引领体式，一直保持三腔对位，不卡呼吸、不卡肩窝、不卡胯根，幅度按合适的来。",
+     "where": "胯根",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
+   },
+   {
+    "trace_id": "T-KUAGEN-005",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-kuagen",
+    "place_type": "region",
+    "date": "2026-11-19",
+    "kind": "body_record",
+    "context": {
+     "posture": "脚趾蹲",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "松，通了，不害怕了",
+     "where": "胯根",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
+   },
+   {
+    "trace_id": "T-KUAGEN-006",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-kuagen",
+    "place_type": "region",
+    "date": "2026-11-19",
+    "kind": "body_record",
+    "context": {
+     "posture": "高弓步 → 战士三",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "清楚",
+     "where": "胯根",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
+   },
+   {
+    "trace_id": "T-KUAGEN-007",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-kuagen",
+    "place_type": "region",
+    "date": "2026-11-23",
+    "kind": "body_record",
+    "context": {
+     "posture": "脚趾蹲",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "不害怕了，通了，清楚，松",
+     "where": "胯根",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
+   },
+   {
+    "trace_id": "T-KUAGEN-008",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-kuagen",
+    "place_type": "region",
+    "date": "2026-11-23",
+    "kind": "body_record",
+    "context": {
+     "posture": "战士三、扭转半月",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "呼吸变深",
+     "where": "胯根",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
+   },
+   {
+    "trace_id": "T-KUAGEN-009",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-kuagen",
+    "place_type": "region",
+    "date": "2026-12-07",
+    "kind": "body_record",
+    "context": {
+     "posture": "桥式 → 轮式",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "通了",
+     "where": "胯根",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
+   },
+   {
+    "trace_id": "T-KUAGEN-010",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-kuagen",
+    "place_type": "region",
+    "date": "2026-12-07",
+    "kind": "body_record",
+    "context": {
+     "posture": "高弓步 → 战士三",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "稳定",
+     "where": "胯根",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
+   },
+   {
+    "trace_id": "T-KUAGEN-011",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-kuagen",
+    "place_type": "region",
+    "date": "2026-12-07",
+    "kind": "body_record",
+    "context": {
+     "posture": "下犬式",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "通了",
+     "where": "胯根",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
+   },
+   {
+    "trace_id": "T-KUAGEN-012",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-kuagen",
+    "place_type": "region",
+    "date": "2026-12-08",
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "现在我们又学了一个词，就叫理开，这个其实是我身体里现在就有反应，我现在身体真的知道该怎么来做这个跨的这个力的，我身体已经有感觉了，这太神奇了。",
+     "where": "胯根",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效",
+    "likely_intent": {
+     "system_inference": true,
+     "items": [
+      {
+       "as_written": "理开",
+       "likely": "裡開",
+       "confidence": "inferred"
+      },
+      {
+       "as_written": "跨",
+       "likely": "胯",
+       "confidence": "inferred"
+      }
+     ]
+    }
+   },
+   {
+    "trace_id": "T-KUAGEN-013",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-kuagen",
+    "place_type": "region",
+    "date": null,
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "我不清楚这个地方到底叫什么，但是我觉得它把我整个身体给连起来了。",
+     "where": "胯根",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
+   }
+  ]
+ },
  "parallel_classical_words": {
   "words": [
    "髀",
@@ -79,309 +385,6 @@
    "grade": "B",
    "what": "孙禄堂《八卦拳學》里的「胯里根」「里胯根」（现代点校本《孙禄堂武学集注：八卦拳学》电子书，未核原页）",
    "why_not_on_site": "未核原页；不在封闭来源清单（清单写的是「出版的太极拳书」）；第一版不上前台，核到 A 并确认清单后再议（决定 33 第 122 项）"
-  }
- ],
- "traces": [
-  {
-   "trace_id": "T-KUAGEN-001",
-   "schema_version": "trace/0.3",
-   "acupoint_id": "REGION-kuagen",
-   "place_type": "region",
-   "date": "2026-11-17",
-   "kind": "body_record",
-   "context": {
-    "posture": "乌鸦式",
-    "method": null,
-    "attention": "attention",
-    "entered_via": null
-   },
-   "observation": {
-    "what": "只要肩窝没有挤压，把觉知放在肩窝，一个吸气，肩膀往前，胯根用一点收的力，上身其实很轻。膝盖抵住手臂后侧，几乎感觉不到重量。",
-    "where": "胯根",
-    "how_observed": "留痕的身体自己说的"
-   },
-   "linked_to": [],
-   "license": "CC0-1.0",
-   "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
-  },
-  {
-   "trace_id": "T-KUAGEN-002",
-   "schema_version": "trace/0.3",
-   "acupoint_id": "REGION-kuagen",
-   "place_type": "region",
-   "date": "2026-11-17",
-   "kind": "body_record",
-   "context": {
-    "posture": "简易坐",
-    "method": null,
-    "attention": "attention",
-    "entered_via": null
-   },
-   "observation": {
-    "what": "绕圈的时候把意识放在心脏处，胸骨和后背当中。绕圈要用肩膀，也要用腰椎，当中那个点就在胸腔的中心。这样绕圈更顺，呼吸顺畅。",
-    "where": "胯根",
-    "how_observed": "留痕的身体自己说的"
-   },
-   "linked_to": [],
-   "license": "CC0-1.0",
-   "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
-  },
-  {
-   "trace_id": "T-KUAGEN-003",
-   "schema_version": "trace/0.3",
-   "acupoint_id": "REGION-kuagen",
-   "place_type": "region",
-   "date": "2026-11-18",
-   "kind": "body_record",
-   "context": {
-    "posture": "简易坐",
-    "method": null,
-    "attention": "attention",
-    "entered_via": null
-   },
-   "observation": {
-    "what": "简易坐的觉知我一般放在胯根，不是上焦。我大腿的外旋能力比较差，所以比较在意膝盖能不能打开，靠近地面一点。",
-    "where": "胯根",
-    "how_observed": "留痕的身体自己说的"
-   },
-   "linked_to": [],
-   "license": "CC0-1.0",
-   "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
-  },
-  {
-   "trace_id": "T-KUAGEN-004",
-   "schema_version": "trace/0.3",
-   "acupoint_id": "REGION-kuagen",
-   "place_type": "region",
-   "date": "2026-11-18",
-   "kind": "body_record",
-   "context": {
-    "posture": "乌鸦式",
-    "method": null,
-    "attention": "attention",
-    "entered_via": null
-   },
-   "observation": {
-    "what": "今天的 Bakasana 非常好，停留的时间比以往都长，觉知在肩窝上，没有任何卡住。我在用呼吸引领体式，一直保持三腔对位，不卡呼吸、不卡肩窝、不卡胯根，幅度按合适的来。",
-    "where": "胯根",
-    "how_observed": "留痕的身体自己说的"
-   },
-   "linked_to": [],
-   "license": "CC0-1.0",
-   "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
-  },
-  {
-   "trace_id": "T-KUAGEN-005",
-   "schema_version": "trace/0.3",
-   "acupoint_id": "REGION-kuagen",
-   "place_type": "region",
-   "date": "2026-11-19",
-   "kind": "body_record",
-   "context": {
-    "posture": "脚趾蹲",
-    "method": null,
-    "attention": "attention",
-    "entered_via": null
-   },
-   "observation": {
-    "what": "松，通了，不害怕了",
-    "where": "胯根",
-    "how_observed": "留痕的身体自己说的"
-   },
-   "linked_to": [],
-   "license": "CC0-1.0",
-   "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
-  },
-  {
-   "trace_id": "T-KUAGEN-006",
-   "schema_version": "trace/0.3",
-   "acupoint_id": "REGION-kuagen",
-   "place_type": "region",
-   "date": "2026-11-19",
-   "kind": "body_record",
-   "context": {
-    "posture": "高弓步 → 战士三",
-    "method": null,
-    "attention": "attention",
-    "entered_via": null
-   },
-   "observation": {
-    "what": "清楚",
-    "where": "胯根",
-    "how_observed": "留痕的身体自己说的"
-   },
-   "linked_to": [],
-   "license": "CC0-1.0",
-   "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
-  },
-  {
-   "trace_id": "T-KUAGEN-007",
-   "schema_version": "trace/0.3",
-   "acupoint_id": "REGION-kuagen",
-   "place_type": "region",
-   "date": "2026-11-23",
-   "kind": "body_record",
-   "context": {
-    "posture": "脚趾蹲",
-    "method": null,
-    "attention": "attention",
-    "entered_via": null
-   },
-   "observation": {
-    "what": "不害怕了，通了，清楚，松",
-    "where": "胯根",
-    "how_observed": "留痕的身体自己说的"
-   },
-   "linked_to": [],
-   "license": "CC0-1.0",
-   "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
-  },
-  {
-   "trace_id": "T-KUAGEN-008",
-   "schema_version": "trace/0.3",
-   "acupoint_id": "REGION-kuagen",
-   "place_type": "region",
-   "date": "2026-11-23",
-   "kind": "body_record",
-   "context": {
-    "posture": "战士三、扭转半月",
-    "method": null,
-    "attention": "attention",
-    "entered_via": null
-   },
-   "observation": {
-    "what": "呼吸变深",
-    "where": "胯根",
-    "how_observed": "留痕的身体自己说的"
-   },
-   "linked_to": [],
-   "license": "CC0-1.0",
-   "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
-  },
-  {
-   "trace_id": "T-KUAGEN-009",
-   "schema_version": "trace/0.3",
-   "acupoint_id": "REGION-kuagen",
-   "place_type": "region",
-   "date": "2026-12-07",
-   "kind": "body_record",
-   "context": {
-    "posture": "桥式 → 轮式",
-    "method": null,
-    "attention": "attention",
-    "entered_via": null
-   },
-   "observation": {
-    "what": "通了",
-    "where": "胯根",
-    "how_observed": "留痕的身体自己说的"
-   },
-   "linked_to": [],
-   "license": "CC0-1.0",
-   "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
-  },
-  {
-   "trace_id": "T-KUAGEN-010",
-   "schema_version": "trace/0.3",
-   "acupoint_id": "REGION-kuagen",
-   "place_type": "region",
-   "date": "2026-12-07",
-   "kind": "body_record",
-   "context": {
-    "posture": "高弓步 → 战士三",
-    "method": null,
-    "attention": "attention",
-    "entered_via": null
-   },
-   "observation": {
-    "what": "稳定",
-    "where": "胯根",
-    "how_observed": "留痕的身体自己说的"
-   },
-   "linked_to": [],
-   "license": "CC0-1.0",
-   "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
-  },
-  {
-   "trace_id": "T-KUAGEN-011",
-   "schema_version": "trace/0.3",
-   "acupoint_id": "REGION-kuagen",
-   "place_type": "region",
-   "date": "2026-12-07",
-   "kind": "body_record",
-   "context": {
-    "posture": "下犬式",
-    "method": null,
-    "attention": "attention",
-    "entered_via": null
-   },
-   "observation": {
-    "what": "通了",
-    "where": "胯根",
-    "how_observed": "留痕的身体自己说的"
-   },
-   "linked_to": [],
-   "license": "CC0-1.0",
-   "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
-  },
-  {
-   "trace_id": "T-KUAGEN-012",
-   "schema_version": "trace/0.3",
-   "acupoint_id": "REGION-kuagen",
-   "place_type": "region",
-   "date": "2026-12-08",
-   "kind": "body_record",
-   "context": {
-    "posture": null,
-    "method": null,
-    "attention": "attention",
-    "entered_via": null
-   },
-   "observation": {
-    "what": "现在我们又学了一个词，就叫理开，这个其实是我身体里现在就有反应，我现在身体真的知道该怎么来做这个跨的这个力的，我身体已经有感觉了，这太神奇了。",
-    "where": "胯根",
-    "how_observed": "留痕的身体自己说的"
-   },
-   "linked_to": [],
-   "license": "CC0-1.0",
-   "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效",
-   "likely_intent": {
-    "system_inference": true,
-    "items": [
-     {
-      "as_written": "理开",
-      "likely": "裡開",
-      "confidence": "inferred"
-     },
-     {
-      "as_written": "跨",
-      "likely": "胯",
-      "confidence": "inferred"
-     }
-    ]
-   }
-  },
-  {
-   "trace_id": "T-KUAGEN-013",
-   "schema_version": "trace/0.3",
-   "acupoint_id": "REGION-kuagen",
-   "place_type": "region",
-   "date": null,
-   "kind": "body_record",
-   "context": {
-    "posture": null,
-    "method": null,
-    "attention": "attention",
-    "entered_via": null
-   },
-   "observation": {
-    "what": "我不清楚这个地方到底叫什么，但是我觉得它把我整个身体给连起来了。",
-    "where": "胯根",
-    "how_observed": "留痕的身体自己说的"
-   },
-   "linked_to": [],
-   "license": "CC0-1.0",
-   "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
   }
  ],
  "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=REGION-kuagen",

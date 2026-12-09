@@ -607,3 +607,13 @@ Each line: Chinese name, pinyin, code, channel. The body region is the one the C
 - 足五里 Zuwuli LR10 (Liver channel (foot jueyin))
 - 阴廉 Yinlian LR11 (Liver channel (foot jueyin))
 - 龈交 Yinjiao GV28 (Governing vessel)
+
+## 林子里每个地方的排列 · How each place in the forest is laid out
+
+每个地方下面，古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。
+
+Under each place, sentences from the classics and present-day words left by people sit side by side and do not explain each other. The classical sentences carry source, edition, page and grade; the traces are the words as left, not sorted into kinds.
+
+- 涌泉 Yongquan KI1: https://weidingpractice.com/structured/KI1.json （"here": classical + traces）
+- 胯根 Kua root: https://weidingpractice.com/structured/REGION-kuagen.json （"here": classical + traces）
+
