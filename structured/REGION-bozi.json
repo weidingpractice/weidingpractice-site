@@ -1,0 +1,796 @@
+{
+ "schema_version": "region/0.2",
+ "id": "REGION-bozi",
+ "type": "region",
+ "names": {
+  "zh": "脖子",
+  "note": "今天的说法，不是古书里的词"
+ },
+ "license": {
+  "traces": "CC0-1.0",
+  "site_text": "CC-BY-4.0",
+  "classical_text": "公有领域",
+  "leaf_images": "各收藏馆条款；元刻《灵枢》影像为公有领域"
+ },
+ "shape": {
+  "what": "脖子一圈：后面从后脑勺下缘到大椎、肩上，前面从下巴下面到锁骨上面",
+  "placed_by": {
+   "authority": "owner",
+   "how": "这一片的范围是我们划的，不是古书或标准给的"
+  },
+  "can_change": "痕迹可以把这一片走宽或走窄；以上是判断，可以被质疑"
+ },
+ "finding_paths": [],
+ "finding_note": "谁都知道脖子在哪里，不设找法；碰了直接把注意力放上去，写一句",
+ "here": {
+  "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
+  "classical": [
+   {
+    "id": "NK-01",
+    "text": "其支者從缺盆上頸貫頰",
+    "punctuated": "……其支者，從缺盆上頸，貫頰……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經脈第十",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第28张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-28.jpg",
+     "frame_percent": [
+      [
+       71.5,
+       28.0,
+       74.4,
+       61.5
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-02",
+    "text": "其支者從缺盆循頸上頰",
+    "punctuated": "……其支者，從缺盆循頸，上頰……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經脈第十",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第29张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-29.jpg",
+     "frame_percent": [
+      [
+       34.2,
+       21.5,
+       37.2,
+       58.2
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-03",
+    "text": "其直者從巔入絡腦還出别下項循肩髆内挾脊",
+    "punctuated": "……其直者，從巔入絡腦，還出别下項，循肩髆内，挾脊……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經脈第十",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第29张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "recognizable_but_ink_unclear",
+     "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+     "glyph_pending": false,
+     "note": "「出别下項循肩」墨淡，字可辨",
+     "leaf_image": "yuanye/lingshu-yuan-1-29.jpg",
+     "frame_percent": [
+      [
+       15.9,
+       60.7,
+       18.4,
+       90.9
+      ],
+      [
+       12.6,
+       8.4,
+       15.5,
+       45.1
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-21",
+    "text": "目似脱項如拔",
+    "punctuated": "……目似脱，項如拔……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經脈第十",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第30张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "note": "脫／脱是同一个字（张素材 2026-12-09 09:26 据《说文》《康熙》，B），不是「分不清是哪个字」；原叶 300 dpi 放大看，右半上面两笔往中间收（丷），是「兑」形，照原叶录「脱」。Claude 判断，图存 /tmp/tuo.png",
+     "leaf_image": "yuanye/lingshu-yuan-1-30.jpg",
+     "frame_percent": [
+      [
+       89.8,
+       62.9,
+       92.8,
+       84.7
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-04",
+    "text": "上項繫耳後",
+    "punctuated": "……上項，繫耳後……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經脈第十",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第30张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-30.jpg",
+     "frame_percent": [
+      [
+       9.2,
+       54.2,
+       11.9,
+       71.3
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-05",
+    "text": "下耳後循頸行手少陽之前至肩上",
+    "punctuated": "……下耳後，循頸，行手少陽之前，至肩上……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經脈第十",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第31张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-31.jpg",
+     "frame_percent": [
+      [
+       76.8,
+       86.8,
+       80.0,
+       90.9
+      ],
+      [
+       73.9,
+       8.4,
+       76.9,
+       55.0
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-06",
+    "text": "下頸合缺盆",
+    "punctuated": "……下頸，合缺盆……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經脈第十",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第31张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-31.jpg",
+     "frame_percent": [
+      [
+       67.6,
+       60.7,
+       70.7,
+       77.8
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-13",
+    "text": "挾膂上項散頭上",
+    "punctuated": "……挾膂，上項，散頭上……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經脈第十（督脈之別）",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第33张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "recognizable_but_ink_unclear",
+     "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+     "glyph_pending": false,
+     "note": "「長強挾膂」一段墨淡，字可辨",
+     "leaf_image": "yuanye/lingshu-yuan-1-33.jpg",
+     "frame_percent": [
+      [
+       5.9,
+       18.6,
+       8.1,
+       43.2
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-14",
+    "text": "直者從膂上出于項復屬于太陽",
+    "punctuated": "……直者，從膂上出于項，復屬于太陽……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經別第十一",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第34张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-34.jpg",
+     "frame_percent": [
+      [
+       42.6,
+       21.5,
+       45.3,
+       68.0
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-07",
+    "text": "上挾脊上項其支者别入結於舌本其直者結于枕骨",
+    "punctuated": "……上挾脊上項；其支者，别入結於舌本；其直者，結于枕骨……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經筋第十三",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第37张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-37.jpg",
+     "frame_percent": [
+      [
+       29.7,
+       28.0,
+       32.4,
+       90.9
+      ],
+      [
+       26.6,
+       8.4,
+       29.5,
+       19.0
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-18",
+    "text": "項筋急肩不舉腋支缺盆中紐痛不可左右搖",
+    "punctuated": "……項筋急，肩不舉，腋支，缺盆中紐痛，不可左右搖……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經筋第十三",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第37张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-37.jpg",
+     "frame_percent": [
+      [
+       17.3,
+       8.4,
+       20.2,
+       68.0
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-08",
+    "text": "至缺盆而結上頸上挾口",
+    "punctuated": "……至缺盆而結，上頸，上挾口……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經筋第十三",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第38张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-38.jpg",
+     "frame_percent": [
+      [
+       65.2,
+       50.9,
+       68.7,
+       84.4
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-09",
+    "text": "循脊内挾膂上至項結于枕骨",
+    "punctuated": "……循脊内，挾膂，上至項，結于枕骨……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經筋第十三",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第38张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-38.jpg",
+     "frame_percent": [
+      [
+       17.0,
+       73.8,
+       19.8,
+       90.9
+      ],
+      [
+       14.0,
+       8.4,
+       16.8,
+       32.1
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-10",
+    "text": "上繞肩胛循頸出走太陽之前結于耳後完骨",
+    "punctuated": "……上繞肩胛，循頸，出走太陽之前，結于耳後完骨……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經筋第十三",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第39张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-39.jpg",
+     "frame_percent": [
+      [
+       67.9,
+       31.3,
+       71.3,
+       90.9
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-20",
+    "text": "腋後廉痛繞肩胛引頸而痛",
+    "punctuated": "……腋後廉痛，繞肩胛引頸而痛……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經筋第十三",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第39张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "note": "原叶这个字跟同一叶前面「上繞肩胛」的「繞」同形（右半作「尭」形），是「繞」；转录本作「統」是抄错。Claude 2026-12-09 300 dpi 两字并排对照；张素材 09:21 回报各本（B）都作「繞」，「統」一次都没出现",
+     "leaf_image": "yuanye/lingshu-yuan-1-39.jpg",
+     "frame_percent": [
+      [
+       61.8,
+       65.0,
+       65.2,
+       90.9
+      ],
+      [
+       55.6,
+       8.4,
+       62.0,
+       22.3
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-11",
+    "text": "上肩走頸",
+    "punctuated": "……上肩，走頸……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經筋第十三",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第39张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-39.jpg",
+     "frame_percent": [
+      [
+       41.1,
+       44.3,
+       43.7,
+       58.2
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-12",
+    "text": "直者從肩髃上頸",
+    "punctuated": "……直者，從肩髃上頸……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經筋第十三",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第39张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-39.jpg",
+     "frame_percent": [
+      [
+       28.7,
+       79.9,
+       31.6,
+       90.9
+      ],
+      [
+       25.8,
+       8.4,
+       28.5,
+       25.5
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-19",
+    "text": "肩不斉頸不可左右視",
+    "punctuated": "……肩不斉，頸不可左右視……（另一种断法：肩不斉頸，不可左右視；原文无标点，两种都说得通）",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "經筋第十三",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第39张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "indistinguishable",
+     "grade_label": "内容 A，字形待核",
+     "glyph_pending": true,
+     "note": "「斉」原叶不清：跟同书两叶前（第37页足太陽之筋「肩不舉」）刻的「舉」字形不同，样子更像「斉」或某种省写，分不清（斉／舉），字形待核；保留现写法，不猜。张素材 2026-12-09 09:16 回报：网络录文和现代整理本都作「举」（B），原书一本没读到；有校语的整理本在这一句校了五处异文，「举」下无校语",
+     "leaf_image": "yuanye/lingshu-yuan-1-39.jpg",
+     "frame_percent": [
+      [
+       22.7,
+       62.9,
+       25.3,
+       90.9
+      ],
+      [
+       19.5,
+       8.4,
+       22.5,
+       12.5
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-15",
+    "text": "上巔下項合足太陽",
+    "punctuated": "……上巔，下項，合足太陽……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "營氣第十六",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第41张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-41.jpg",
+     "frame_percent": [
+      [
+       13.6,
+       60.7,
+       17.0,
+       90.9
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-16",
+    "text": "其支别者上額循巔下項中循脊入骶是督脉也",
+    "punctuated": "……其支别者，上額，循巔，下項中，循脊入骶，是督脉也……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "營氣第十六（督脉）",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第42张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-42.jpg",
+     "frame_percent": [
+      [
+       79.7,
+       14.9,
+       89.2,
+       68.0
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）"
+    }
+   },
+   {
+    "id": "NK-17",
+    "text": "目張則氣上行於頭循項下足太陽",
+    "punctuated": "……目張則氣上行於頭，循項下足太陽……",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "衛氣行第七十六",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第2册第42张",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-2-42.jpg",
+     "frame_percent": [
+      [
+       20.9,
+       37.8,
+       23.7,
+       87.6
+      ]
+     ],
+     "frame_note": "框框到的是这一句所在的那一栏、大致的字数位置",
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383328，公有领域）"
+    }
+   }
+  ],
+  "traces": [
+   {
+    "trace_id": "T-BOZI-001",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-bozi",
+    "place_type": "region",
+    "date": "2026-11-18",
+    "kind": "body_record",
+    "context": {
+     "posture": "头部转动",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "转动脖颈，觉知还是放在风池，跟昨天一样：放松、顺，更容易流动和呼吸。",
+     "where": "脖子",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张放注意力在这里会有任何作用，不推导疗效"
+   },
+   {
+    "trace_id": "T-BOZI-002",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-bozi",
+    "place_type": "region",
+    "date": "2026-11-18",
+    "kind": "body_record",
+    "context": {
+     "posture": "头部转动",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "后来把觉知放在大椎，紧张感立马就来了。我就卡住了，呼吸也卡住了。风池和大椎的感受完全不同，呼吸变深，不害怕了",
+     "where": "脖子",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张放注意力在这里会有任何作用，不推导疗效"
+   },
+   {
+    "trace_id": "T-BOZI-003",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-bozi",
+    "place_type": "region",
+    "date": "2026-11-21",
+    "kind": "body_record",
+    "context": {
+     "posture": "下犬式",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "身体状况稍微有些改善，但还是不想做倒立。试着在下犬式里做点头，感觉还是害怕。",
+     "where": "脖子",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张放注意力在这里会有任何作用，不推导疗效"
+   },
+   {
+    "trace_id": "T-BOZI-004",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-bozi",
+    "place_type": "region",
+    "date": "2026-11-21",
+    "kind": "body_record",
+    "context": {
+     "posture": "四足支撑",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "从下犬式退回四足支撑，在这里做点头、抬头和转头，感觉好一点。",
+     "where": "脖子",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张放注意力在这里会有任何作用，不推导疗效"
+   },
+   {
+    "trace_id": "T-BOZI-005",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-bozi",
+    "place_type": "region",
+    "date": "2026-11-17",
+    "kind": "body_record",
+    "context": {
+     "posture": "融心式",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "我也觉得是我的 melting heart，就是融心式，做得过于挤压那个颈部了，我也有这个感觉。",
+     "where": "脖子",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张放注意力在这里会有任何作用，不推导疗效"
+   }
+  ]
+ },
+ "parallel_classical_words": {
+  "words": [
+   "項",
+   "頸"
+  ],
+  "note": "古人写这一带用的字；只并列，不当「脖子」的古名，不拆、不合、不替换"
+ },
+ "classical_dropped": [
+  {
+   "text": "足陽明之正「上循咽，出于口，上頞䪼，還繫目系」",
+   "why": "元刻原叶（第1册 PDF 第34页左叶）是「頞䪼」：頞＝安＋頁（鼻梁），䪼＝出＋頁（眼眶下）；转录本作「頸頥」，两个字都抄错。这句写的是鼻梁、眼眶下，不是脖子。Claude 2026-12-09 300 dpi 亲看两字；张素材 09:04 回报网络通行本都作「頞䪼」（B，原书一本没读到），与原叶一致"
+  }
+ ],
+ "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=REGION-bozi",
+ "grades": {
+  "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
+  "B": "二手录文，未对原叶"
+ },
+ "explicitly_not_claimed": "脖子是今天的说法；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
+}
