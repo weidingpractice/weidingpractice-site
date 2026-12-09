@@ -300,10 +300,19 @@ function openPoint(pid){ if (document.body.classList.contains('walk')) return; s
   if ($('dark')) { $('dark').classList.remove('on'); if ($('dk')) $('dk').innerHTML = ''; }
   if (pid && PL[pid]) { D = PL[pid]; POINT = D.id; live = null; }
   fig.querySelectorAll('.spot').forEach(g => g.classList.toggle('off', g.dataset.pid !== D.id));
-  document.body.classList.add('walk'); layer = 1; first = null; posture = null; entered = null;
+  document.body.classList.add('walk'); layer = 1; first = null; posture = null; entered = null; DRAFT = ''; hpush();
   setTimeout(() => { show(findHtml()); wireFind(); }, reduce ? 0 : 900); }
-function closePoint(){ panel.classList.remove('on'); document.body.classList.remove('walk'); setTimeout(() => { panel.innerHTML = ''; }, 400); }
-function show(h){ panel.innerHTML = '<div class="in">' + h + '</div>'; panel.scrollTop = 0; panel.classList.add('on'); }
+/* 返回键（owner 2026-12-09 07:12：Google App 左下角箭头直接把页面关了）：碰一处、写一句各记一步；返回从写一句回到找法，再返回回到林子；写了一半的字留着 */
+let HS = 0, IGN = 0, STEP = '', DRAFT = '';
+function hpush(){ try { history.pushState({wd: 1}, ''); HS++; } catch (e) {} }
+function closePoint(){ panel.classList.remove('on'); document.body.classList.remove('walk'); setTimeout(() => { panel.innerHTML = ''; }, 400);
+  STEP = ''; if (HS > 0) { IGN++; try { history.go(-HS); } catch (e) { IGN--; } } HS = 0; }
+function show(h){ const wstep = /aria-label="(写一句|卡在哪里)"/.test(h); if (wstep && STEP !== 'w') hpush();
+  STEP = wstep ? 'w' : (h.indexOf('id="yf"') >= 0 ? 'f' : 'e');
+  panel.innerHTML = '<div class="in">' + h + '</div>'; panel.scrollTop = 0; panel.classList.add('on'); }
+addEventListener('popstate', () => { if (IGN) { IGN--; return; } if (!document.body.classList.contains('walk')) return;
+  HS = Math.max(0, HS - 1);
+  if (STEP === 'w') { const t = $('w'); if (t) DRAFT = t.value; show(findHtml()); wireFind(); } else closePoint(); });
 $('x').onclick = closePoint;
 
 const srcLine = r => '<div class="src">' + esc(r.line) + (r.leaf ? ' · <button type="button" data-leaf="' + r.id + '">原叶</button>' : '') + (r.link ? ' · <a href="' + esc(r.link) + '" target="_blank" rel="noopener">原叶</a>' : '') + '</div>';
@@ -336,8 +345,8 @@ function stuckHtml(){
     '<textarea id="w" aria-label="卡在哪里" maxlength="1000"></textarea>' + SAY +
     '<div class="row"><button type="button" class="b solid" id="put">放下</button></div>';
 }
-function wireWrite(){ const ta = $('w');
-  const put = w => { w = w.trim(); if (!w && entered !== '没找到') { ta.focus(); return; } leave(w); };
+function wireWrite(){ const ta = $('w'); if (DRAFT && !ta.value && /写一句|卡在哪里/.test(ta.getAttribute('aria-label'))) ta.value = DRAFT;
+  const put = w => { w = w.trim(); if (!w && entered !== '没找到') { ta.focus(); return; } DRAFT = ''; leave(w); };
   $('put').onclick = () => put(ta.value); if ($('unc')) $('unc').onclick = () => put(ta.value.trim() || '说不清');
   setTimeout(() => ta.focus({preventScroll:true}), 60); }
 
