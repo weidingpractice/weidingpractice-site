@@ -45,6 +45,17 @@
    "leaf_url": "https://archive.org/details/06049929.cn/page/n106"
   },
   {
+   "id": "F3",
+   "text": "足心陷中，屈足捲指宛宛中，白肉際，跪取之。",
+   "origin": "《针灸大成》卷六 · 内容 A，字可辨但墨迹不清，字形未逐笔核 · 这是古书写的，不是国标定位 · 有人照着跪着找，没找到",
+   "grade": "A",
+   "grade_level": "recognizable_but_ink_unclear",
+   "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+   "glyph_pending": false,
+   "note": "「屈」墨断（同北大本第七册 F4 一样）；字可辨，字形未逐笔核",
+   "leaf_url": "https://archive.org/details/02093071.cn/page/n154"
+  },
+  {
    "id": "F4",
    "text": "在足心，屈足踡指取之宛宛中白肉際。",
    "origin": "《针灸大成》卷八 · 转引《神應經》 · 内容 A，字可辨但墨迹不清，字形未逐笔核 · 这是古书写的，不是国标定位",
@@ -67,10 +78,6 @@
   }
  ],
  "finding_paths_not_on_site": [
-  {
-   "id": "F3",
-   "why": "《针灸大成》卷六「跪取之」那句还没对原叶（B），第一版不放；照着跪着找的人没找到，见痕迹 T-KI1-009"
-  },
   {
    "id": "F5",
    "why": "GB/T 12346—2021 第 5.8.1 条的定位原文；国标文本受著作权保护，因版权限制不公开，后台留档"
