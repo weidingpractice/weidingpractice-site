@@ -4,7 +4,8 @@
  "book": "《老子道德經》王弼注",
  "base": "四库全书本（浙江大学图书馆藏，CADAL 扫描，archive.org 公版）",
  "grade": "A",
- "checked": "2026-12-04，在 PDF 扫描页上逐字核过；页码是 PDF 页",
+ "checked": "2026-12-04，在 PDF 扫描页上逐字核过",
+ "pdf_page_note": "pdf_page 是 archive.org 扫描件 PDF 的页序，不是原书的叶码；原书叶码（版心）还没逐条读出，前台不放页码",
  "punctuation": "原书无标点，标点是编者加的",
  "scans": {
   "上篇": "https://archive.org/details/06049303.cn",
