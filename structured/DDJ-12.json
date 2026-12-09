@@ -1,0 +1,114 @@
+{
+ "schema": "ddj-day/0.1",
+ "what": "林子里留痕之后出现的《道德经》12 段；全站同一个自然日（UTC）同一段，按日期算出，不做个人化",
+ "book": "《老子道德經》王弼注",
+ "base": "四库全书本（浙江大学图书馆藏，CADAL 扫描，archive.org 公版）",
+ "grade": "A",
+ "checked": "2026-12-04，在 PDF 扫描页上逐字核过",
+ "pdf_page_note": "pdf_page 是 archive.org 扫描件 PDF 的页序，只供后台核对，不是原书的叶码",
+ "folio_note": "folio 是原书版心下方的叶码，2026-12-09 从扫描页读出；读不清的写 null，前台只写到篇·章。出处的标准：拿到同一版本的人能照着找到",
+ "punctuation": "原书无标点，标点是编者加的",
+ "scans": {
+  "上篇": "https://archive.org/details/06049303.cn",
+  "下篇": "https://archive.org/details/06048946.cn"
+ },
+ "pick": "索引 = (UTC 日期字符串 YYYY-MM-DD 各字符码按 h = (h*31 + c) mod 1000003 累乘，起始 7) mod 12",
+ "passages": [
+  {
+   "chapter": 2,
+   "volume": "上篇",
+   "folio": "第二叶",
+   "pdf_page": "10",
+   "text": "故有無相生，難易相成，長短相較，高下相傾，音聲相和，前後相隨。",
+   "siku_note": "四库馆臣案：各本俱作「形」，陸德明《經典釋文》作「較」，蓋用弼本。"
+  },
+  {
+   "chapter": 9,
+   "volume": "上篇",
+   "folio": "第九叶",
+   "pdf_page": "23",
+   "text": "功遂身退，天之道。",
+   "siku_note": "无「也」。案：河上公注本及各本俱作「功成名遂身退」。"
+  },
+  {
+   "chapter": 11,
+   "volume": "上篇",
+   "folio": "第十二叶",
+   "pdf_page": "27",
+   "text": "三十輻共一轂，當其無，有車之用。",
+   "siku_note": null
+  },
+  {
+   "chapter": 15,
+   "volume": "上篇",
+   "folio": "第十五叶",
+   "pdf_page": "35",
+   "text": "孰能濁以靜之徐清？孰能安以久動之徐生？",
+   "siku_note": "有「久」。案：永樂大典無「久」字。"
+  },
+  {
+   "chapter": 16,
+   "volume": "上篇",
+   "folio": "第十五至十六叶",
+   "pdf_page": "36–37",
+   "text": "致虛極，守靜篤。萬物並作，吾以觀復。夫物芸芸，各復歸其根。歸根曰靜，是謂復命。",
+   "siku_note": null
+  },
+  {
+   "chapter": 25,
+   "volume": "上篇",
+   "folio": null,
+   "pdf_page": "61",
+   "text": "周行而不殆。",
+   "siku_note": null
+  },
+  {
+   "chapter": 29,
+   "volume": "上篇",
+   "folio": "第三十四叶",
+   "pdf_page": "73–74",
+   "text": "將欲取天下而為之，吾見其不得已。天下神器，不可為也。為者敗之，執者失之。故物或行或隨，或歔或吹，或強或羸，或挫或隳。是以聖人去甚，去奢，去泰。",
+   "siku_note": "无「不可執也」。"
+  },
+  {
+   "chapter": 37,
+   "volume": "上篇",
+   "folio": "第四十二至四十三叶",
+   "pdf_page": "89–91",
+   "text": "道常無為而無不為。侯王若能守之，萬物將自化。化而欲作，吾將鎮之以無名之樸。無名之樸，夫亦將無欲。不欲以靜，天下將自定。",
+   "siku_note": null
+  },
+  {
+   "chapter": 38,
+   "volume": "下篇",
+   "folio": "第二叶",
+   "pdf_page": "3",
+   "text": "上德不德，是以有德；下德不失德，是以無德。",
+   "siku_note": null
+  },
+  {
+   "chapter": 48,
+   "volume": "下篇",
+   "folio": "第十四叶",
+   "pdf_page": "30",
+   "text": "為學日益，為道日損。損之又損，以至於無為。無為而無不為。",
+   "siku_note": null
+  },
+  {
+   "chapter": 63,
+   "volume": "下篇",
+   "folio": "第三十四叶",
+   "pdf_page": "69",
+   "text": "為無為，事無事，味無味。大小多少，報怨以德。圖難於其易，為大於其細；天下難事，必作於易；天下大事，必作於細。是以聖人終不為大，故能成其大。",
+   "siku_note": null
+  },
+  {
+   "chapter": 64,
+   "volume": "下篇",
+   "folio": "第三十五叶",
+   "pdf_page": "72",
+   "text": "合抱之木，生於毫末；九層之臺，起於累土；千里之行，始於足下。為者敗之，執者失之。是以聖人無為，故無敗；無執，故無失。",
+   "siku_note": null
+  }
+ ]
+}
