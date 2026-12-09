@@ -328,7 +328,7 @@ function wireFind(){ wireLeaves();
     $('nf2').onclick = () => { entered = '没找到'; show(stuckHtml()); wireWrite(); };
     $('rest').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'start'}); };
 }
-const SAY = '<div class="quiet">话长的话，可以点键盘上的麦克风，说出来。 · <a href="privacy.html">怎么存</a></div>';
+const SAY = '<div class="quiet">话长的话，可以点键盘上的麦克风，说出来。 · <a href="privacy.html" target="_blank" rel="noopener">怎么存</a></div>';
 function writeHtml(){
   return '<div class="name">' + D.name + (posture ? '<small>' + esc(posture) + '里</small>' : '') + '</div>' +
     '<textarea id="w" aria-label="写一句" maxlength="1000" placeholder="发生了什么，用你自己的话。"></textarea>' + SAY +
