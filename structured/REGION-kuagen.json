@@ -348,6 +348,48 @@
     "linked_to": [],
     "license": "CC0-1.0",
     "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效"
+   },
+   {
+    "trace_id": "T-KUAGEN-014",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-kuagen",
+    "place_type": "region",
+    "date": "2026-12-09",
+    "kind": "body_record",
+    "context": {
+     "posture": "双角式 A",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "是这样子的，我觉得要找跨更其实最初级的就是在这个 Prasarita Padottanasana 双脚式 A 里面找。为什么呢？因为如果你直接去站马步或者站桩，就蹲得很低，其实说你要把蹲得很低本身其实要把腰和臀部松下来嘛，然后才能练这个胯。但是我们一开始松不下来的，我们一般人是紧张的，我们原来基本上都是在用肌肉关节在撑在那里呢，那这样呼吸就不顺了。但这个我发现双脚式 A 它就是个非常好的一个提示，你既可以在双脚打开的这个角度找到承胯的力量，找到这个先是往内，就胯往内，然后再往外撑开圆，这个感觉以右可以说让你的神经放松，就你不害怕嘛，你不会往前往后倒，但是你这个感觉可以很容易找到，然后你再慢慢的把身体直立起来，然后再慢慢就变成站桩了，然后慢慢还可以到那个侧弓步，都是可以从这个双脚式 A 开始的。所以我觉得阿汤的序列它真是有道理的。你看这个提示，他就把它放在对，而且他做了好多遍，对不对？做了好多遍，很好。",
+     "where": "胯根",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片区域，不是标准穴位；不主张这一片有实体边界，不主张放注意力在这里会有任何作用，不推导疗效",
+    "likely_intent": {
+     "system_inference": true,
+     "items": [
+      {
+       "as_written": "跨更",
+       "likely": "胯根",
+       "confidence": "inferred"
+      },
+      {
+       "as_written": "双脚式",
+       "likely": "双角式",
+       "confidence": "confirmed"
+      },
+      {
+       "as_written": "提示",
+       "likely": "体式",
+       "confidence": "confirmed"
+      }
+     ]
+    }
    }
   ]
  },
@@ -395,7 +437,8 @@
    "船式",
    "脚趾蹲",
    "乌鸦式",
-   "桥式"
+   "桥式",
+   "双角式 A"
   ],
   "how": "从只有地方、没写字的记录里长出来的；随机摆，不按次数排"
  },
