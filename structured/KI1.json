@@ -18,6 +18,7 @@
    "id": "F9",
    "text": "坐在地上，双手抱膝。脚趾像手指一样往内卷，足心里那个窝，差不多就是涌泉。",
    "en": "Sit on the floor. Hug your knees. Curl your toes in, the way you curl your fingers. Find the hollow in the centre of your sole. That is roughly Yongquan.",
+   "en_note": "桥的翻译，不是原文",
    "origin": "身体痕迹（一个人在林子里这样找到的）",
    "shown_first": true
   },
@@ -25,18 +26,31 @@
    "id": "F1",
    "text": "湧泉者足心也。",
    "origin": "《灵枢·本輸第二》 · 元刻本 · 第1册第9张左叶 · 逐字照录 A · 只说位置 · 这是古书写的，不是国标定位",
+   "grade": "A",
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
+   "glyph_pending": false,
    "leaf_image": "yuanye/lingshu-yuan-1-09.jpg"
   },
   {
    "id": "F2",
    "text": "在足心陷者中，屈足捲指宛宛中。",
    "origin": "《针灸甲乙经》卷三 · 四库全书本 · 逐字照录 A · 这是古书写的，不是国标定位",
+   "grade": "A",
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
+   "glyph_pending": false,
    "leaf_url": "https://archive.org/details/06049929.cn/page/n106"
   },
   {
    "id": "F4",
    "text": "在足心，屈足踡指取之宛宛中白肉際。",
    "origin": "《针灸大成》卷八 · 转引《神應經》 · 内容 A，字可辨但墨迹不清，字形未逐笔核 · 这是古书写的，不是国标定位",
+   "grade": "A",
+   "grade_level": "recognizable_but_ink_unclear",
+   "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+   "glyph_pending": false,
+   "note": "「屈」墨断、其下「足」半字、「之」草写；字可辨，字形未逐笔核",
    "leaf_url": "https://archive.org/details/02093073.cn/page/n29"
   },
   {
@@ -78,7 +92,9 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第9张左叶",
      "grade": "A",
-     "grade_level": "逐字照录 A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
      "leaf_image": "yuanye/lingshu-yuan-1-09.jpg",
      "frame_percent": [
       [
@@ -102,7 +118,9 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第18张右叶",
      "grade": "A",
-     "grade_level": "逐字照录 A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
      "leaf_image": "yuanye/lingshu-yuan-1-18.jpg",
      "frame_percent": [
       [
@@ -126,7 +144,9 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第30张右叶",
      "grade": "A",
-     "grade_level": "逐字照录 A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
      "leaf_image": "yuanye/lingshu-yuan-1-30.jpg",
      "frame_percent": [
       [
@@ -156,7 +176,9 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第30张右叶",
      "grade": "A",
-     "grade_level": "逐字照录 A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
      "leaf_image": "yuanye/lingshu-yuan-1-30.jpg",
      "frame_percent": [
       [
@@ -192,7 +214,9 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第30张右叶",
      "grade": "A",
-     "grade_level": "逐字照录 A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
      "leaf_image": "yuanye/lingshu-yuan-1-30.jpg",
      "frame_percent": [
       [
@@ -216,7 +240,9 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第37张左叶",
      "grade": "A",
-     "grade_level": "逐字照录 A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
      "leaf_image": "yuanye/lingshu-yuan-1-37.jpg",
      "frame_percent": [
       [
@@ -240,14 +266,10 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第38张右叶",
      "grade": "A",
-     "grade_level": "内容 A，「兎」字原叶不清，字形待核",
-     "glyph_pending": [
-      {
-       "written": "兎",
-       "alt": "兔",
-       "why": "原叶不清，字形待核"
-      }
-     ],
+     "grade_level": "indistinguishable",
+     "grade_label": "内容 A，字形待核",
+     "glyph_pending": true,
+     "note": "「兎」原叶不清（兎／兔），字形待核；保留现写法，不猜",
      "leaf_image": "yuanye/lingshu-yuan-1-38.jpg",
      "frame_percent": [
       [
@@ -271,7 +293,9 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第38张左叶",
      "grade": "A",
-     "grade_level": "逐字照录 A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
      "leaf_image": "yuanye/lingshu-yuan-1-38.jpg",
      "frame_percent": [
       [
@@ -301,7 +325,9 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第1册第41张左叶",
      "grade": "A",
-     "grade_level": "逐字照录 A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
      "leaf_image": "yuanye/lingshu-yuan-1-41.jpg",
      "frame_percent": [
       [
@@ -343,14 +369,10 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第2册第23张右叶",
      "grade": "A",
-     "grade_level": "内容 A，「溫」字原叶不清，字形待核",
-     "glyph_pending": [
-      {
-       "written": "溫",
-       "alt": "温",
-       "why": "原叶不清，字形待核"
-      }
-     ],
+     "grade_level": "indistinguishable",
+     "grade_label": "内容 A，字形待核",
+     "glyph_pending": true,
+     "note": "「溫」原叶不清（溫／温），字形待核；保留现写法，不猜",
      "leaf_image": "yuanye/lingshu-yuan-2-23.jpg",
      "frame_percent": [
       [
@@ -392,7 +414,9 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第2册第26张右叶",
      "grade": "A",
-     "grade_level": "逐字照录 A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
      "leaf_image": "yuanye/lingshu-yuan-2-26.jpg",
      "frame_percent": [
       [
@@ -416,7 +440,9 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第2册第26张右叶",
      "grade": "A",
-     "grade_level": "逐字照录 A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
      "leaf_image": "yuanye/lingshu-yuan-2-26.jpg",
      "frame_percent": [
       [
@@ -446,7 +472,9 @@
      "base_text": "元刻《新刊黄帝内经灵枢》",
      "page": "第2册第42张左叶",
      "grade": "A",
-     "grade_level": "逐字照录 A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
      "leaf_image": "yuanye/lingshu-yuan-2-42.jpg",
      "frame_percent": [
       [
@@ -789,7 +817,7 @@
   "likely_intent": "可选。语音输入可能把字听成同音字，这里放系统推断的本意（as_written 原话里的字 → likely 可能想说的字），system_inference 恒为 true；confidence：confirmed＝留痕的人确认过，inferred＝系统推测。Worker 里新痕迹的同音字另放 structured/likely-intent-traces.json（按 trace_id 对），Worker 原始痕迹不动。只给机器读，页面不显示；observation.what 原话一字不改。"
  },
  "grades": {
-  "A": "对过原叶。分三级，不合并：逐字照录 A＝每个字都能看清、确认原叶字形，页面字形与原叶一致；内容 A，字可辨但墨迹不清，字形未逐笔核＝知道是哪个字，但原叶墨断、半字或草写，无法确认精确字形；内容 A，字形待核＝分不清是哪个字，保留现写法不猜，见 glyph_pending",
+  "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
   "B": "二手录文，未对原叶"
  },
  "explicitly_not_claimed": "不主张穴位实体存在，不推导疗效；找法、断句、相邻表、字表都是可被推翻的整理或判断；「找到了」只说找到了一个点，那个点是不是涌泉不确定"
