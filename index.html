@@ -201,7 +201,7 @@ function tapAt(ev){ const p = at(ev); touchFeel(p);
   notYet(p); }
 /* 走进去：岛先烘成两张图（亮底一张、暗纱一张），和点、名字一起放进一块「地」里；走动只挪这块地，不重画。
    没有退远：人在身体里，不在身体外。捏合只给一点阻力，松手弹回；拖到身体的边，雾慢下来、松手轻轻弹回 */
-const U = .5, WX = -80, WY = -400, CAM = {x:500, y:1470, k:640/innerHeight}, K0 = () => 640/innerHeight, PTR = new Map(); let world = null, raf = 0, glide = 0;
+const U = .5, WX = -80, WY = -400, CAM = {x:500, y:1400, k:640/innerHeight}, K0 = () => 640/innerHeight, PTR = new Map(); let world = null, raf = 0, glide = 0;
 const BX = [290, 710], BY = [140, 1560], RB = 140;  /* 身体的边：镜头中心能走到的范围（单位），RB 是越界时的软度 */
 const rb = (v, lo, hi) => v < lo ? lo - RB*(1 - 1/((lo - v)/RB*.6 + 1)) : v > hi ? hi + RB*(1 - 1/((v - hi)/RB*.6 + 1)) : v;
 function cam(){ if (world) { const S = 1/(CAM.k*U); world.style.transform = 'translate3d(' + (innerWidth/2 - (CAM.x - WX)/CAM.k).toFixed(1) + 'px,' + (innerHeight/2 - (CAM.y - WY)/CAM.k).toFixed(1) + 'px,0) scale(' + S.toFixed(4) + ')'; } }
