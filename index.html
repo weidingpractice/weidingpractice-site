@@ -279,7 +279,9 @@ addEventListener('wheel', ev => { if (!skip(ev)) ev.preventDefault(); }, {passiv
 addEventListener('resize', () => { CAM.k = K0(); cam(); });
 /* 打开一个地方：不退远，只把那个地方挪到屏幕上部，人还在林子里 */
 const _op = openPoint; openPoint = pid => { if (walking() || !world) return _op(pid); const P = PL[pid] || D, q = P.spots.map(ST);
-  CAM.x = q.reduce((a, b) => a + b[0], 0)/q.length; CAM.y = q[0][1] + innerHeight*.28*CAM.k; world.style.transition = 'transform .9s ease'; cam(); setTimeout(() => { world.style.transition = ''; }, 950); return _op(pid); };
+  const spread = Math.max(...q.map(v => v[0])) - Math.min(...q.map(v => v[0]));  /* 两只手心离得远：停在碰的那一只（离镜头近的那只） */
+  const qq = spread > 250 ? [q.reduce((a, b) => Math.abs(b[0] - CAM.x) < Math.abs(a[0] - CAM.x) ? b : a)] : q;
+  CAM.x = qq.reduce((a, b) => a + b[0], 0)/qq.length; CAM.y = qq[0][1] + innerHeight*.28*CAM.k; world.style.transition = 'transform .9s ease'; cam(); setTimeout(() => { world.style.transition = ''; }, 950); return _op(pid); };
 /* ---- 暗处：只看、碰、看同字亮。不能留痕、不能写、不出回声 ---- */
 function darkName(n){ const box = $('dark'), dk = $('dk'); dk.innerHTML = '';
   const chars = [...new Set(n)], comp = chars.map(c => [c, [...new Set(DARK.filter(d => d[2] !== n && d[2].includes(c)).map(d => d[2]))]]).filter(x => x[1].length);
