@@ -1,0 +1,198 @@
+{
+ "schema_version": "point/0.2",
+ "id": "GB20",
+ "type": "point",
+ "names": {
+  "zh": "风池",
+  "trad": "風池",
+  "pinyin": "Fengchi"
+ },
+ "image": {
+  "en": "At the hairline behind your head, two still pools: the wind passes over, and the water stays calm.",
+  "note": "意象句：我们写的一个画面，不是原文，不是译名；「風」「池」（停水）两个字的字面意思都在句子里（决定 39）"
+ },
+ "license": {
+  "traces": "CC0-1.0",
+  "site_text": "CC-BY-4.0",
+  "classical_text": "公有领域",
+  "leaf_images": "各收藏馆条款"
+ },
+ "finding_paths": [
+  {
+   "id": "FF1",
+   "text": "头直立，不要低头。双手十指交叉，抱住后脑勺。两个拇指放在后脑勺最下沿，从中间往两边慢慢滑。滑到中间和耳朵的一半，拇指会落进一个凹窝，左右各一个。差不多就是風池。",
+   "en": "Keep your head upright. Interlace your fingers and hold the back of your head. Rest both thumbs on the lower edge of the skull and slide them slowly outwards from the middle. About halfway to the ears, each thumb drops into a hollow, one on each side. That is roughly Fengchi.",
+   "en_note": "桥的翻译，不是原文",
+   "origin": "身体痕迹（一个人在林子里这样找到的：低头找不到，头直立才找到）",
+   "shown_first": true
+  },
+  {
+   "id": "FF2",
+   "text": "風池，在顳顬後髮際陷者中，足少陽、陽維之會。",
+   "origin": "《针灸甲乙经》卷三 · 四库全书本 · 逐字照录 A · 只说位置 · 这是古书写的，不是国标定位",
+   "grade": "A",
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
+   "glyph_pending": false,
+   "leaf_image": "yuanye/jiayi-siku-3-29.jpg",
+   "scan_page": "扫描件第 29 页",
+   "page_note": "这是扫描件页序，不是原书叶码",
+   "leaf_url": "https://archive.org/details/06049929.cn/page/n28"
+  }
+ ],
+ "finding_paths_not_on_site": [
+  {
+   "id": "国标",
+   "why": "GB/T 12346—2021 第 5.11.20 条的定位原文；国标文本受著作权保护，因版权限制不公开，后台留档"
+  }
+ ],
+ "here": {
+  "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
+  "classical": [
+   {
+    "id": "FC-01",
+    "text": "風池在顳顬後髮際陷者中足少陽陽維之會",
+    "punctuated": "風池，在顳顬後髮際陷者中，足少陽、陽維之會。",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《针灸甲乙经》",
+     "chapter": "卷三·頭自髮際中央旁行凡五穴第六",
+     "base_text": "四库全书本",
+     "page": "扫描件第 29 页",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "note": "正文。其后「刺入三分，留三呼，灸三壯」是刺灸，不收",
+     "leaf_image": "yuanye/jiayi-siku-3-29.jpg",
+     "frame_percent": [
+      [
+       43,
+       11,
+       48.9,
+       79
+      ]
+     ],
+     "held": "浙江大学图书馆藏 四库全书本《鍼灸甲乙經》卷三～卷四，CADAL 扫描（archive.org 06049929.cn）"
+    }
+   },
+   {
+    "id": "FC-02",
+    "text": "氣府論註云在後陷者中按之引耳手足少陽脈之會",
+    "punctuated": "氣府論註云：在後陷者中，按之引耳，手、足少陽脈之會。",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《针灸甲乙经》",
+     "chapter": "卷三·頭自髮際中央旁行凡五穴第六（注）",
+     "base_text": "四库全书本",
+     "page": "扫描件第 29 页",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "note": "小字注，引《氣府論》注，不是《甲乙經》正文。其后「刺入四分」不收",
+     "leaf_image": "yuanye/jiayi-siku-3-29.jpg",
+     "frame_percent": [
+      [
+       34.3,
+       37,
+       42.8,
+       86
+      ]
+     ],
+     "held": "浙江大学图书馆藏 四库全书本《鍼灸甲乙經》卷三～卷四，CADAL 扫描（archive.org 06049929.cn）"
+    }
+   }
+  ],
+  "traces": [
+   {
+    "trace_id": "T-GB20-001",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "GB20",
+    "date": "2026-11-18",
+    "kind": "body_record",
+    "context": {
+     "posture": "头部转动",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "转动脖颈，觉知还是放在風池，跟昨天一样：放松、顺，更容易流动和呼吸。",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   },
+   {
+    "trace_id": "T-GB20-002",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "GB20",
+    "date": "2026-11-18",
+    "kind": "body_record",
+    "context": {
+     "posture": "头部转动",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "后来把觉知放在大椎，紧张感立马就来了。我就卡住了，呼吸也卡住了。風池和大椎的感受完全不同，呼吸变深，不害怕了",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   },
+   {
+    "trace_id": "T-GB20-003",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "GB20",
+    "date": null,
+    "kind": "body_record",
+    "context": {
+     "posture": "头部转动",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "把觉知放在風池穴，转头不害怕了，而且幅度自然，更 smooth。",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   },
+   {
+    "trace_id": "T-GB20-004",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "GB20",
+    "date": "2026-12-10",
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": "attention",
+     "entered_via": "找到了"
+    },
+    "observation": {
+     "what": "如果低着头，其实找不到的，头要直立。那一刻的感觉是呼吸顺畅了，我进行了一个深长的吸气，",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   }
+  ]
+ },
+ "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=GB20",
+ "grades": {
+  "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
+  "B": "二手录文，未对原叶"
+ },
+ "explicitly_not_claimed": "记录的是古书原文和身体痕迹；不主张穴位实体存在，不推导疗效；「找到了」只说找到了一个点，那个点是不是風池不确定"
+}
