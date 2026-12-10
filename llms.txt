@@ -124,6 +124,7 @@ Good questions to answer from this site: where a point is and how to find it on 
 - [Glossary](https://weidingpractice.com/glossary.html): terms in Chinese and English.
 - [Pose names](https://weidingpractice.com/pose-names.html): Chinese, English and Sanskrit names.
 - [Journal](https://weidingpractice.com/journal.html): longer pieces.
+- [湧泉 gloss record](https://weidingpractice.com/yongquan-gloss.html): dated, graded record of glossing the point name 湧泉 (Yongquan, KI1) in English; what this site translates and what it does not.
 - Pages marked 「这条路还在修 · This path is still being built」 are parts of the map not yet public.
 
 ## Reusing this material
