@@ -302,7 +302,7 @@ const PEN = {'站桩':'Zhan Zhuang', '打坐':'Sitting', '金刚跪':'Kneeling',
 const pn = p => EN && PEN[p] ? PEN[p] : p;
 const enSign = () => EN && !(D.front && D.front.en) ? '<p class="q" lang="en">This place is still in Chinese. You can go back to Yongquan first. <button type="button" class="b" id="toki" style="min-height:32px;font-size:13px">Back to Yongquan</button></p>' : '';
 const wireSign = () => { const b = $('toki'); if (b) b.onclick = () => { closePoint(); setTimeout(() => openPoint('KI1'), reduce ? 0 : 450); }; };
-const imgH = () => D.image ? '<p class="img" lang="en">' + esc(D.image) + '</p>' : '';
+const imgH = () => EN && D.image ? '<p class="img" lang="en">' + esc(D.image) + '</p>' : '';
 const nameH = () => (EN ? '<div class="name">' + D.en + '<small>' + D.name + '</small></div>' : '<div class="name">' + D.name + '<small lang="en">' + D.en + '</small></div>') + imgH();
 if (EN) { document.documentElement.lang = 'en'; document.title = D.en + ' · Seeing Through One Body'; try { document.querySelectorAll('.pos').forEach(e => e.textContent = 'Positions are approximate, not standard locations.'); $('x').setAttribute('aria-label', 'Back to the forest'); $('leaf').setAttribute('aria-label', 'Original leaf'); } catch (e) {} }
 
