@@ -63,7 +63,7 @@ button.b{font:inherit;font-size:15px;min-height:44px;padding:.3rem 1.1rem;border
 button.b.solid{background:#e9c98f;color:#0b1312;border-color:#e9c98f}
 textarea,input[type=text]{width:100%;font:inherit;font-size:16px;background:#0b1312;color:#dfe8e3;border:1px solid rgba(201,214,207,.3);border-radius:8px;padding:.6rem;margin-top:.3rem}
 textarea{min-height:6rem}
-.quiet{font-size:12.5px;color:#7f918a;line-height:1.6;margin-top:.4rem}.quiet a{color:#9fb0a8}
+.quiet{font-size:12.5px;color:#7f918a;line-height:1.6;margin-top:.4rem}.chips{display:flex;gap:.45rem;margin:.55rem 0 0;flex-wrap:wrap}.chip{font:inherit;font-size:13.5px;min-height:34px;padding:.15rem .85rem;border-radius:999px;border:1px dashed rgba(201,214,207,.35);background:none;color:#b9c8c1;cursor:pointer}.quiet a{color:#9fb0a8}
 .mine{border-left:2px solid #e9c98f;padding-left:.8rem;margin:.4rem 0 .8rem}
 .ddj{margin:1.2rem 0 .4rem;padding:.9rem 0 .2rem;border-top:1px solid rgba(201,214,207,.14)}.ddj .gu{font-size:17px;line-height:1.9;letter-spacing:.06em}.ddj .sup{margin-top:.5rem;background:none;border:0;padding:.3rem 0;color:#c9b27f;font-size:13px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:32px}
 .again{margin-top:1.4rem;padding-top:.8rem;border-top:1px solid rgba(201,214,207,.14)}
@@ -342,26 +342,23 @@ function findHtml(){
 }
 function wireFind(){ wireLeaves(); wireSign();
   $('yf').onclick = () => { entered = '找到了'; show(writeHtml()); wireWrite(); };
-  $('nf').onclick = () => { if (!$('rest')) { entered = '没找到'; show(stuckHtml()); wireWrite(); return; } $('rest').open = true; const row = $('nf').parentNode;
-    row.innerHTML = '<button type="button" class="b" id="nf2">' + T('还是没找到', 'Still not') + '</button><button type="button" class="b solid" id="yf2">' + T('这回找到了', 'Found it now') + '</button>';
-    $('yf2').onclick = () => { entered = '找到了'; show(writeHtml()); wireWrite(); };
-    $('nf2').onclick = () => { entered = '没找到'; show(stuckHtml()); wireWrite(); };
-    $('rest').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'start'}); };
+  $('nf').onclick = () => { entered = '没找到'; show(stuckHtml()); wireWrite(); };  /* 没找到就直接请他说一句，用来改找法（2026-12-10） */
 }
 const SAY = '<div class="quiet">' + T('话长的话，可以点键盘上的麦克风，说出来。', 'If it is long, tap the microphone on your keyboard and say it.') + ' · <a href="privacy.html" target="_blank" rel="noopener">' + T('怎么存', 'How it is kept') + '</a></div>';
 function writeHtml(){
   return '<div class="name">' + (EN ? D.en : D.name) + (posture ? '<small>' + T(esc(posture) + '里', 'in ' + esc(pn(posture))) + '</small>' : '') + '</div>' + (posture ? '' : enSign()) + (D.noFind && !posture ? '<p class="q">' + esc(D.attn) + '</p>' : '') +
-    '<textarea id="w" data-w="1" aria-label="' + T('写一句', 'Write a line') + '" maxlength="1000" placeholder="' + T('这一刻，身体有什么感觉？', 'What do you notice? Nothing counts too.') + '"></textarea>' + SAY +
-    '<div class="row"><button type="button" class="b" id="unc">' + T('说不清', "Can't say") + '</button><button type="button" class="b solid" id="put">' + T('放下', 'Let it be') + '</button></div>';
+    '<textarea id="w" data-w="1" aria-label="' + T('写一句', 'Write a line') + '" maxlength="1000" placeholder="' + T('注意到了什么？什么都没有，也算。', 'What do you notice? Nothing counts too.') + '"></textarea>' +
+    '<div class="chips">' + [T('什么都没有', 'Nothing'), T('说不清', "Can't say")].map(c => '<button type="button" class="chip" data-c="' + c + '">' + c + '</button>').join('') + '</div>' + SAY +
+    '<div class="row"><button type="button" class="b solid" id="put">' + T('放下', 'Leave it here') + '</button></div>';
 }
 function stuckHtml(){
-  return '<div class="name">' + (EN ? D.en : D.name) + '</div><p class="t">' + T('试了哪种？卡在哪里？', 'Which way did you try? Where did you get stuck?') + '</p>' +
+  return '<div class="name">' + (EN ? D.en : D.name) + '</div><p class="t">' + T('没找到？说一句，我们来改找法。', "Didn't find it? Tell us, and we'll fix the way we explain it.") + '</p>' +
     '<textarea id="w" data-w="1" aria-label="' + T('卡在哪里', 'Where you got stuck') + '" maxlength="1000"></textarea>' + SAY +
-    '<div class="row"><button type="button" class="b solid" id="put">' + T('放下', 'Let it be') + '</button></div>';
+    '<div class="row"><button type="button" class="b solid" id="put">' + T('放下', 'Leave it here') + '</button></div>';
 }
 function wireWrite(){ wireSign(); const ta = $('w'); if (DRAFT && !ta.value && ta.dataset.w === '1') ta.value = DRAFT;
   const put = w => { w = w.trim(); if (!w && entered !== '没找到') { ta.focus(); return; } DRAFT = ''; leave(w); };
-  $('put').onclick = () => put(ta.value); if ($('unc')) $('unc').onclick = () => put(ta.value.trim() || T('说不清', "Can't say"));
+  $('put').onclick = () => put(ta.value); document.querySelectorAll('.chip[data-c]').forEach(b => b.onclick = () => { ta.value = b.dataset.c; ta.focus(); });
   setTimeout(() => ta.focus({preventScroll:true}), 60); }
 
 /* ---- 存：原话一字不改；找到了／没找到、姿势是本人点的，不是系统分类 ---- */
@@ -393,7 +390,7 @@ function ddjHtml(){ if (!DDJ.length) return ''; const d = ddjToday();
     (first && !supDone ? '<button type="button" class="sup" id="sup">' + T('再补一句', 'Add one more line') + '</button>' : '') + '</div>'; }
 let supDone = false;
 function supWrite(){ show('<div class="name">' + D.name + '</div>' + (sent && sent.w ? '<div class="mine"><div class="t">「' + esc(sent.w) + '」</div></div>' : '') +
-  '<textarea id="w" aria-label="' + T('再补一句', 'Add one more line') + '" maxlength="1000"></textarea>' + SAY + '<div class="row"><button type="button" class="b solid" id="put">' + T('放下', 'Let it be') + '</button></div>');
+  '<textarea id="w" aria-label="' + T('再补一句', 'Add one more line') + '" maxlength="1000"></textarea>' + SAY + '<div class="row"><button type="button" class="b solid" id="put">' + T('放下', 'Leave it here') + '</button></div>');
   const ta = $('w'); setTimeout(() => ta.focus({preventScroll:true}), 60);
   $('put').onclick = () => { const w = ta.value.trim(); if (!w) { ta.focus(); return; }
     post('/trace', {consent:true, what:w, supplement_to:first, context:{entered_via:null, attention:'attention', posture:posture}}).then(r => {
