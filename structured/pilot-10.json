@@ -27,7 +27,7 @@
       {
         "src_id": "liver-route-jimai",
         "book": "肝经循行（《中华传世藏书·子部·中医》所收注文）",
-        "text": "循股内之阴包、五里、阴廉，上会于足太阴之冲门、府舍，入阴毛中之急脉。",
+        "text": "循股内之阴包、五里、阴廉，上会于足太阴之衝門、府舍，入阴毛中之急脉。",
         "provenance": "SRC 第 281 行",
         "flags": {
           "zhu": true,
@@ -71,11 +71,11 @@
       {
         "src_id": "jiayi-fengchi",
         "book": "《针灸甲乙经》卷三·头自发际中央旁行凡五穴第六",
-        "text": "风池，在颞颥后发际陷者中，足少阳、阳维之会。……《气府论》注云：在后陷者中，按之引耳，手、足少阳脉之会。",
+        "text": "風池，在颞颥后发际陷者中，足少阳、阳维之会。……《气府论》注云：在后陷者中，按之引耳，手、足少阳脉之会。",
         "provenance": "SRC 第 269 行",
         "flags": null,
         "textEn": null,
-        "lead": "最早写出风池位置的条文。没有提任何肌肉，只说在发际的凹陷里；还给了古书里唯一的手感：按下去，感觉往耳朵里走。",
+        "lead": "最早写出風池位置的条文。没有提任何肌肉，只说在发际的凹陷里；还给了古书里唯一的手感：按下去，感觉往耳朵里走。",
         "leadEn": "The earliest text to locate Fengchi. It names no muscles, only a hollow at the hairline, and gives the one tactile sign in the old texts: press it and the feeling draws into the ear.",
         "note": "这是体系自己的引语，不是古籍原文"
       }
@@ -151,7 +151,7 @@
       {
         "src_id": "lingshu-benshu-laogong",
         "book": "《灵枢·本输》",
-        "text": "溜于劳宫，劳宫，掌中中指本节之内间也，为荥。",
+        "text": "溜于勞宮，勞宮，掌中中指本节之内间也，为荥。",
         "provenance": "SRC 第 314 行",
         "flags": null,
         "textEn": null,
@@ -365,7 +365,7 @@
       {
         "src_id": "huangting-wai-dantian",
         "book": "《黄庭外景经》",
-        "text": "上有黄庭，下有关元，前有幽阙，后有命门。嘘吸庐外，出入丹田。",
+        "text": "上有黄庭，下有關元，前有幽阙，后有命門。嘘吸庐外，出入丹田。",
         "provenance": "SRC 第 272 行",
         "flags": null,
         "textEn": null,
@@ -433,11 +433,11 @@
       {
         "src_id": "lingshu-hanre-guanyuan",
         "book": "《灵枢·寒热病》",
-        "text": "脐下三寸，关元也。",
+        "text": "脐下三寸，關元也。",
         "provenance": "SRC 第 273 行",
         "flags": null,
         "textEn": null,
-        "lead": "医书里的位置：脐下三寸是关元：",
+        "lead": "医书里的位置：脐下三寸是關元：",
         "leadEn": "The position in the medical classics: three cun below the navel is Guanyuan:",
         "note": "这是体系自己的引语，不是古籍原文"
       },
@@ -477,7 +477,7 @@
       {
         "src_id": "wanbing-huichun",
         "book": "龚廷贤《万病回春》（见《中华传世藏书》所收本）",
-        "text": "气海穴在脐下一寸五分，丹田在脐下二寸，关元在脐下三寸。",
+        "text": "氣海穴在脐下一寸五分，丹田在脐下二寸，關元在脐下三寸。",
         "provenance": "SRC 第 303 行",
         "flags": {
           "todo": true
@@ -536,7 +536,7 @@
     "name_en": "Huantiao",
     "meridian": "gb",
     "finding_guide": {
-      "find": "侧躺，上面那条腿弯起来。摸到屁股外侧最鼓的那块骨头。从它最鼓的那一点，往尾骨的方向滑。指头会掉进一个深窝。差不多就是环跳。",
+      "find": "侧躺，上面那条腿弯起来。摸到屁股外侧最鼓的那块骨头。从它最鼓的那一点，往尾骨的方向滑。指头会掉进一个深窝。差不多就是環跳。",
       "findEn": "Lie on your side, top knee bent. Find the bone that sticks out most on the outside of your hip. From its highest point, slide towards your tailbone. Feel your finger drop into a deep hollow. That is roughly Huantiao.",
       "origin": "体系自己"
     },
@@ -544,14 +544,14 @@
       {
         "src_id": "jiayi-huantiao",
         "book": "《针灸甲乙经》卷三",
-        "text": "环跳，在髀枢中，侧卧伸下足屈上足取之，足少阳脉气所发。",
+        "text": "環跳，在髀枢中，侧卧伸下足屈上足取之，足少阳脉气所发。",
         "provenance": "SRC 第 279 行",
         "flags": {
           "todo": true,
           "flag": "版本页码待核"
         },
         "textEn": null,
-        "lead": "《甲乙经》说环跳就在髀枢中，在大腿外侧，不是前面的胯根：",
+        "lead": "《甲乙经》说環跳就在髀枢中，在大腿外侧，不是前面的胯根：",
         "leadEn": "The Jiayi jing places Huantiao within the bi shu, on the outside of the thigh, not at the kua root in front:",
         "note": "这是体系自己的引语，不是古籍原文"
       },
