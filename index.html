@@ -337,7 +337,7 @@ function restHtml(open){ if (!D.rest.length) return '';
 function findHtml(){
   return nameH() + enSign() +
     '<p class="lab">' + esc(EN && D.frontLabelEn ? D.frontLabelEn : D.frontLabel) + '</p><p class="t"' + (EN && D.front.en ? ' lang="en"' : '') + '>' + esc(EN && D.front.en ? D.front.en : D.front.text) + '</p>' +
-    '<p class="q">' + T('不用按，把注意力放在那里。闭上眼睛，感受身体。', 'No need to press. Put your attention there. Close your eyes. Feel your body.') + '</p>' + restHtml(false) +
+    restHtml(false) +
     '<div class="row"><button type="button" class="b" id="nf">' + T('没找到', "Didn't find it") + '</button><button type="button" class="b solid" id="yf">' + T('找到了', 'Found it') + '</button></div>';
 }
 function wireFind(){ wireLeaves(); wireSign();
