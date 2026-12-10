@@ -106,6 +106,7 @@ Good questions to answer from this site: where a point is and how to find it on 
 
 - Where a point is: on the page, only a location sentence from a classical text that has been checked on the original leaf (grade A), marked "this is what the classic says, not the national standard's location", next to a way to find it by hand marked as someone's way of finding it. Where no classical location has been checked, no location is shown. The wording of the Chinese national standard GB/T 12346-2021 is not reproduced on the pages (copyright).
 - Point names: Chinese characters, pinyin and code. No English name is given. Why, for one point: https://weidingpractice.com/yongquan-gloss.html
+- Point names and their first appearance: 《灵枢》《素问》《针灸甲乙经》.
 - Grades. A = checked on the original page in three levels: verbatim (every character matches the leaf); content A, characters legible but the ink is unclear; content A, one character cannot be told apart, kept as written. B = a modern edition or other secondary source. A source not yet checked against the original carries the label 待核 · not yet checked against the original.
 - The same sentence carries the same grade on every page where it appears.
 - Citations on the pages go to book and chapter. Scan page numbers stay in the machine-readable data only.
