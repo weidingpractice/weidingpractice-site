@@ -291,7 +291,7 @@ function darkName(n){ const box = $('dark'), dk = $('dk'); dk.innerHTML = '';
 const EN_OK = true;
 const EN = EN_OK && (/[?&]lang=en\b/.test(location.search) || (!/[?&]lang=zh\b/.test(location.search) && !/^zh/i.test(navigator.language || '')));
 const T = (zh, en) => EN ? en : zh;
-const PEN = {'站桩':'Standing post', '打坐':'Sitting', '金刚跪':'Kneeling', '下犬式':'Downward dog', '猫式':'Cat'};
+const PEN = {'站桩':'Zhan Zhuang', '打坐':'Sitting', '金刚跪':'Kneeling', '下犬式':'Downward dog', '猫式':'Cat'};
 const pn = p => EN && PEN[p] ? PEN[p] : p;
 const nameH = () => EN ? '<div class="name">' + D.en + '<small>' + D.name + '</small></div>' : '<div class="name">' + D.name + '<small lang="en">' + D.en + '</small></div>';
 if (EN) { document.documentElement.lang = 'en'; try { $('x').setAttribute('aria-label', 'Back to the forest'); $('leaf').setAttribute('aria-label', 'Original leaf'); } catch (e) {} }
@@ -342,12 +342,12 @@ const SAY = '<div class="quiet">' + T('话长的话，可以点键盘上的麦�
 function writeHtml(){
   return '<div class="name">' + (EN ? D.en : D.name) + (posture ? '<small>' + T(esc(posture) + '里', 'in ' + esc(pn(posture))) + '</small>' : '') + '</div>' + (D.noFind && !posture ? '<p class="q">' + esc(D.attn) + '</p>' : '') +
     '<textarea id="w" data-w="1" aria-label="' + T('写一句', 'Write a line') + '" maxlength="1000" placeholder="' + T('发生了什么，用你自己的话。', 'What happened, in your own words.') + '"></textarea>' + SAY +
-    '<div class="row"><button type="button" class="b" id="unc">' + T('说不清', "Can't say") + '</button><button type="button" class="b solid" id="put">' + T('放下', 'Leave it') + '</button></div>';
+    '<div class="row"><button type="button" class="b" id="unc">' + T('说不清', "Can't say") + '</button><button type="button" class="b solid" id="put">' + T('放下', 'Let it be') + '</button></div>';
 }
 function stuckHtml(){
   return '<div class="name">' + (EN ? D.en : D.name) + '</div><p class="t">' + T('试了哪种？卡在哪里？', 'Which way did you try? Where did you get stuck?') + '</p>' +
     '<textarea id="w" data-w="1" aria-label="' + T('卡在哪里', 'Where you got stuck') + '" maxlength="1000"></textarea>' + SAY +
-    '<div class="row"><button type="button" class="b solid" id="put">' + T('放下', 'Leave it') + '</button></div>';
+    '<div class="row"><button type="button" class="b solid" id="put">' + T('放下', 'Let it be') + '</button></div>';
 }
 function wireWrite(){ const ta = $('w'); if (DRAFT && !ta.value && ta.dataset.w === '1') ta.value = DRAFT;
   const put = w => { w = w.trim(); if (!w && entered !== '没找到') { ta.focus(); return; } DRAFT = ''; leave(w); };
@@ -383,7 +383,7 @@ function ddjHtml(){ if (!DDJ.length) return ''; const d = ddjToday();
     (first && !supDone ? '<button type="button" class="sup" id="sup">' + T('再补一句', 'Add one more line') + '</button>' : '') + '</div>'; }
 let supDone = false;
 function supWrite(){ show('<div class="name">' + D.name + '</div>' + (sent && sent.w ? '<div class="mine"><div class="t">「' + esc(sent.w) + '」</div></div>' : '') +
-  '<textarea id="w" aria-label="' + T('再补一句', 'Add one more line') + '" maxlength="1000"></textarea>' + SAY + '<div class="row"><button type="button" class="b solid" id="put">' + T('放下', 'Leave it') + '</button></div>');
+  '<textarea id="w" aria-label="' + T('再补一句', 'Add one more line') + '" maxlength="1000"></textarea>' + SAY + '<div class="row"><button type="button" class="b solid" id="put">' + T('放下', 'Let it be') + '</button></div>');
   const ta = $('w'); setTimeout(() => ta.focus({preventScroll:true}), 60);
   $('put').onclick = () => { const w = ta.value.trim(); if (!w) { ta.focus(); return; }
     post('/trace', {consent:true, what:w, supplement_to:first, context:{entered_via:null, attention:'attention', posture:posture}}).then(r => {
