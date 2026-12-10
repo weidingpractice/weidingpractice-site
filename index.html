@@ -294,7 +294,7 @@ function darkName(n){ const box = $('dark'), dk = $('dk'); dk.innerHTML = '';
     (comp.length ? '<div class="dkl">' + T('这是拆字，不是回声', 'These are characters taken apart, not echoes') + '</div><div class="dkq">' + T('同一个字，还出现在这几个名字里：', 'The same character also appears in these names:') + '</div>' + comp.map(([c, ns]) => '<div class="dkc"><b>' + esc(c) + '</b>　' + ns.map(esc).join('、') + '</div>').join('') : '');
   box.classList.add('on'); box.querySelector('.dkx').onclick = () => { box.classList.remove('on'); dk.innerHTML = ''; }; }
 
-/* ---- 英文界面（owner 2026-12-10）：只翻按钮、提示、知情那一句；古书原文、痕迹原话不翻。只在 EN_OK 的页开 ---- */
+/* ---- 英文界面（2026-12-10）：只翻按钮、提示、知情那一句；古书原文、痕迹原话不翻。只在 EN_OK 的页开 ---- */
 const EN_OK = false;
 const EN = EN_OK && (/[?&]lang=en\b/.test(location.search) || (!/[?&]lang=zh\b/.test(location.search) && !/^zh/i.test(navigator.language || '')));
 const T = (zh, en) => EN ? en : zh;
@@ -314,8 +314,8 @@ function openPoint(pid){ if (document.body.classList.contains('walk')) return; s
   if (pid && PL[pid]) { D = PL[pid]; POINT = D.id; live = null; }
   fig.querySelectorAll('.spot').forEach(g => g.classList.toggle('off', g.dataset.pid !== D.id));
   document.body.classList.add('walk'); layer = 1; first = null; posture = null; entered = null; DRAFT = ''; hpush();
-  setTimeout(() => { if (D.noFind) { show(writeHtml()); wireWrite(); } else { show(findHtml()); wireFind(); } }, reduce ? 0 : 900); }  /* 脖子不用找：碰了直接写（第 132 项） */
-/* 返回键（owner 2026-12-09 07:12：Google App 左下角箭头直接把页面关了）：碰一处、写一句各记一步；返回从写一句回到找法，再返回回到林子；写了一半的字留着 */
+  setTimeout(() => { if (D.noFind) { show(writeHtml()); wireWrite(); } else { show(findHtml()); wireFind(); } }, reduce ? 0 : 900); }  /* 脖子不用找：碰了直接写 */
+/* 返回键（2026-12-09 07:12：Google App 左下角箭头直接把页面关了）：碰一处、写一句各记一步；返回从写一句回到找法，再返回回到林子；写了一半的字留着 */
 let HS = 0, IGN = 0, STEP = '', DRAFT = '';
 function hpush(){ try { history.pushState({wd: 1}, ''); HS++; } catch (e) {} }
 function closePoint(){ panel.classList.remove('on'); document.body.classList.remove('walk'); setTimeout(() => { panel.innerHTML = ''; }, 400);
