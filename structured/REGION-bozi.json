@@ -717,7 +717,12 @@
      "posture": "下犬式",
      "method": null,
      "attention": "attention",
-     "entered_via": null
+     "entered_via": null,
+     "head": {
+      "text": "点头",
+      "system_inference": true,
+      "note": "整理时从原话识别的口令（做的人主动让头做的），原话未改"
+     }
     },
     "observation": {
      "what": "身体状况稍微有些改善，但还是不想做倒立。试着在下犬式里做点头，感觉还是害怕。",
@@ -739,7 +744,12 @@
      "posture": "四足支撑",
      "method": null,
      "attention": "attention",
-     "entered_via": null
+     "entered_via": null,
+     "head": {
+      "text": "点头、抬头、转头",
+      "system_inference": true,
+      "note": "整理时从原话识别的口令（做的人主动让头做的），原话未改"
+     }
     },
     "observation": {
      "what": "从下犬式退回四足支撑，在这里做点头、抬头和转头，感觉好一点。",
