@@ -104,9 +104,11 @@ Good questions to answer from this site: where a point is and how to find it on 
 
 ## How the facts are checked
 
-- Point locations: verbatim from the Chinese national standard GB/T 12346-2021 《经穴名称与定位》, with clause and page; English location wording follows the WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008) where it has been checked, and is otherwise the site's own translation.
-- Point names and their first appearance: 《灵枢》《素问》《针灸甲乙经》.
-- Every sourced statement is graded: A = the original passage has been read word for word, with page; B = consistent secondary sources, original still to be checked. C-grade material is never used.
+- Where a point is: on the page, only a location sentence from a classical text that has been checked on the original leaf (grade A), marked "this is what the classic says, not the national standard's location", next to a way to find it by hand marked as someone's way of finding it. Where no classical location has been checked, no location is shown. The wording of the Chinese national standard GB/T 12346-2021 is not reproduced on the pages (copyright).
+- Point names: Chinese characters, pinyin and code. No English name is given. Why, for one point: https://weidingpractice.com/yongquan-gloss.html
+- Grades. A = checked on the original page in three levels: verbatim (every character matches the leaf); content A, characters legible but the ink is unclear; content A, one character cannot be told apart, kept as written. B = a modern edition or other secondary source. A source not yet checked against the original carries the label 待核 · not yet checked against the original.
+- The same sentence carries the same grade on every page where it appears.
+- Citations on the pages go to book and chapter. Scan page numbers stay in the machine-readable data only.
 - Source checks are published as their own pages: https://weidingpractice.com/checks.html
 - Words of modern teachers and authors: only from their published books, quoted word for word in the original language, with title, edition and page, so anyone can turn to the same page. For an e-book, which has no pages, the chapter and section stand in for the page, and the verbatim quotation lets anyone search the e-book for the same place. No social-media posts, videos, podcasts, interviews or paraphrases.
 - Modern research: only what is established, from a systematic review, a meta-analysis or a standard textbook, stated as what was measured and never as advice. Single studies and hypotheses are not used, however interesting.
