@@ -300,6 +300,8 @@ const EN = EN_OK && (/[?&]lang=en\b/.test(location.search) || (!/[?&]lang=zh\b/.
 const T = (zh, en) => EN ? en : zh;
 const PEN = {'站桩':'Zhan Zhuang', '打坐':'Sitting', '金刚跪':'Kneeling', '下犬式':'Downward dog', '猫式':'Cat'};
 const pn = p => EN && PEN[p] ? PEN[p] : p;
+const enSign = () => EN && !(D.front && D.front.en) ? '<p class="q" lang="en">This place is still in Chinese. You can go back to Yongquan first. <button type="button" class="b" id="toki" style="min-height:32px;font-size:13px">Back to Yongquan</button></p>' : '';
+const wireSign = () => { const b = $('toki'); if (b) b.onclick = () => { closePoint(); setTimeout(() => openPoint('KI1'), reduce ? 0 : 450); }; };
 const nameH = () => EN ? '<div class="name">' + D.en + '<small>' + D.name + '</small></div>' : '<div class="name">' + D.name + '<small lang="en">' + D.en + '</small></div>';
 if (EN) { document.documentElement.lang = 'en'; document.title = D.en + ' · Seeing Through One Body'; try { document.querySelectorAll('.pos').forEach(e => e.textContent = 'Positions are approximate, not standard locations.'); $('x').setAttribute('aria-label', 'Back to the forest'); $('leaf').setAttribute('aria-label', 'Original leaf'); } catch (e) {} }
 
@@ -332,12 +334,12 @@ function restHtml(open){ if (!D.rest.length) return '';
     D.rest.map(r => '<div class="item"><div class="' + (r.gu || r.id === 'F1' || r.id === 'F2' || r.id === 'F3' || r.id === 'F4' ? 'gu' : 't') + '">' + esc(r.text) + '</div>' + srcLine(r) + '</div>').join('') + '</details>';
 }
 function findHtml(){
-  return nameH() +
+  return nameH() + enSign() +
     '<p class="lab">' + esc(EN && D.frontLabelEn ? D.frontLabelEn : D.frontLabel) + '</p><p class="t"' + (EN && D.front.en ? ' lang="en"' : '') + '>' + esc(EN && D.front.en ? D.front.en : D.front.text) + '</p>' +
     '<p class="q">' + T('不用按，把注意力放在那里。闭上眼睛，感受身体。', 'No need to press. Put your attention there. Close your eyes. Feel your body.') + '</p>' + restHtml(false) +
     '<div class="row"><button type="button" class="b" id="nf">' + T('没找到', "Didn't find it") + '</button><button type="button" class="b solid" id="yf">' + T('找到了', 'Found it') + '</button></div>';
 }
-function wireFind(){ wireLeaves();
+function wireFind(){ wireLeaves(); wireSign();
   $('yf').onclick = () => { entered = '找到了'; show(writeHtml()); wireWrite(); };
   $('nf').onclick = () => { if (!$('rest')) { entered = '没找到'; show(stuckHtml()); wireWrite(); return; } $('rest').open = true; const row = $('nf').parentNode;
     row.innerHTML = '<button type="button" class="b" id="nf2">' + T('还是没找到', 'Still not') + '</button><button type="button" class="b solid" id="yf2">' + T('这回找到了', 'Found it now') + '</button>';
@@ -347,7 +349,7 @@ function wireFind(){ wireLeaves();
 }
 const SAY = '<div class="quiet">' + T('话长的话，可以点键盘上的麦克风，说出来。', 'If it is long, tap the microphone on your keyboard and say it.') + ' · <a href="privacy.html" target="_blank" rel="noopener">' + T('怎么存', 'How it is kept') + '</a></div>';
 function writeHtml(){
-  return '<div class="name">' + (EN ? D.en : D.name) + (posture ? '<small>' + T(esc(posture) + '里', 'in ' + esc(pn(posture))) + '</small>' : '') + '</div>' + (D.noFind && !posture ? '<p class="q">' + esc(D.attn) + '</p>' : '') +
+  return '<div class="name">' + (EN ? D.en : D.name) + (posture ? '<small>' + T(esc(posture) + '里', 'in ' + esc(pn(posture))) + '</small>' : '') + '</div>' + (posture ? '' : enSign()) + (D.noFind && !posture ? '<p class="q">' + esc(D.attn) + '</p>' : '') +
     '<textarea id="w" data-w="1" aria-label="' + T('写一句', 'Write a line') + '" maxlength="1000" placeholder="' + T('发生了什么，用你自己的话。', 'What happened, in your own words.') + '"></textarea>' + SAY +
     '<div class="row"><button type="button" class="b" id="unc">' + T('说不清', "Can't say") + '</button><button type="button" class="b solid" id="put">' + T('放下', 'Let it be') + '</button></div>';
 }
@@ -356,7 +358,7 @@ function stuckHtml(){
     '<textarea id="w" data-w="1" aria-label="' + T('卡在哪里', 'Where you got stuck') + '" maxlength="1000"></textarea>' + SAY +
     '<div class="row"><button type="button" class="b solid" id="put">' + T('放下', 'Let it be') + '</button></div>';
 }
-function wireWrite(){ const ta = $('w'); if (DRAFT && !ta.value && ta.dataset.w === '1') ta.value = DRAFT;
+function wireWrite(){ wireSign(); const ta = $('w'); if (DRAFT && !ta.value && ta.dataset.w === '1') ta.value = DRAFT;
   const put = w => { w = w.trim(); if (!w && entered !== '没找到') { ta.focus(); return; } DRAFT = ''; leave(w); };
   $('put').onclick = () => put(ta.value); if ($('unc')) $('unc').onclick = () => put(ta.value.trim() || T('说不清', "Can't say"));
   setTimeout(() => ta.focus({preventScroll:true}), 60); }
