@@ -293,7 +293,7 @@ const T = (zh, en) => EN ? en : zh;
 const PEN = {'站桩':'Zhan Zhuang', '打坐':'Sitting', '金刚跪':'Kneeling', '下犬式':'Downward dog', '猫式':'Cat'};
 const pn = p => EN && PEN[p] ? PEN[p] : p;
 const nameH = () => EN ? '<div class="name">' + D.en + '<small>' + D.name + '</small></div>' : '<div class="name">' + D.name + '<small lang="en">' + D.en + '</small></div>';
-if (EN) { document.documentElement.lang = 'en'; try { $('x').setAttribute('aria-label', 'Back to the forest'); $('leaf').setAttribute('aria-label', 'Original leaf'); } catch (e) {} }
+if (EN) { document.documentElement.lang = 'en'; document.title = D.en + ' · Seeing Through One Body'; try { document.querySelectorAll('.pos').forEach(e => e.textContent = 'Positions are approximate, not standard locations.'); $('x').setAttribute('aria-label', 'Back to the forest'); $('leaf').setAttribute('aria-label', 'Original leaf'); } catch (e) {} }
 
 /* ---- 碰了不弹框：身体让开、缩小上移，那个点一直亮，字从下面淡出来 ---- */
 function fit(){ const vv = window.visualViewport, h = Math.min(innerHeight, vv ? vv.height : innerHeight);
