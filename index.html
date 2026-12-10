@@ -295,7 +295,7 @@ function darkName(n){ const box = $('dark'), dk = $('dk'); dk.innerHTML = '';
   box.classList.add('on'); box.querySelector('.dkx').onclick = () => { box.classList.remove('on'); dk.innerHTML = ''; }; }
 
 /* ---- 英文界面（2026-12-10）：只翻按钮、提示、知情那一句；古书原文、痕迹原话不翻。只在 EN_OK 的页开 ---- */
-const EN_OK = false;
+const EN_OK = true;
 const EN = EN_OK && (/[?&]lang=en\b/.test(location.search) || (!/[?&]lang=zh\b/.test(location.search) && !/^zh/i.test(navigator.language || '')));
 const T = (zh, en) => EN ? en : zh;
 const PEN = {'站桩':'Zhan Zhuang', '打坐':'Sitting', '金刚跪':'Kneeling', '下犬式':'Downward dog', '猫式':'Cat'};
