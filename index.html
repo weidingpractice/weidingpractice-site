@@ -403,7 +403,7 @@ function echo(L){
   if (sent.ok === false) h += '<div class="quiet">' + T('这句没存上（网络不通）。字还在，', 'This line was not saved (no connection). Your words are still here. ') + '<button type="button" class="b" id="retry" style="min-height:32px;font-size:13px">' + T('再放一次', 'Try again') + '</button></div>';
   if (entered === '没找到' && layer === 1){
     const nf = all.filter(t => t.v === '没找到');
-    h += '<p class="t">' + T('没找到，也是一条痕迹。', 'Not finding it is a trace too.') + '</p>';
+    h += '<p class="t">' + T('没找到，也是一条痕迹。', 'Not finding it is also a trace.') + '</p>';
     h += '<details open><summary>' + T('林子里，照着找没找到的（' + nf.length + '）', 'In the forest, others who looked and did not find it (' + nf.length + ')') + '</summary>' + nf.map(tr).join('') + '</details>';
     h += guHtml(false) + '<details><summary>' + T('林子里留下的（' + all.length + '）', 'Left in the forest (' + all.length + ')') + '</summary>' + all.map(tr).join('') + '</details>';
   } else if (layer === 2){
