@@ -351,7 +351,7 @@ function wireFind(){ wireLeaves(); wireSign();
 const SAY = '<div class="quiet">' + T('话长的话，可以点键盘上的麦克风，说出来。', 'If it is long, tap the microphone on your keyboard and say it.') + ' · <a href="privacy.html" target="_blank" rel="noopener">' + T('怎么存', 'How it is kept') + '</a></div>';
 function writeHtml(){
   return '<div class="name">' + (EN ? D.en : D.name) + (posture ? '<small>' + T(esc(posture) + '里', 'in ' + esc(pn(posture))) + '</small>' : '') + '</div>' + (posture ? '' : enSign()) + (D.noFind && !posture ? '<p class="q">' + esc(D.attn) + '</p>' : '') +
-    '<textarea id="w" data-w="1" aria-label="' + T('写一句', 'Write a line') + '" maxlength="1000" placeholder="' + T('这一刻，身体有什么感觉？', 'Right now, what does your body feel?') + '"></textarea>' + SAY +
+    '<textarea id="w" data-w="1" aria-label="' + T('写一句', 'Write a line') + '" maxlength="1000" placeholder="' + T('这一刻，身体有什么感觉？', 'What do you notice? Nothing counts too.') + '"></textarea>' + SAY +
     '<div class="row"><button type="button" class="b" id="unc">' + T('说不清', "Can't say") + '</button><button type="button" class="b solid" id="put">' + T('放下', 'Let it be') + '</button></div>';
 }
 function stuckHtml(){
