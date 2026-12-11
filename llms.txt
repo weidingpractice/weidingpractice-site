@@ -618,8 +618,11 @@ Each line: Chinese name, pinyin, code, channel. The body region is the one the C
 
 Under each place, sentences from the classics and present-day words left by people sit side by side and do not explain each other. The classical sentences carry source, edition, page and grade; the traces are the words as left, not sorted into kinds.
 
-- 湧泉 Yongquan KI1: https://weidingpractice.com/structured/KI1.json （"here": classical + traces）
-- 勞宮 Laogong PC8: https://weidingpractice.com/structured/PC8.json （"here": classical + traces）
-- 脖子 Neck: https://weidingpractice.com/structured/REGION-bozi.json （"here": classical + traces）
-- 胯根 Kua root: https://weidingpractice.com/structured/REGION-kuagen.json （"here": classical + traces）
+- 湧泉 Yongquan KI1: https://weidingpractice.com/liuhen-yongquan.html · data: https://weidingpractice.com/structured/KI1.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=KI1
+- 勞宮 Laogong PC8: https://weidingpractice.com/liuhen-laogong.html · data: https://weidingpractice.com/structured/PC8.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=PC8
+- 脖子 Neck: https://weidingpractice.com/liuhen-bozi.html · data: https://weidingpractice.com/structured/REGION-bozi.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=REGION-bozi
+- 胯根 Kua root · inner groin: https://weidingpractice.com/liuhen-kuagen.html · data: https://weidingpractice.com/structured/REGION-kuagen.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=REGION-kuagen
+- 風池 Fengchi GB20: https://weidingpractice.com/liuhen-fengchi.html · data: https://weidingpractice.com/structured/GB20.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=GB20
 
+许可：我们自己的话 CC BY 4.0；林子里留下的原话 CC0；古书原叶的照片属于收藏它的图书馆，只作证据（见本文件开头）。
+Licences: our own words CC BY 4.0; the words people leave in the forest CC0; photographs of old book leaves belong to the libraries that keep them and are evidence only (see the top of this file).
