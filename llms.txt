@@ -624,6 +624,7 @@ Under each place, sentences from the classics and present-day words left by peop
 - 脖子 Neck: https://weidingpractice.com/liuhen-bozi.html · data: https://weidingpractice.com/structured/REGION-bozi.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=REGION-bozi
 - 胯根 Kua root · inner groin: https://weidingpractice.com/liuhen-kuagen.html · data: https://weidingpractice.com/structured/REGION-kuagen.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=REGION-kuagen
 - 風池 Fengchi GB20: https://weidingpractice.com/liuhen-fengchi.html · data: https://weidingpractice.com/structured/GB20.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=GB20
+- 膝蓋內側 Inner knee: https://weidingpractice.com/liuhen-xinei.html · data: https://weidingpractice.com/structured/REGION-xinei.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=REGION-xinei
 
 许可：我们自己的话 CC BY 4.0；林子里留下的原话 CC0；古书原叶的照片属于收藏它的图书馆，只作证据（见本文件开头）。
 Licences: our own words CC BY 4.0; the words people leave in the forest CC0; photographs of old book leaves belong to the libraries that keep them and are evidence only (see the top of this file).

@@ -1,0 +1,197 @@
+{
+ "schema_version": "region/0.2",
+ "id": "REGION-xinei",
+ "type": "region",
+ "names": {
+  "zh": "膝盖内侧",
+  "trad": "膝蓋內側",
+  "en": "Inner knee",
+  "note": "日常身体的说法，不是古书里的词，也不是穴位名"
+ },
+ "license": {
+  "traces": "CC0-1.0",
+  "site_text": "CC-BY-4.0",
+  "classical_text": "公有领域",
+  "leaf_images": "各收藏馆条款"
+ },
+ "shape": {
+  "what": "膝盖骨内侧边上那个窝和它周围一片，每条腿各一个",
+  "placed_by": {
+   "authority": "owner",
+   "how": "这一片的范围是这套笔记自己定的，不是古书或标准给的"
+  },
+  "anchors": [
+   {
+    "kind": "finding_path",
+    "ref": "F1",
+    "grade": "本体系写法"
+   }
+  ],
+  "can_change": "痕迹可以把这一片走宽或走窄；找法可以被别的找法并列；以上都是判断，可以被质疑"
+ },
+ "finding_paths": [
+  {
+   "id": "F1",
+   "text": "坐着，翘起二郎腿。用对侧的手盖住上面那条腿的膝盖，掌心正对膝盖骨。手自然地盖上去，大拇指根那块肉下面，膝盖骨内侧边上，会摸到一个窝。",
+   "en": "Sit and cross one leg over the other. Cover the top knee with the opposite hand, palm right over the kneecap. Let it rest there naturally: under the fleshy pad at the base of your thumb, beside the inner edge of the kneecap, you will feel a hollow.",
+   "en_note": "桥的翻译，不是原文",
+   "origin": "这套笔记自己的写法",
+   "shown_first": true
+  }
+ ],
+ "here": {
+  "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
+  "classical": [
+   {
+    "id": "XN-01",
+    "text": "血海在膝臏上内廉白肉際二寸半",
+    "punctuated": "血海，在膝臏上内廉，白肉際二寸半。",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "about": "血海（附近有名字的穴位），不是膝盖内侧",
+    "source": {
+     "book": "《针灸甲乙经》",
+     "chapter": "卷三·足太陰及股凡二十二穴第三十",
+     "base_text": "四库全书本",
+     "page": "扫描件第 103 页",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "note": "写的是血海，不是「膝盖内侧」；只并列。其后「足太陰脈氣所發，刺入五分，灸五壯」是经气与刺灸，不收。「内」中间一笔不出头，照原叶",
+     "leaf_image": "yuanye/jiayi-siku-3-103.jpg",
+     "frame_percent": [
+      [
+       40.5,
+       10.5,
+       49.5,
+       64.8
+      ]
+     ],
+     "held": "浙江大学图书馆藏 四库全书本《鍼灸甲乙經》卷三～卷四，CADAL 扫描（archive.org 06049929.cn）"
+    }
+   }
+  ],
+  "classical_note": "古书里没有「膝盖内侧」这个词。放在这里的是附近的血海那一句，只并列；《甲乙經》写的血海在膝盖骨上面二寸半，和上面用手找到的窝不一定是同一处。",
+  "traces": [
+   {
+    "trace_id": "T-XINEI-001",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-xinei",
+    "place_type": "region",
+    "date": "2026-11-14",
+    "kind": "body_record",
+    "context": {
+     "posture": "青蛙式",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "有一天，一低头就感觉头部胀，心里慌，做不了倒立。身体自己想做婴儿式，额头压着印堂左右轻轻晃，然后自动进了青蛙式。膝盖内侧和胯根最明显，脚内侧也有感觉，是一整条力线。头转向一边，不挤压脖子，停留 2 到 3 分钟，然后身体往前趴一点，很舒服。",
+     "where": "膝盖内侧",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片地方，不是穴位；不主张这一片有实体边界，不主张它等同于血海或任何一个穴位，不推导疗效"
+   },
+   {
+    "trace_id": "T-XINEI-002",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-xinei",
+    "place_type": "region",
+    "date": null,
+    "kind": "body_record",
+    "context": {
+     "posture": "鞍式",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "感受膝盖内侧没有挤压，体会滋养的感受。",
+     "where": "膝盖内侧",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片地方，不是穴位；不主张这一片有实体边界，不主张它等同于血海或任何一个穴位，不推导疗效"
+   },
+   {
+    "trace_id": "T-XINEI-003",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-xinei",
+    "place_type": "region",
+    "date": "2026-11-11",
+    "kind": "body_record",
+    "context": {
+     "posture": "站立下轮",
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "站立下轮的力线是从湧泉到太白到膝盖内侧，再到胯根前面的那个穴位。这个力线又对了，而且都是成对出现的。",
+     "where": "膝盖内侧",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片地方，不是穴位；不主张这一片有实体边界，不主张它等同于血海或任何一个穴位，不推导疗效"
+   },
+   {
+    "trace_id": "T-XINEI-004",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "REGION-xinei",
+    "place_type": "region",
+    "date": "2026-12-11",
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": "attention",
+     "entered_via": null
+    },
+    "observation": {
+     "what": "我以前在做站立提示的时候，包括坐立提示，我感觉到我如果把意识或者说是手放在血海的这个位置上面，我就会感到气水充盈，是一种滋补的感觉，这是我真实的感觉。后来我才发现，我其实可能就找错了血海这个词的位置，我只是被它的这个语言文字，只是被这个文字直接触动了身体，而不是我真正找到了这个地方。所以我就把血海这个地方应该在系统里面是改成了 attention， 改成了膝内侧。它这是真的是一个很好的我自己的身体的一个走的一个过程。",
+     "where": "膝盖内侧",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；这是一片地方，不是穴位；不主张这一片有实体边界，不主张它等同于血海或任何一个穴位，不推导疗效",
+    "likely_intent": {
+     "system_inference": true,
+     "items": [
+      {
+       "as_written": "气水充盈",
+       "likely": "气血充盈",
+       "confidence": "confirmed"
+      },
+      {
+       "as_written": "站立提示 / 坐立提示",
+       "likely": "站立体式 / 坐立体式",
+       "confidence": "inferred"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=REGION-xinei",
+ "posture_prompts": {
+  "postures": [
+   "树式",
+   "青蛙式",
+   "鞍式",
+   "站立下轮"
+  ],
+  "how": "留痕时提到过的体式；随机摆，不按次数排"
+ },
+ "grades": {
+  "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
+  "B": "二手录文，未对原叶"
+ },
+ "explicitly_not_claimed": "膝盖内侧是日常说法，不是古书里的词，也不是穴位；不主张这一片有实体边界，不主张它等同于血海或任何一个穴位，不推导疗效"
+}
