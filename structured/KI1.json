@@ -5,7 +5,12 @@
  "names": {
   "zh": "涌泉",
   "trad": "湧泉",
-  "pinyin": "Yongquan"
+  "pinyin": "Yongquan",
+  "gloss_en": {
+   "湧": "surge",
+   "泉": "spring"
+  },
+  "gloss_note": "逐字的英文词：湧＝水从下往上冒（现代字典释义，B；《說文》「涌」条本轮未读）；泉＝泉水；英文词由本站选定"
  },
  "image": {
   "en": "Where your sole meets the ground, water from deep in the earth comes up by itself.",

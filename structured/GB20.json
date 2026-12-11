@@ -5,7 +5,12 @@
  "names": {
   "zh": "风池",
   "trad": "風池",
-  "pinyin": "Fengchi"
+  "pinyin": "Fengchi",
+  "gloss_en": {
+   "風": "wind",
+   "池": "pool"
+  },
+  "gloss_note": "逐字的英文词：風＝《說文》「八風也」；池＝《玉篇》《廣韻》「停水」；英文词由本站选定"
  },
  "image": {
   "en": "At the hairline behind your head, two pools: the wind passes over, and the water stays still.",
