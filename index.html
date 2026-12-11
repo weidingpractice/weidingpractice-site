@@ -51,7 +51,7 @@ body.walk .pos,#dark.on~.pos{display:none}body.walk .spot.off{opacity:.18}
 #panel{position:fixed;left:0;right:0;bottom:0;top:var(--top,40vh);overflow:auto;padding:0 max(18px,env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left));opacity:0;pointer-events:none;transition:opacity .9s ease}
 #panel.on{opacity:1;pointer-events:auto}
 #panel .in{max-width:30rem;margin:0 auto}
-.name{font-family:"Noto Serif SC","Songti SC",serif;font-size:22px;letter-spacing:.12em;color:#e9e4d8;margin:.2rem 0 .4rem}.name small{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.04em;color:#8fa199;margin-left:.6rem}.img{font-family:Georgia,serif;font-size:15px;line-height:1.5;color:#cfc6b6;margin:-.1rem 0 .7rem;max-width:30em}
+.name{font-family:"Noto Serif SC","Songti SC",serif;font-size:22px;letter-spacing:.12em;color:#e9e4d8;margin:.2rem 0 .4rem}.name small{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.04em;color:#8fa199;margin-left:.6rem}.img{font-family:Georgia,serif;font-size:15px;line-height:1.5;color:#cfc6b6;margin:-.1rem 0 .2rem;max-width:30em}.imgb{font-family:system-ui,sans-serif;font-size:12px;line-height:1.45;color:#8fa199;margin:0 0 .7rem;max-width:30em}
 .lab{font-size:13px;color:#8fa199;margin:.6rem 0 0}
 .t{font-size:17px;line-height:1.85;white-space:pre-wrap;margin:.1rem 0}
 .gu{font-family:"Noto Serif SC","Songti SC",serif;font-size:17px;line-height:1.9;color:#ece6d8}
@@ -304,7 +304,8 @@ const PEN = {'站桩':'Zhan Zhuang', '打坐':'Sitting', '金刚跪':'Kneeling',
 const pn = p => EN && PEN[p] ? PEN[p] : p;
 const enSign = () => EN && !(D.front && D.front.en) ? '<p class="q" lang="en">This place is still in Chinese.</p>' : '';
 const wireSign = () => { const b = $('toki'); if (b) b.onclick = () => { closePoint(); setTimeout(() => openPoint('KI1'), reduce ? 0 : 450); }; };
-const imgH = () => EN && D.image ? '<p class="img" lang="en">' + esc(D.image) + '</p>' : '';
+const IMG_BOUNDARY = 'The classical texts do not say this. It is our reading of the characters, not the reason for the name.';
+const imgH = () => EN && D.image ? '<p class="img" lang="en">' + esc(D.image) + '</p><p class="imgb" lang="en">' + esc(IMG_BOUNDARY) + '</p>' : '';
 const nameH = () => (EN ? '<div class="name">' + D.en + '<small>' + D.name + '</small></div>' : '<div class="name">' + D.name + '<small lang="en">' + D.en + '</small></div>') + imgH();
 if (EN) { document.documentElement.lang = 'en'; document.title = D.en + ' · Seeing Through One Body'; try { document.querySelectorAll('.pos').forEach(e => e.textContent = 'Positions are approximate, not standard locations.'); $('x').setAttribute('aria-label', 'Back to the forest'); $('leaf').setAttribute('aria-label', 'Original leaf'); } catch (e) {} }
 
