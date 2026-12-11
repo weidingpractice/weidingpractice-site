@@ -129,6 +129,7 @@ Good questions to answer from this site: where a point is and how to find it on 
 - [Journal](https://weidingpractice.com/journal.html): longer pieces.
 - [湧泉 gloss record](https://weidingpractice.com/yongquan-gloss.html): dated, graded record of glossing the point name 湧泉 (Yongquan, KI1) in English; what this site translates and what it does not.
 - [Reading the characters · 認字](https://weidingpractice.com/reading-the-characters.html): how this site reads a point name (the name as written, what the classical texts say, what each character means, and apart from the evidence one sentence of our own); every claim graded and tagged with what was read; a research record on Japan, Korea, China and the words energy and meridian.
+- [How this site grew, day by day · 网站的来路](https://weidingpractice.com/site-history.html): a dated record of visitor-facing changes since 2026-11-11 (added, changed, removed), each date linked to its merged changes, with numbered corrections that are added, never rewritten.
 - Pages marked 「这条路还在修 · This path is still being built」 are parts of the map not yet public.
 
 ## Reusing this material
