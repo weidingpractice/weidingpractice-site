@@ -7,6 +7,11 @@
   "trad": "勞宮",
   "pinyin": "Laogong"
  },
+ "image": {
+  "en": "Your hands work all day; in the middle of each palm there is a room.",
+  "boundary_en": "The classical texts do not say this. It is our reading of the characters, not the reason for the name.",
+  "note": "意象句：我们写的一个画面，不是原文，不是译名；「勞」（用力）「宮」（室）两个字的字面意思都在句子里"
+ },
  "license": {
   "traces": "CC0-1.0",
   "site_text": "CC-BY-4.0",
@@ -17,6 +22,8 @@
   {
    "id": "PF5",
    "text": "轻轻握拳。看中指尖、无名指尖，各落在手心哪里。差不多就是勞宮。",
+   "en": "Gently close your hand. Notice where the tips of your middle finger and ring finger touch your palm. That is roughly Laogong.",
+   "en_note": "桥的翻译，不是原文",
    "origin": "身体痕迹（一个人在林子里这样找到的：左手是无名指，右手是中指）",
    "shown_first": true
   },
