@@ -1,0 +1,137 @@
+{
+ "schema_version": "point/0.2",
+ "id": "LR8",
+ "type": "point",
+ "names": {
+  "zh": "曲泉",
+  "trad": "曲泉",
+  "pinyin": "Ququan"
+ },
+ "license": {
+  "traces": "CC0-1.0",
+  "site_text": "CC-BY-4.0",
+  "classical_text": "公有领域",
+  "leaf_images": "各收藏馆条款"
+ },
+ "finding_paths": [
+  {
+   "id": "QF1",
+   "text": "坐着，把膝盖弯起来。用另一边的手，食指从膝盖里侧伸进膝弯，摸到一粗一细两条筋。两条筋当中有一个窝，差不多就是曲泉。",
+   "en": "Sit and bend your knee. With the opposite hand, reach your index finger round the inside of the knee into the back of it, and feel for two tendons, one thick and one thin. Between them is a hollow. That is roughly Ququan.",
+   "en_note": "桥的翻译，不是原文",
+   "origin": "身体痕迹（一个人照古书「大筋上，小筋下」的一种读法，在两条筋当中找到）",
+   "shown_first": true
+  },
+  {
+   "id": "QF2",
+   "text": "曲泉者，水也。在膝内輔骨下，大筋上，小筋下陷者中，屈膝得之。",
+   "origin": "《针灸甲乙经》卷三 · 四库全书本 · 逐字照录 A · 只说位置 · 这是古书写的，不是国标定位",
+   "grade": "A",
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
+   "glyph_pending": false,
+   "leaf_image": "yuanye/jiayi-siku-3-106.jpg",
+   "scan_page": "扫描件第 106 页",
+   "page_note": "这是扫描件页序，不是原书叶码",
+   "leaf_url": "https://archive.org/details/06049929.cn/page/n105"
+  }
+ ],
+ "finding_paths_not_on_site": [
+  {
+   "id": "国标",
+   "why": "GB/T 12346—2021 第 5.12.8 条的定位原文；国标文本受著作权保护，因版权限制不公开，后台留档"
+  }
+ ],
+ "here": {
+  "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
+  "classical": [
+   {
+    "id": "QQ-01",
+    "text": "曲泉者水也在膝内輔骨下大筋上小筋下陷者中屈膝得之",
+    "punctuated": "曲泉者，水也。在膝内輔骨下，大筋上，小筋下陷者中，屈膝得之。",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《针灸甲乙经》",
+     "chapter": "卷三·足厥陰及股凡二十二穴第三十一",
+     "base_text": "四库全书本",
+     "page": "扫描件第 106 页",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "note": "其后「足厥陰脈之所入也，為合，刺入六分，留十呼，灸……」是经气与刺灸，不收。「内」中间一笔不出头，照原叶。跨两行：「屈」在前一行末，「膝得之」在下一行首",
+     "leaf_image": "yuanye/jiayi-siku-3-106.jpg",
+     "frame_percent": [
+      [
+       48.5,
+       9.5,
+       57.5,
+       87.5
+      ],
+      [
+       40,
+       9.5,
+       48.5,
+       22
+      ]
+     ],
+     "held": "浙江大学图书馆藏 四库全书本《鍼灸甲乙經》卷三～卷四，CADAL 扫描（archive.org 06049929.cn）"
+    }
+   }
+  ],
+  "traces": [
+   {
+    "trace_id": "T-LR8-001",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "LR8",
+    "date": "2026-12-11",
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": "attention",
+     "entered_via": "找到了"
+    },
+    "observation": {
+     "what": "没什么感觉。",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   },
+   {
+    "trace_id": "T-LR8-002",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "LR8",
+    "date": "2026-12-11",
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": "attention",
+     "entered_via": "找到了"
+    },
+    "observation": {
+     "what": "对，当中真的有个窝，当中真的有。而且摸的时候有感觉到它直通这个腹股沟，",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [
+     {
+      "trace_id": "T-LR8-001",
+      "relation": "response"
+     }
+    ],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   }
+  ]
+ },
+ "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=LR8",
+ "grades": {
+  "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
+  "B": "二手录文，未对原叶"
+ },
+ "explicitly_not_claimed": "记录的是古书原文和身体痕迹；不主张穴位实体存在，不推导疗效；「找到了」只说找到了一个窝，那个窝是不是曲泉不确定；「大筋上，小筋下」读成两条筋当中，是一种读法"
+}
