@@ -449,7 +449,7 @@ function openLeaf(id){ const L = LEAVES[id], box = $('leaf');
 woods(); addEventListener('resize', () => { woods(); fit(); }); if (window.visualViewport) visualViewport.addEventListener('resize', fit); fit(); draw(); bake();
 }
 </script>
-<!-- 推门（owner 2026-12-07）：首页入口。按住任何地方约 4 秒（一口长呼气）门推开；松手门慢慢合回。不写字。 -->
+<!-- 推门（owner 2026-12-07）；门缝只认湧泉的两个亮点（owner 2026-12-11 09:16）：首页入口。按住任何地方约 4 秒（一口长呼气）门推开；松手门慢慢合回。不写字。 -->
 <style>
 #door{position:fixed;inset:0;height:100dvh;z-index:999;overflow:hidden;perspective:1400px;touch-action:none;
       -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;cursor:pointer;background:transparent;
@@ -484,7 +484,7 @@ woods(); addEventListener('resize', () => { woods(); fit(); }); if (window.visua
   var cx=window.innerWidth/2,cy=window.innerHeight*.9;
   // 门缝下的光就是两只脚的光：对准页面上亮着的那两点
   function place(){
-    var s=document.querySelectorAll('#fig .spot'),xs=0,ys=0,n=0;
+    var s=document.querySelectorAll('#fig .spot[data-pid="KI1"]'),xs=0,ys=0,n=0;
     var W0=window.innerWidth,H0=window.innerHeight;s.forEach(function(e){var r=e.getBoundingClientRect(),mx=r.left+r.width/2,my=r.top+r.height/2;if((r.width||r.height)&&mx>0&&mx<W0&&my>0&&my<H0){xs+=r.left+r.width/2;ys+=r.top+r.height/2;n++}});
     var w=window.innerWidth,h=window.innerHeight;
     cx=n?xs/n:w/2;cy=n?ys/n:h*.9;
