@@ -5,7 +5,12 @@
  "names": {
   "zh": "劳宫",
   "trad": "勞宮",
-  "pinyin": "Laogong"
+  "pinyin": "Laogong",
+  "gloss_en": {
+   "勞": "toil",
+   "宮": "room"
+  },
+  "gloss_note": "逐字的英文词：勞＝《說文》「劇也」「用力者勞」，宮＝《說文》「室也」；英文词由本站选定"
  },
  "image": {
   "en": "Your hands work all day; in the middle of each palm there is a room.",
