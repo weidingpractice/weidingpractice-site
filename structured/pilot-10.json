@@ -225,12 +225,12 @@
           {
             "date": "2026-12-04",
             "change": "去掉留痕者代号、状态与置信度三个字段；linked_to 写明关系",
-            "evidence": "owner 定：痕迹是记录，不是判断，不记录谁留的"
+            "evidence": "守林人定：痕迹是记录，不是判断，不记录谁留的"
           },
           {
             "date": "2026-12-04",
             "change": "去掉 outcome_type，列入 deprecated_fields；schema_version 升为 trace/0.2",
-            "evidence": "owner 定（G2）：以原话为主，不让人分类，也不由系统分类"
+            "evidence": "守林人定（G2）：以原话为主，不让人分类，也不由系统分类"
           }
         ]
       },
@@ -281,12 +281,12 @@
           {
             "date": "2026-12-04",
             "change": "去掉留痕者代号、状态与置信度三个字段；linked_to 写明关系",
-            "evidence": "owner 定：痕迹是记录，不是判断，不记录谁留的"
+            "evidence": "守林人定：痕迹是记录，不是判断，不记录谁留的"
           },
           {
             "date": "2026-12-04",
             "change": "去掉 outcome_type，列入 deprecated_fields；schema_version 升为 trace/0.2",
-            "evidence": "owner 定（G2）：以原话为主，不让人分类，也不由系统分类"
+            "evidence": "守林人定（G2）：以原话为主，不让人分类，也不由系统分类"
           }
         ]
       },
@@ -332,12 +332,12 @@
           {
             "date": "2026-12-04",
             "change": "去掉留痕者代号、状态与置信度三个字段；linked_to 写明关系",
-            "evidence": "owner 定：痕迹是记录，不是判断，不记录谁留的"
+            "evidence": "守林人定：痕迹是记录，不是判断，不记录谁留的"
           },
           {
             "date": "2026-12-04",
             "change": "去掉 outcome_type，列入 deprecated_fields；schema_version 升为 trace/0.2",
-            "evidence": "owner 定（G2）：以原话为主，不让人分类，也不由系统分类"
+            "evidence": "守林人定（G2）：以原话为主，不让人分类，也不由系统分类"
           },
           {
             "date": "2026-12-06",
