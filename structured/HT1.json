@@ -25,11 +25,11 @@
   {
    "id": "JF2",
    "text": "極泉在腋下筋間，動脈入胸中。",
-   "origin": "《针灸甲乙经》卷三 · 四库全书本 · 内容 A，字形未逐笔核 · 只说位置 · 这是古书写的，不是国标定位",
+   "origin": "《针灸甲乙经》卷三 · 四库全书本 · 逐字照录 A · 只说位置 · 这是古书写的，不是国标定位",
    "grade": "A",
-   "grade_level": "content",
-   "grade_label": "内容 A，字形未逐笔核",
-   "glyph_pending": true,
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
+   "glyph_pending": false,
    "leaf_image": "yuanye/jiayi-siku-3-91.jpg",
    "scan_page": "扫描件第 91 页",
    "page_note": "这是扫描件页序，不是原书叶码",
@@ -57,10 +57,10 @@
      "page": "扫描件第 91 页",
      "page_note": "这是扫描件页序，不是原书叶码",
      "grade": "A",
-     "grade_level": "content",
-     "grade_label": "内容 A，字形未逐笔核",
-     "glyph_pending": true,
-     "note": "「腋」原叶右旁作「亦」（左月右亦），墨迹清楚；这个字形待核，暂录作「腋」。其后「手少陰脈氣所發，刺入三分，灸五壯」是经气与刺灸，不收",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "note": "「腋」原叶右旁作「亦」（左月右亦），墨迹清楚；守林人 2026-12-12 认作「腋」，录通行字（同「内」中间一笔不出头照录「内」的先例）。其后「手少陰脈氣所發，刺入三分，灸五壯」是经气与刺灸，不收",
      "leaf_image": "yuanye/jiayi-siku-3-91.jpg",
      "frame_percent": [
       [
@@ -102,5 +102,5 @@
   "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
   "B": "二手录文，未对原叶"
  },
- "explicitly_not_claimed": "记录的是古书原文和身体痕迹；不主张穴位实体存在，不推导疗效；「腋窝正中」只说找的地方，不说那里就是極泉；「腋」字字形待核"
+ "explicitly_not_claimed": "记录的是古书原文和身体痕迹；不主张穴位实体存在，不推导疗效；「腋窝正中」只说找的地方，不说那里就是極泉；「腋」原叶右旁作「亦」，认作「腋」"
 }
