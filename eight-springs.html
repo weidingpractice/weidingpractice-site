@@ -110,14 +110,14 @@ a{color:var(--glow)}
 <script>
 {
 const S=[
- {n:'湧泉',p:'Yǒngquán · KI1',at:[[144.6,912.2],[191.5,912.2]],f:[196.0],tone:'宮',m:'Lento',mm:'slowly',c:'Slow the breath down'},
- {n:'水泉',p:'Shuǐquán · KI5',at:[[153.8,878.6],[181.0,878.6]],f:[220.0],tone:'商',m:'Piano',mm:'softly',c:'Toes don’t need to do much'},
- {n:'陰陵泉',p:'Yīnlíngquán · SP9',at:[[148.2,721.0],[180.3,721.0]],f:[246.94],tone:'角',m:'Dolce',mm:'sweetly',c:'Don\u2019t react'},
- {n:'陽陵泉',p:'Yánglíngquán · GB34',at:[[119.8,726.3],[208.8,726.3]],f:[293.66],tone:'徵',m:'Forte',mm:'strongly',c:'Firm up your back leg'},
- {n:'曲泉',p:'Qūquán · LR8',at:[[152.7,701.0],[175.0,701.0]],f:[329.63],tone:'羽',m:'Legato',mm:'smoothly joined',c:'Not switch but transition'},
- {n:'天泉',p:'Tiānquán · PC2',at:[[75.0,216.1],[233.4,224.7]],f:[392.0],tone:'宮',m:'Tenuto',mm:'held',c:'Time, stay, new edge'},
- {n:'極泉',p:'Jíquán · HT1',at:[[90.5,184.0],[216.7,192.6]],f:[440.0],tone:'商',m:'A tempo',mm:'back to the pace',c:'One complete circle of breath'},
- {n:'廉泉',p:'Liánquán · CV23',at:[[152.4,127.1]],f:[493.88],tone:'角',m:'Fermata',mm:'a pause, as long as it needs',c:'Don’t judge yourself'}
+ {n:'湧泉',p:'Yǒngquán · KI1',at:[[144.6,912.2],[191.5,912.2]],f:[196.0],tone:'宮',m:'Lento',c:'Slow the breath down'},
+ {n:'水泉',p:'Shuǐquán · KI5',at:[[153.8,878.6],[181.0,878.6]],f:[220.0],tone:'商',m:'Piano',c:'Toes don’t need to do much'},
+ {n:'陰陵泉',p:'Yīnlíngquán · SP9',at:[[148.2,721.0],[180.3,721.0]],f:[246.94],tone:'角',m:'Dolce',c:'Don\u2019t react'},
+ {n:'陽陵泉',p:'Yánglíngquán · GB34',at:[[119.8,726.3],[208.8,726.3]],f:[293.66],tone:'徵',m:'Forte',c:'Firm up your back leg'},
+ {n:'曲泉',p:'Qūquán · LR8',at:[[152.7,701.0],[175.0,701.0]],f:[329.63],tone:'羽',m:'Legato',c:'Not switch but transition'},
+ {n:'天泉',p:'Tiānquán · PC2',at:[[75.0,216.1],[233.4,224.7]],f:[392.0],tone:'宮',m:'Tenuto',c:'Time, stay, new edge'},
+ {n:'極泉',p:'Jíquán · HT1',at:[[90.5,184.0],[216.7,192.6]],f:[440.0],tone:'商',m:'A tempo',c:'One complete circle of breath'},
+ {n:'廉泉',p:'Liánquán · CV23',at:[[152.4,127.1]],f:[493.88],tone:'角',m:'Fermata',c:'Don’t judge yourself'}
 ];
 const g=document.getElementById('pts'),card=document.getElementById('card');
 g.innerHTML=S.map((s,i)=>s.at.map(([x,y])=>`<circle class="halo" data-i="${i}" cx="${x}" cy="${y}" r="13"/><circle class="dot" data-i="${i}" cx="${x}" cy="${y}" r="3.6"/>`).join('')).join('');
@@ -165,7 +165,7 @@ piece.preload='auto';single.forEach(a=>a.preload='auto')}
 setTimeout(build,60);
 function show(i){const s=S[i];document.querySelectorAll(`[data-i="${i}"]`).forEach(e=>e.dataset.lit='1');
   document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.toggle('on',e.dataset.lit==='1'));
-  card.innerHTML=`<div class="name zh">${s.n}</div><div class="py">${s.p}</div><div class="mark">${s.m}<small>${s.mm}</small></div><div class="cue">\u201c${s.c}\u201d</div><div class="note zh">${s.tone}</div>`}
+  card.innerHTML=`<div class="name zh">${s.n}</div><div class="py">${s.p}</div><div class="mark">${s.m}</div><div class="cue">\u201c${s.c}\u201d</div><div class="note zh">${s.tone}</div>`}
 let raf=0,last=-1;
 function follow(){const t=piece.currentTime;let i=-1;STEP.forEach((x,k)=>{if(t>=x)i=k});
   if(i!==last&&i>=0){last=i;show(i)} if(piece.ended||t>STEP[STEP.length-1]+4){document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.add('on'))}
