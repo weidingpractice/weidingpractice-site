@@ -27,7 +27,6 @@ h1 .zh{display:block;font-size:.8em;margin-top:6px;color:var(--glow)}
 </style>
 <header>
 <h1>Eight Springs<span class="zh">八泉</span></h1>
-<p class="sub">A score for one body, from the sole to the throat. Dedicated to Austin Ince.</p>
 </header>
 
 <style>
@@ -54,7 +53,7 @@ main{width:100%;max-width:560px;padding:0 16px;display:grid;grid-template-column
 button{font:inherit;font-weight:300;font-size:14px;letter-spacing:.28em;text-transform:lowercase;color:var(--dim);background:none;border:0;padding:12px 18px;min-height:44px;cursor:pointer}
 
 button:focus-visible{outline:1px solid var(--line);outline-offset:2px}
-.cue.last{margin-top:18px}.nb{animation:nb 3s ease both}@keyframes nb{from{opacity:0}to{opacity:1}}
+.cue.last{margin-top:18px}.nb{animation:nb 3s ease both}.nb2{animation-delay:4s}@keyframes nb{from{opacity:0}to{opacity:1}}
 </style>
 <section class="card" id="card" aria-live="polite">
 <div class="name zh">泉</div>
@@ -171,7 +170,7 @@ function show(i){const s=S[i];document.querySelectorAll(`[data-i="${i}"]`).forEa
   card.innerHTML=`<div class="name zh">${s.n}</div><div class="py">${s.p}</div><div class="mark">${s.m}</div><div class="cue">\u201c${s.c}\u201d</div><div class="note zh">${s.tone}</div>`}
 let raf=0,last=-1;
 function follow(){const t=piece.currentTime;let i=-1;STEP.forEach((x,k)=>{if(t>=x)i=k});
-  if(i!==last&&i>=0){last=i;show(i)} if(piece.ended||t>STEP[STEP.length-1]+4){document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.add('on'));if(last!==99){last=99;setTimeout(()=>{if(last===99&&!card.querySelector('.nb'))card.querySelector('.py').insertAdjacentHTML('beforebegin','<div class="cue last nb">\u201cYou can always start from the next breath.\u201d</div>')},Math.max(0,((piece.duration||28)-piece.currentTime))*1000+600);card.innerHTML='<div class="cue last">\u201cThank yourself for the hard work.<br>Now let it go.\u201d</div><div class="py">Austin Ince</div>'}}
+  if(i!==last&&i>=0){last=i;show(i)} if(piece.ended||t>STEP[STEP.length-1]+4){document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.add('on'));if(last!==99){last=99;setTimeout(()=>{if(last===99&&!card.querySelector('.nb'))card.insertAdjacentHTML('beforeend','<div class="cue last nb">\u201cYou can always start from the next breath.\u201d</div><div class="py nb nb2">Austin Ince</div>')},Math.max(0,((piece.duration||28)-piece.currentTime))*1000+600);card.innerHTML='<div class="cue last">\u201cThank yourself for the hard work.<br>Now let it go.\u201d</div>'}}
   if(!piece.paused)raf=requestAnimationFrame(follow)}
 function stop(){if(!piece)return;piece.pause();single.forEach(a=>a.pause());cancelAnimationFrame(raf)}
 function play(){build();try{window.scrollTo({top:document.querySelector('.body').getBoundingClientRect().top+scrollY-8,behavior:'smooth'})}catch(e){}stop();document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});last=-1;piece.currentTime=0;
