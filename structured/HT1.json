@@ -5,7 +5,17 @@
  "names": {
   "zh": "极泉",
   "trad": "極泉",
-  "pinyin": "Jiquan"
+  "pinyin": "Jiquan",
+  "gloss_en": {
+   "極": "utmost",
+   "泉": "spring"
+  },
+  "gloss_note": "逐字的英文词：極＝《說文》「棟也」，段注「引伸之義，凡至高至遠皆謂之極」，取引申义（B，转录本）；与「驢上負也」的「极」是两个字；泉＝《說文》「水原也」（B，转录本）；英文词由本站选定"
+ },
+ "image": {
+  "en": "In the hollow of the arm, at its utmost depth, a spring flows out.",
+  "boundary_en": "The classical texts do not say this. It is our reading of the characters, not the reason for the name.",
+  "note": "意象句：我们写的一个画面，不是原文，不是译名；「極」「泉」两个字的字面意思都在句子里；utmost depth 是把「至高至遠」放到腋窝这个窝里读成「最深处」，是一种读法；flows out 取《說文》泉「象水流出成川形」"
  },
  "license": {
   "traces": "CC0-1.0",
