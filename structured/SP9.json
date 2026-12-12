@@ -5,7 +5,18 @@
  "names": {
   "zh": "陰陵泉",
   "trad": "陰陵泉",
-  "pinyin": "Yinlingquan"
+  "pinyin": "Yinlingquan",
+  "gloss_en": {
+   "陰": "shade",
+   "陵": "mound",
+   "泉": "spring"
+  },
+  "gloss_note": "逐字的英文词：陰＝《說文》「闇也。水之南、山之北也」，取方位义（B，转录本；两处转录「水之南」「山之北」先后不同，原叶未核）；陵＝《說文》「大阜也」（B，转录本）；泉＝《說文》「水原也」（B，转录本）；英文词由本站选定"
+ },
+ "image": {
+  "en": "A spring comes out at the shaded foot of the mound.",
+  "boundary_en": "The classical texts do not say this. It is our reading of the characters, not the reason for the name.",
+  "note": "意象句：我们写的一个画面，不是原文，不是译名；「陰」「陵」「泉」三个字的字面意思都在句子里；comes out 取《說文》泉「象水流出成川形」的读法；foot of the mound 合找法里手指停在那块鼓起的骨头下面"
  },
  "license": {
   "traces": "CC0-1.0",
