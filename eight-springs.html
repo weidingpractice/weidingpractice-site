@@ -31,13 +31,14 @@ h1 .zh{display:block;font-size:.8em;margin-top:6px;color:var(--glow)}
 
 <style>
 main{width:100%;max-width:560px;padding:0 16px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
-.body{position:relative;width:min(100%,calc(62dvh*320/970));margin:0 auto}.body img{width:100%;height:auto;display:block;-webkit-mask-image:radial-gradient(ellipse 70% 55% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 70% 55% at 50% 50%,#000 55%,transparent 100%)}.body svg{position:absolute;inset:0;width:100%;height:100%;touch-action:manipulation}
+.body{position:relative;width:min(100%,calc(54dvh*320/970));margin:0 auto}.body img{width:100%;height:auto;display:block;-webkit-mask-image:radial-gradient(ellipse 70% 55% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 70% 55% at 50% 50%,#000 55%,transparent 100%)}.body svg{position:absolute;inset:0;width:100%;height:100%;touch-action:manipulation}
 .dot{fill:#5b3a2c;transition:fill .5s,r .5s;cursor:pointer}
 .dot.on{fill:var(--glow)}
 .halo{fill:var(--glow);opacity:0;transition:opacity 1.6s}
 .halo.on{opacity:.22}
 </style>
 <main>
+<div class="ctl"><button id="play">Play</button><button class="ghost" id="stop">Stop</button></div>
 <div class="body"><img src="eight-springs-body.jpg" alt="" width="640" height="1940"><svg id="body" viewBox="0 0 320 970" role="img" aria-label="The body from the forest; eight springs on it, from the soles to the throat"><g id="pts"></g></svg></div>
 
 <style>
@@ -59,7 +60,7 @@ button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 <div class="mark">Press play</div>
 <div class="note">Eight places on the body carry this character. Low notes at the feet, high notes at the throat, in the voice of an erhu. Turn the volume up.</div>
 </section>
-<div class="ctl"><button id="play">Play</button><button class="ghost" id="stop">Stop</button></div>
+
 
 <style>
 footer{color:var(--dim);font-size:13px;text-align:center;padding:22px 16px 34px;max-width:520px}
@@ -171,7 +172,7 @@ function follow(){const t=piece.currentTime;let i=-1;STEP.forEach((x,k)=>{if(t>=
   if(i!==last&&i>=0){last=i;show(i)} if(piece.ended||t>STEP[STEP.length-1]+4){document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.add('on'))}
   if(!piece.paused)raf=requestAnimationFrame(follow)}
 function stop(){if(!piece)return;piece.pause();single.forEach(a=>a.pause());cancelAnimationFrame(raf)}
-function play(){build();stop();document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});last=-1;piece.currentTime=0;
+function play(){build();try{document.querySelector('.ctl').scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}stop();document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});last=-1;piece.currentTime=0;
   piece.play().then(()=>{raf=requestAnimationFrame(follow)}).catch(()=>{card.querySelector('.note')&&(card.querySelector('.note').textContent='Sound could not start. Tap Play again.')})}
 document.getElementById('play').addEventListener('click',play);
 document.getElementById('stop').addEventListener('click',stop);
