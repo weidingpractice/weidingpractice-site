@@ -310,7 +310,7 @@ Each line: Chinese name, pinyin, code, channel. The body region is the one the C
 - 胸乡 Xiongxiang SP19 (Spleen channel (foot taiyin))
 - 周荣 Zhourong SP20 (Spleen channel (foot taiyin))
 - 大包 Dabao SP21 (Spleen channel (foot taiyin)): https://weidingpractice.com/dabao.html
-- 极泉 Jiquan HT1 (Heart channel (hand shaoyin))
+- 極泉 Jiquan HT1 (Heart channel (hand shaoyin))
 - 步廊 Bulang KI22 (Kidney channel (foot shaoyin))
 - 神封 Shenfeng KI23 (Kidney channel (foot shaoyin))
 - 灵墟 Lingxu KI24 (Kidney channel (foot shaoyin))
@@ -607,6 +607,7 @@ Under each place, sentences from the classics and present-day words left by peop
 - 膝蓋內側 Inner knee: https://weidingpractice.com/liuhen-xinei.html · data: https://weidingpractice.com/structured/REGION-xinei.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=REGION-xinei
 - 曲泉 Ququan LR8: https://weidingpractice.com/liuhen-ququan.html · data: https://weidingpractice.com/structured/LR8.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=LR8
 - 陰陵泉 Yinlingquan SP9: https://weidingpractice.com/liuhen-yinlingquan.html · data: https://weidingpractice.com/structured/SP9.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=SP9
+- 極泉 Jiquan HT1: https://weidingpractice.com/liuhen-jiquan.html · data: https://weidingpractice.com/structured/HT1.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=HT1
 
 许可：我们自己的话 CC BY 4.0；林子里留下的原话 CC0；古书原叶的照片属于收藏它的图书馆，只作证据（见本文件开头）。
 Licences: our own words CC BY 4.0; the words people leave in the forest CC0; photographs of old book leaves belong to the libraries that keep them and are evidence only (see the top of this file).
