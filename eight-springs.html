@@ -49,7 +49,7 @@ main{width:100%;max-width:560px;padding:0 16px;display:grid;grid-template-column
 .mark small{font-style:normal;color:var(--dim);font-size:14px;margin-left:6px}
 .cue{margin-top:6px;font-size:18px}
 .note{color:var(--dim);font-size:13px;margin-top:8px}
-.ctl{display:flex;gap:10px;justify-content:center;padding:10px 0 4px;flex-wrap:wrap}
+.ctl{transition:opacity 2.5s ease}.ctl.quiet{opacity:.06}.ctl{display:flex;gap:10px;justify-content:center;padding:10px 0 4px;flex-wrap:wrap}
 button{font:inherit;font-size:16px;color:var(--bg);background:var(--glow);border:0;border-radius:999px;padding:12px 26px;min-height:44px;cursor:pointer}
 button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
 button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
@@ -162,7 +162,7 @@ const whole=new Float32Array(Math.ceil((END+TAIL)*SR));
 bow(whole,S.map((x,i)=>({at:STEP[i],dur:i===S.length-1?END-STEP[i]:STEP[i+1]-STEP[i],f:x.f[0]})),.07);
 mist(whole,S.map((x,i)=>({at:STEP[i],f:x.f[0]})));
 piece=new Audio(wav(far(whole)));single=S.map(x=>{const b=new Float32Array(Math.ceil(6*SR));x.f.forEach(f=>bow(b,[{at:0,dur:2.9,f,solo:1}],.07/Math.sqrt(x.f.length)));return new Audio(wav(far(b)))});
-piece.preload='auto';single.forEach(a=>a.preload='auto')}
+piece.preload='auto';const C=document.querySelector('.ctl');piece.addEventListener('playing',()=>C.classList.add('quiet'));['pause','ended'].forEach(ev=>piece.addEventListener(ev,()=>C.classList.remove('quiet')));single.forEach(a=>a.preload='auto')}
 setTimeout(build,60);
 function show(i){const s=S[i];document.querySelectorAll(`[data-i="${i}"]`).forEach(e=>e.dataset.lit='1');
   document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.toggle('on',e.dataset.lit==='1'));
