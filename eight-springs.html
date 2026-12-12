@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eight Springs · 八泉 · for Austin Ince</title>
+<meta name="description" content="Eight Springs · 八泉: a page dedicated to Austin Ince. Eight acupoints whose names contain 泉 (spring) sound from the sole to the throat on the Chinese five-note scale, each paired with an Italian marking and one of his class cues, word for word. With the Lingshu passage that sets the five notes beside organs, colours, tastes and seasons.">
+<link rel="canonical" href="https://weidingpractice.com/eight-springs.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Eight Springs · 八泉 · for Austin Ince", "inLanguage": ["en", "zh-Hant", "lzh"], "dateCreated": "2026-12-12", "url": "https://weidingpractice.com/eight-springs.html", "isPartOf": {"@type": "WebSite", "name": "Seeing Through One Body · 以身观身", "url": "https://weidingpractice.com/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "description": "Eight Springs · 八泉: a page dedicated to Austin Ince. Eight acupoints whose names contain 泉 (spring) sound from the sole to the throat on the Chinese five-note scale, each paired with an Italian marking and one of his class cues, word for word. With the Lingshu passage that sets the five notes beside organs, colours, tastes and seasons.", "hasPart": [{"@type": "Quotation", "inLanguage": "lzh", "text": "上徵與右徵同……手少陰，藏心，色赤，味苦，時夏。上羽與大羽同……足少陰，藏腎，色黑，味鹹，時冬。上宮與大宮同……足太陰，藏脾，色黃，味甘，時季夏。上商與右商同……手大陰，藏肺，色白，味辛，時秋。上角與大角同……足厥陰，藏肝，色青，味酸，時春。", "citation": "《靈樞·五音五味第六十五》，元至元五年胡氏古林書堂刻《新刊黃帝內經靈樞》，中國國家圖書館藏，第 2 冊（扫描件第 27 页，不是原书叶码）；逐字照录 A，中间穀、畜、果三项从略", "image": "https://weidingpractice.com/yuanye/lingshu-yuan-2-27-wuyin.jpg"}]}</script>
+<style>@font-face{font-family:Spectral;font-weight:300;src:url(fonts/spectral-300.woff2) format("woff2")}@font-face{font-family:Spectral;font-weight:400;src:url(fonts/spectral-400.woff2) format("woff2")}@font-face{font-family:Spectral;font-style:italic;font-weight:300;src:url(fonts/spectral-300-italic.woff2) format("woff2")}</style>
+<style>
+:root{color-scheme:dark;--bg:#170c0b;--ink:#efe3d6;--dim:#9c8a7c;--glow:#f2c890;--line:rgba(239,227,214,.14)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:17px/1.55 Spectral,Georgia,serif;overflow-x:clip;min-height:100dvh;display:flex;flex-direction:column;align-items:center}
+.zh{font-family:"Noto Serif TC","Songti TC",serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{text-align:center;padding:28px 16px 4px}
+h1{font-weight:300;font-size:clamp(30px,8vw,46px);line-height:1.05;margin:0;letter-spacing:.02em}
+h1 .zh{display:block;font-size:.8em;margin-top:6px;color:var(--glow)}
+.sub{color:var(--dim);font-style:italic;font-size:15px;margin:10px 0 0}
+</style>
+<header>
+<h1>Eight Springs<span class="zh">八泉</span></h1>
+<p class="sub">A score for one body, from the sole to the throat. Dedicated to Austin Ince.</p>
+</header>
+
+<style>
+main{width:100%;max-width:560px;padding:0 16px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+svg{width:100%;height:auto;max-height:62dvh;display:block;margin:0 auto;touch-action:manipulation}
+.fig{fill:none;stroke:var(--line);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.dot{fill:#5b3a2c;transition:fill .5s,r .5s;cursor:pointer}
+.dot.on{fill:var(--glow)}
+.halo{fill:var(--glow);opacity:0;transition:opacity 1.6s}
+.halo.on{opacity:.22}
+</style>
+<main>
+<svg id="body" viewBox="0 0 1000 1040" role="img" aria-label="A standing figure; eight springs on it, from the soles to the throat">
+<g class="fig">
+<circle cx="500" cy="62" r="46"/>
+<path d="M500 108 V150"/>
+<path d="M420 170 Q500 150 580 170 L590 470 Q500 500 410 470 Z"/>
+<path d="M420 172 Q380 240 372 330 Q366 420 352 500"/>
+<path d="M580 172 Q620 240 628 330 Q634 420 648 500"/>
+<path d="M430 480 Q440 640 455 700 Q462 820 470 960 L455 990"/>
+<path d="M570 480 Q560 640 545 700 Q538 820 530 960 L545 990"/>
+<path d="M490 500 Q495 640 482 700 Q480 820 488 960"/>
+<path d="M510 500 Q505 640 518 700 Q520 820 512 960"/>
+</g>
+<g id="pts"></g>
+</svg>
+
+<style>
+.card{min-height:190px;border-top:1px solid var(--line);padding:16px 4px 8px;text-align:center}
+.name{font-size:40px;font-weight:300;line-height:1.1;letter-spacing:.08em}
+.py{color:var(--dim);font-size:14px;margin-top:2px}
+.mark{font-style:italic;font-size:22px;color:var(--glow);margin-top:12px}
+.mark small{font-style:normal;color:var(--dim);font-size:14px;margin-left:6px}
+.cue{margin-top:6px;font-size:18px}
+.note{color:var(--dim);font-size:13px;margin-top:8px}
+.ctl{display:flex;gap:10px;justify-content:center;padding:10px 0 4px;flex-wrap:wrap}
+button{font:inherit;font-size:16px;color:var(--bg);background:var(--glow);border:0;border-radius:999px;padding:12px 26px;min-height:44px;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+</style>
+<section class="card" id="card" aria-live="polite">
+<div class="name zh">泉</div>
+<div class="py">quán · spring</div>
+<div class="mark">Press play</div>
+<div class="note">Eight places on the body carry this character. Low notes at the feet, high notes at the throat, in the voice of an erhu. Turn the volume up.</div>
+</section>
+<div class="ctl"><button id="play">Play</button><button class="ghost" id="stop">Stop</button></div>
+
+<style>
+footer{color:var(--dim);font-size:13px;text-align:center;padding:22px 16px 34px;max-width:520px}
+.ded{font-style:italic;color:var(--ink);font-size:18px;margin:0 0 14px}
+</style>
+<style>
+.credits{margin:26px 0 8px;text-align:center;line-height:1.9;color:var(--ink)}
+.credits p{margin:0}.credits .t{font-size:22px;color:var(--glow);margin-bottom:6px}
+section.notes{border-top:1px solid var(--line);margin-top:22px;padding-top:14px;font-size:16px;text-align:left}
+section.notes h2{font-weight:300;font-size:24px;margin:6px 0 4px}
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;margin:12px 0}
+.five b{display:block;font-size:30px;font-weight:300;color:var(--glow)}.five span{color:var(--dim);font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}td,th{border-top:1px solid var(--line);padding:6px 4px;text-align:left}
+.gu{font-size:16px;line-height:1.9}
+figure{margin:12px 0}figure img{width:100%;height:auto;display:block;filter:invert(.9) sepia(.2)}figcaption{color:var(--dim);font-size:13px;margin-top:6px}
+.small{color:var(--dim);font-size:13px}
+a{color:var(--glow)}
+</style>
+<footer>
+<div class="credits">
+<p class="t">Eight Springs · 八泉</p>
+<p>Written in the body of Wei Ding.</p>
+<p>Taught by Austin Ince. Every cue on this page is his, as I wrote it down in class.</p>
+<p>In the voice of an erhu, with a bow to Abing.</p>
+<p>For Austin.</p>
+</div>
+
+<section class="notes">
+<h2 class="zh">宮 商 角 徵 羽</h2>
+<p>The Chinese five-note scale names its notes 宮 gōng, 商 shāng, 角 jué, 徵 zhǐ, 羽 yǔ: roughly do, re, mi, sol, la. There is no fa and no ti, so nothing in it grinds. (Ours · reading)</p>
+<div class="five zh"><div><b>宮</b><span>do</span></div><div><b>商</b><span>re</span></div><div><b>角</b><span>mi</span></div><div><b>徵</b><span>sol</span></div><div><b>羽</b><span>la</span></div></div>
+<p>In the <i>Lingshu</i>, each note stands beside an organ, a colour, a taste and a season:</p>
+<table class="zh"><tr><th>音</th><th>藏</th><th>色</th><th>味</th><th>時</th></tr>
+<tr><td>徵</td><td>心 heart</td><td>赤 red</td><td>苦 bitter</td><td>夏 summer</td></tr>
+<tr><td>羽</td><td>腎 kidneys</td><td>黑 black</td><td>鹹 salty</td><td>冬 winter</td></tr>
+<tr><td>宮</td><td>脾 spleen</td><td>黃 yellow</td><td>甘 sweet</td><td>季夏 late summer</td></tr>
+<tr><td>商</td><td>肺 lungs</td><td>白 white</td><td>辛 pungent</td><td>秋 autumn</td></tr>
+<tr><td>角</td><td>肝 liver</td><td>青 blue-green</td><td>酸 sour</td><td>春 spring</td></tr></table>
+<p class="gu zh" lang="lzh">上徵與右徵同……手少陰，藏心，色赤，味苦，時夏。上羽與大羽同……足少陰，藏腎，色黑，味鹹，時冬。上宮與大宮同……足太陰，藏脾，色黃，味甘，時季夏。上商與右商同……手大陰，藏肺，色白，味辛，時秋。上角與大角同……足厥陰，藏肝，色青，味酸，時春。</p>
+<p class="small">《靈樞·五音五味》，元刻本，逐字照录 A · leaf, read word for word on the original page. The grains, animals and fruits listed in each line are left out (……). The leaf writes 手大陰 in the lung line. The punctuation is ours; the leaf has none. English words in the table are ours.</p>
+<figure><img src="yuanye/lingshu-yuan-2-27-wuyin.jpg" alt="The Yuan printing of the Lingshu, chapter Wuyin wuwei, opening leaf" loading="lazy"><figcaption>《新刊黃帝內經靈樞》元至元五年胡氏古林書堂刻本，中國國家圖書館藏，第 2 冊，五音五味第六十五。Shown in reverse tone to sit on this page.</figcaption></figure>
+<p><b>In Eight Springs the notes go up with the body, low at the feet and high at the throat. They do not follow this pairing.</b> Yongquan, a Kidney point, sounds 宮 here, while the <i>Lingshu</i> sets 羽 beside the kidneys. The scale is the Chinese one; the order is ours. (Ours · position)</p>
+<p class="small">The positions on the figure are drawn for the eye, not measured. Two of the eight places are lit in the forest so far, <a href="liuhen-yongquan.html">Yongquan</a> and <a href="liuhen-ququan.html">Ququan</a>; the others will be walked one at a time.</p>
+<p class="small"><a href="/">Seeing Through One Body · 以身观身</a> · <a href="journal.html">Journal</a> · <a href="use.html">CC BY 4.0</a> · <a href="privacy.html">Privacy</a></p>
+</section>
+</footer>
+</main>
+
+<script>
+{
+const S=[
+ {n:'湧泉',p:'Yǒngquán · KI1',at:[[470,1000],[530,1000]],f:[196.0],tone:'宮',m:'Lento',mm:'slowly',c:'Slow the breath down'},
+ {n:'水泉',p:'Shuǐquán · KI5',at:[[478,958],[522,958]],f:[220.0],tone:'商',m:'Piano',mm:'softly',c:'Toes don’t need to do much'},
+ {n:'陰陵泉',p:'Yīnlíngquán · SP9',at:[[486,716],[514,716]],f:[246.94],tone:'角',m:'Dolce',mm:'sweetly',c:'Don\u2019t react'},
+ {n:'陽陵泉',p:'Yánglíngquán · GB34',at:[[448,722],[552,722]],f:[293.66],tone:'徵',m:'Forte',mm:'strongly',c:'Firm up your back leg'},
+ {n:'曲泉',p:'Qūquán · LR8',at:[[487,684],[513,684]],f:[329.63],tone:'羽',m:'Legato',mm:'smoothly joined',c:'Not switch but transition'},
+ {n:'天泉',p:'Tiānquán · PC2',at:[[378,290],[622,290]],f:[392.0],tone:'宮',m:'Tenuto',mm:'held',c:'Time, stay, new edge'},
+ {n:'極泉',p:'Jíquán · HT1',at:[[424,196],[576,196]],f:[440.0],tone:'商',m:'A tempo',mm:'back to the pace',c:'One complete circle of breath'},
+ {n:'廉泉',p:'Liánquán · CV23',at:[[500,126]],f:[493.88],tone:'角',m:'Fermata',mm:'a pause, as long as it needs',c:'Don’t judge yourself'}
+];
+const g=document.getElementById('pts'),card=document.getElementById('card');
+g.innerHTML=S.map((s,i)=>s.at.map(([x,y])=>`<circle class="halo" data-i="${i}" cx="${x}" cy="${y}" r="34"/><circle class="dot" data-i="${i}" cx="${x}" cy="${y}" r="9"/>`).join('')).join('');
+/* iPhone: Web Audio stays silent when the phone's silent switch is on. So the sound is written out as a WAV file in the page
+   and played through an <audio> element, which iPhones play even in silent mode. */
+try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+const SR=44100,STEP=[0,2.3,4.6,6.9,9.2,11.5,13.8,16.4],END=23.5,TAIL=4.5;
+/* 像二胡：弓拉出来的音慢慢长出来，音和音之间滑过去，音尾揉弦。旋律是这一页自己的八个音。 */
+function bow(buf,notes,gain){let ph=0;const n=buf.length,H=[1,.42,.22,.12,.06,.03],ease=u=>u<=0?0:u>=1?1:.5-.5*Math.cos(Math.PI*u);
+  for(let j=0;j<n;j++){const t=j/SR;let k=-1;for(let q=0;q<notes.length;q++)if(t>=notes[q].at)k=q;if(k<0)continue;
+    const N=notes[k],dt=t-N.at,stop=N.at+N.dur;if(t>stop)continue;
+    const prev=k>0?notes[k-1].f:N.f*.985,base=prev+(N.f-prev)*ease(dt/.24);
+    const f=base*(1+ease((dt-.5)/.8)*.0045/Math.sqrt(Math.max(1,N.f/220))*Math.sin(6.2832*5.2*t));ph+=6.2832*f/SR;
+    const u=Math.min(1,dt/Math.max(.4,N.dur));const swell=(k===0||N.solo?ease(dt/.5):1)*(.82+.18*Math.sin(Math.PI*Math.min(1,u*1.1)));
+    const tail=(k===notes.length-1||N.solo)?Math.min(1,(stop-t)/(N.solo?.6:2.2)):1;
+    const r=Math.max(1,N.f/220),soft=Math.pow(r,-.6);let v=0;for(let h=0;h<H.length;h++)v+=H[h]*Math.pow(r,-1.6*h)*Math.sin(ph*(h+1));
+    buf[j]+=v*gain*swell*tail*soft}}
+/* 底下一层雾：一直垫着的低音（宮、徵），慢慢进、慢慢散 */
+function mist(buf,notes){const n=buf.length,ease=u=>u<=0?0:u>=1?1:.5-.5*Math.cos(Math.PI*u),D=[.997,1,1.003];
+  for(let j=0;j<n;j++){const t=j/SR,whole=ease(t/3)*Math.min(1,(n/SR-t)/4);let v=0;
+    for(const f of [98,146.83])for(const d of D)v+=.5*Math.sin(6.2832*f*d*t);
+    v*=.55*whole;
+    buf[j]+=v*.016}}
+/* 隔着水听：声音先变远（高音被水面和空气吃掉一点），再在湖面上散开，左右两边各自回响，尾巴拖得很长 */
+function lp(x,fc){const a=1-Math.exp(-6.2832*fc/SR);let y=0;const o=new Float32Array(x.length);for(let i=0;i<x.length;i++){y+=a*(x[i]-y);o[i]=y}return o}
+function hall(x,sp){const o=new Float32Array(x.length),pre=Math.floor(.05*SR),C=[1116,1188,1277,1356,1422,1491,1557,1617],A=[556,441,341,225];
+  C.forEach(c=>{const n=c+sp,b=new Float32Array(n);let k=0,z=0;for(let i=0;i<x.length;i++){const y=b[k];z=y*.45+z*.55;b[k]=(i>=pre?x[i-pre]:0)*.015+z*.76;o[i]+=y;k=(k+1)%n}});
+  A.forEach(a=>{const n=a+sp,b=new Float32Array(n);let k=0;for(let i=0;i<o.length;i++){const bv=b[k];b[k]=o[i]+bv*.5;o[i]=bv-o[i];k=(k+1)%n}});
+  return o}
+function far(x){const d=lp(lp(x,2000),2000),L=hall(d,0),R=hall(d,23);
+  const l=new Float32Array(x.length),r=new Float32Array(x.length);for(let i=0;i<x.length;i++){l[i]=d[i]*.6+L[i]*.8;r[i]=d[i]*.6+R[i]*.8}
+  let m=0;for(let i=0;i<x.length;i++)m=Math.max(m,Math.abs(l[i]),Math.abs(r[i]));const k=m>0?.8/m:1;for(let i=0;i<x.length;i++){l[i]*=k;r[i]*=k}return[l,r]}
+function wav([L,R]){const n=L.length,b=new ArrayBuffer(44+n*4),d=new DataView(b),w=(o,s)=>{for(let i=0;i<s.length;i++)d.setUint8(o+i,s.charCodeAt(i))};
+  w(0,'RIFF');d.setUint32(4,36+n*4,true);w(8,'WAVE');w(12,'fmt ');d.setUint32(16,16,true);d.setUint16(20,1,true);d.setUint16(22,2,true);
+  d.setUint32(24,SR,true);d.setUint32(28,SR*4,true);d.setUint16(32,4,true);d.setUint16(34,16,true);w(36,'data');d.setUint32(40,n*4,true);
+  for(let i=0;i<n;i++){d.setInt16(44+i*4,Math.max(-1,Math.min(1,L[i]))*32000,true);d.setInt16(46+i*4,Math.max(-1,Math.min(1,R[i]))*32000,true)}
+  return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))}
+let piece=null,single=[];
+function build(){if(piece)return;
+const whole=new Float32Array(Math.ceil((END+TAIL)*SR));
+bow(whole,S.map((x,i)=>({at:STEP[i],dur:i===S.length-1?END-STEP[i]:STEP[i+1]-STEP[i],f:x.f[0]})),.07);
+mist(whole,S.map((x,i)=>({at:STEP[i],f:x.f[0]})));
+piece=new Audio(wav(far(whole)));single=S.map(x=>{const b=new Float32Array(Math.ceil(6*SR));x.f.forEach(f=>bow(b,[{at:0,dur:2.9,f,solo:1}],.07/Math.sqrt(x.f.length)));return new Audio(wav(far(b)))});
+piece.preload='auto';single.forEach(a=>a.preload='auto')}
+setTimeout(build,60);
+function show(i){const s=S[i];document.querySelectorAll(`[data-i="${i}"]`).forEach(e=>e.dataset.lit='1');
+  document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.toggle('on',e.dataset.lit==='1'));
+  card.innerHTML=`<div class="name zh">${s.n}</div><div class="py">${s.p}</div><div class="mark">${s.m}<small>${s.mm}</small></div><div class="cue">\u201c${s.c}\u201d</div><div class="note zh">${s.tone}</div>`}
+let raf=0,last=-1;
+function follow(){const t=piece.currentTime;let i=-1;STEP.forEach((x,k)=>{if(t>=x)i=k});
+  if(i!==last&&i>=0){last=i;show(i)} if(piece.ended||t>STEP[STEP.length-1]+4){document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.add('on'))}
+  if(!piece.paused)raf=requestAnimationFrame(follow)}
+function stop(){if(!piece)return;piece.pause();single.forEach(a=>a.pause());cancelAnimationFrame(raf)}
+function play(){build();stop();document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});last=-1;piece.currentTime=0;
+  piece.play().then(()=>{raf=requestAnimationFrame(follow)}).catch(()=>{card.querySelector('.note')&&(card.querySelector('.note').textContent='Sound could not start. Tap Play again.')})}
+document.getElementById('play').addEventListener('click',play);
+document.getElementById('stop').addEventListener('click',stop);
+g.addEventListener('click',e=>{const i=e.target.dataset&&e.target.dataset.i;if(i===undefined)return;stop();document.querySelectorAll(`[data-i="${i}"]`).forEach(x=>x.dataset.lit='1');show(+i);build();const a=single[+i];a.currentTime=0;a.play().catch(()=>{})});
+}
+</script>
+</body>
+</html>
