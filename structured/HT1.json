@@ -1,0 +1,106 @@
+{
+ "schema_version": "point/0.2",
+ "id": "HT1",
+ "type": "point",
+ "names": {
+  "zh": "极泉",
+  "trad": "極泉",
+  "pinyin": "Jiquan"
+ },
+ "license": {
+  "traces": "CC0-1.0",
+  "site_text": "CC-BY-4.0",
+  "classical_text": "公有领域",
+  "leaf_images": "各收藏馆条款"
+ },
+ "finding_paths": [
+  {
+   "id": "JF1",
+   "text": "腋窝正中。",
+   "en": "The centre of the armpit.",
+   "en_note": "桥的翻译，不是原文",
+   "origin": "身体痕迹（一个人找到的；只写腋窝正中，不写细节）",
+   "shown_first": true
+  },
+  {
+   "id": "JF2",
+   "text": "極泉在腋下筋間，動脈入胸中。",
+   "origin": "《针灸甲乙经》卷三 · 四库全书本 · 内容 A，字形未逐笔核 · 只说位置 · 这是古书写的，不是国标定位",
+   "grade": "A",
+   "grade_level": "content",
+   "grade_label": "内容 A，字形未逐笔核",
+   "glyph_pending": true,
+   "leaf_image": "yuanye/jiayi-siku-3-91.jpg",
+   "scan_page": "扫描件第 91 页",
+   "page_note": "这是扫描件页序，不是原书叶码",
+   "leaf_url": "https://archive.org/details/06049929.cn/page/n90"
+  }
+ ],
+ "finding_paths_not_on_site": [
+  {
+   "id": "国标",
+   "why": "GB/T 12346—2021 第 5.5.1 条的定位原文；国标文本受著作权保护，因版权限制不公开，后台留档"
+  }
+ ],
+ "here": {
+  "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
+  "classical": [
+   {
+    "id": "JQ-01",
+    "text": "極泉在腋下筋間動脈入胸中",
+    "punctuated": "極泉在腋下筋間，動脈入胸中。",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《针灸甲乙经》",
+     "chapter": "卷三·手少陰及臂凡一十六穴第二十六",
+     "base_text": "四库全书本",
+     "page": "扫描件第 91 页",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "content",
+     "grade_label": "内容 A，字形未逐笔核",
+     "glyph_pending": true,
+     "note": "「腋」原叶右旁作「亦」（左月右亦），墨迹清楚；这个字形待核，暂录作「腋」。其后「手少陰脈氣所發，刺入三分，灸五壯」是经气与刺灸，不收",
+     "leaf_image": "yuanye/jiayi-siku-3-91.jpg",
+     "frame_percent": [
+      [
+       33,
+       9,
+       41.5,
+       56
+      ]
+     ],
+     "held": "浙江大学图书馆藏 四库全书本《鍼灸甲乙經》卷三～卷四，CADAL 扫描（archive.org 06049929.cn）"
+    }
+   }
+  ],
+  "traces": [
+   {
+    "trace_id": "T-HT1-001",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "HT1",
+    "date": "2026-12-12",
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": "attention",
+     "entered_via": "找到了"
+    },
+    "observation": {
+     "what": "觉知放在極泉，呼吸可以更多的带到胸廓，尤其是后背。",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   }
+  ]
+ },
+ "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=HT1",
+ "grades": {
+  "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
+  "B": "二手录文，未对原叶"
+ },
+ "explicitly_not_claimed": "记录的是古书原文和身体痕迹；不主张穴位实体存在，不推导疗效；「腋窝正中」只说找的地方，不说那里就是極泉；「腋」字字形待核"
+}
