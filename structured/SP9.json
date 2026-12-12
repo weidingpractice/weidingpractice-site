@@ -1,0 +1,112 @@
+{
+ "schema_version": "point/0.2",
+ "id": "SP9",
+ "type": "point",
+ "names": {
+  "zh": "陰陵泉",
+  "trad": "陰陵泉",
+  "pinyin": "Yinlingquan"
+ },
+ "license": {
+  "traces": "CC0-1.0",
+  "site_text": "CC-BY-4.0",
+  "classical_text": "公有领域",
+  "leaf_images": "各收藏馆条款"
+ },
+ "finding_paths": [
+  {
+   "id": "YF1",
+   "text": "腿伸直，放松。食指放在脚踝内侧那块凸出的骨头上，贴着小腿骨内侧的边一路往上推。推到膝盖下面，上面有一块骨头挡住、推不上去了，手指停在一个窝里，差不多就是陰陵泉。这个窝在膝盖骨下面大约三指，偏在小腿内侧的侧面。",
+   "en": "Straighten your leg and let it relax. Put your index finger on the bony bump on the inside of your ankle, and slide it up along the inner edge of the shin bone. Just below the knee, a bone above stops your finger and it settles into a hollow. That is roughly Yinlingquan. The hollow is about three finger-widths below the kneecap, towards the inner side of the leg.",
+   "en_note": "桥的翻译，不是原文",
+   "origin": "身体痕迹（一个人照古书「輔骨下陷者中，伸足乃得之」，腿伸直、从脚踝沿小腿骨内侧边往上推找到）",
+   "shown_first": true
+  },
+  {
+   "id": "YF2",
+   "text": "陰陵泉者，水也。在膝下内側，輔骨下陷者中，伸足乃得之。",
+   "origin": "《针灸甲乙经》卷三 · 四库全书本 · 逐字照录 A · 只说位置 · 这是古书写的，不是国标定位",
+   "grade": "A",
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
+   "glyph_pending": false,
+   "leaf_image": "yuanye/jiayi-siku-3-103.jpg",
+   "scan_page": "扫描件第 103 页",
+   "page_note": "这是扫描件页序，不是原书叶码",
+   "leaf_url": "https://archive.org/details/06049929.cn/page/n102"
+  }
+ ],
+ "finding_paths_not_on_site": [
+  {
+   "id": "国标",
+   "why": "GB/T 12346—2021 第 5.4.9 条的定位原文；国标文本受著作权保护，因版权限制不公开，后台留档"
+  }
+ ],
+ "here": {
+  "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
+  "classical": [
+   {
+    "id": "YL-01",
+    "text": "陰陵泉者水也在膝下内側輔骨下陷者中伸足乃得之",
+    "punctuated": "陰陵泉者，水也。在膝下内側，輔骨下陷者中，伸足乃得之。",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《针灸甲乙经》",
+     "chapter": "卷三·足太陰及股凡二十二穴第三十",
+     "base_text": "四库全书本",
+     "page": "扫描件第 103 页",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "note": "其后「足太陰脈之所入也，為合，刺入五分，留七呼，灸三壯」是经气与刺灸，不收。「内」中间一笔不出头，照原叶。跨两行：「之」在下一行首。同页还有血海一条",
+     "leaf_image": "yuanye/jiayi-siku-3-103.jpg",
+     "frame_percent": [
+      [
+       57.5,
+       10,
+       66.5,
+       88
+      ],
+      [
+       49,
+       10,
+       57.5,
+       15
+      ]
+     ],
+     "held": "浙江大学图书馆藏 四库全书本《鍼灸甲乙經》卷三～卷四，CADAL 扫描（archive.org 06049929.cn）"
+    }
+   }
+  ],
+  "traces": [
+   {
+    "trace_id": "T-SP9-001",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "SP9",
+    "date": "2026-12-12",
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": "attention",
+     "entered_via": "找到了"
+    },
+    "observation": {
+     "what": "还是感觉和那个大腿髋臼窝那边有连接。",
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   }
+  ]
+ },
+ "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=SP9",
+ "grades": {
+  "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
+  "B": "二手录文，未对原叶"
+ },
+ "explicitly_not_claimed": "记录的是古书原文和身体痕迹；不主张穴位实体存在，不推导疗效；「找到了」只说找到了一个窝，那个窝是不是陰陵泉不确定；「輔骨」读成小腿骨上端膝下那块鼓起的骨头，是一种读法"
+}
