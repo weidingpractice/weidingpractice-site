@@ -49,7 +49,7 @@ body.walk .pos,#dark.on~.pos{display:none}body.walk .spot.off{opacity:.18}
 .src{font-size:12px;color:#7f918a;line-height:1.6}
 .src button,.src a{font:inherit;color:#c9b98f;background:none;border:0;padding:0 .2rem;cursor:pointer;text-decoration:underline;text-underline-offset:3px;min-height:28px}
 .item{padding:.55rem 0;border-top:1px solid rgba(201,214,207,.1)}.item:first-child{border-top:0}
-details{margin:.6rem 0}summary{cursor:pointer;font-size:14px;color:#9fb0a8;min-height:36px;line-height:36px;list-style:none}summary::-webkit-details-marker{display:none}summary::before{content:"＋ ";color:#6f8079}details[open]>summary::before{content:"－ "}
+details{margin:.6rem 0}details.nmd{margin:0}summary.nms{min-height:0;line-height:inherit;display:block}summary.nms::before,details.nmd[open]>summary.nms::before{content:none}summary.nms .gl::after{content:" ＋";color:#6f8079;font-size:13px}details.nmd[open] summary.nms .gl::after{content:" －"}details.nmd .imgb{margin:0 0 .9rem}summary{cursor:pointer;font-size:14px;color:#9fb0a8;min-height:36px;line-height:36px;list-style:none}summary::-webkit-details-marker{display:none}summary::before{content:"＋ ";color:#6f8079}details[open]>summary::before{content:"－ "}
 .row{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:.5rem;margin-top:.7rem}
 button.b{font:inherit;font-size:15px;min-height:44px;padding:.3rem 1.1rem;border-radius:999px;border:1px solid rgba(201,214,207,.3);background:none;color:#dfe8e3;cursor:pointer}
 button.b.solid{background:#e9c98f;color:#0b1312;border-color:#e9c98f}
@@ -297,7 +297,9 @@ const wireSign = () => { const b = $('toki'); if (b) b.onclick = () => { closePo
 const IMG_BOUNDARY = 'The classical texts do not say this. It is our reading of the characters, not the reason for the name.';
 const imgH = () => EN && D.image ? '<p class="img" lang="en">' + esc(D.image) + '<sup class="mk">*</sup></p>' : '';
 const imgNote = () => EN && D.image ? '<p class="imgb" lang="en">* ' + esc(IMG_BOUNDARY) + '</p>' : '';
-const nameH = () => (EN ? '<div class="name">' + D.name + '<small lang="en">' + D.en + (/^REGION-/.test(D.id) ? '' : ' · ' + D.id) + '</small></div>' + (D.gloss ? '<p class="gl" lang="en">' + esc(D.gloss) + '</p>' : '') : '<div class="name">' + D.name + '<small lang="en">' + D.en + '</small></div>') + imgH();
+const nameTop = () => '<div class="name">' + D.name + '<small lang="en">' + D.en + (/^REGION-/.test(D.id) ? '' : ' · ' + D.id) + '</small></div>' + (D.gloss ? '<p class="gl" lang="en">' + esc(D.gloss) + '</p>' : '');
+/* 名字那块折起来（2026-12-13 起，所有地方都这样）：只显示名字＋逐字；点名字才展开意象句，边界句紧跟在意象句下面 */
+const nameH = () => EN ? (D.image ? '<details class="nmd"><summary class="nms">' + nameTop() + '</summary>' + imgH() + imgNote() + '</details>' : nameTop()) : '<div class="name">' + D.name + '<small lang="en">' + D.en + '</small></div>';
 if (EN) { document.documentElement.lang = 'en'; document.title = D.en + ' · Seeing Through One Body'; try { document.querySelectorAll('.pos').forEach(e => e.textContent = 'Positions are approximate, not standard locations.'); $('x').setAttribute('aria-label', 'Back to the forest'); $('leaf').setAttribute('aria-label', 'Original leaf'); } catch (e) {} }
 
 /* ---- 碰了不弹框：身体让开、缩小上移，那个点一直亮，字从下面淡出来 ---- */
@@ -332,7 +334,7 @@ function findHtml(){
   return nameH() + enSign() +
     '<p class="lab">' + esc(EN && D.frontLabelEn ? D.frontLabelEn : D.frontLabel) + '</p><p class="t"' + (EN && D.front.en ? ' lang="en"' : '') + '>' + esc(EN && D.front.en ? D.front.en : D.front.text) + '</p>' +
     restHtml(false) +
-    '<div class="row"><button type="button" class="b" id="nf">' + T('没找到', "Didn't find it") + '</button><button type="button" class="b solid" id="yf">' + T('找到了', 'Found it') + '</button></div>' + imgNote();
+    '<div class="row"><button type="button" class="b" id="nf">' + T('没找到', "Didn't find it") + '</button><button type="button" class="b solid" id="yf">' + T('找到了', 'Found it') + '</button></div>';
 }
 function wireFind(){ wireLeaves(); wireSign();
   $('yf').onclick = () => { entered = '找到了'; show(writeHtml()); wireWrite(); };
