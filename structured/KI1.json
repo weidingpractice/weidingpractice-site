@@ -528,48 +528,6 @@
   ],
   "traces": [
    {
-    "trace_id": "T-KI1-001",
-    "schema_version": "trace/0.3",
-    "acupoint_id": "KI1",
-    "date": null,
-    "kind": "body_record",
-    "context": {
-     "posture": "下犬式",
-     "method": null,
-     "attention": null,
-     "entered_via": null
-    },
-    "observation": {
-     "what": "气从湧泉起，经腿、腰、脊，一路走到手指尖和手心。手不主动往外推，而是被这条路上来的力带着伸开——这就是顺抽。",
-     "where": null,
-     "how_observed": "留痕的身体自己说的"
-    },
-    "linked_to": [],
-    "license": "CC0-1.0",
-    "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是湧泉不确定；不主张经络或气的路线实体存在，不推导疗效"
-   },
-   {
-    "trace_id": "T-KI1-002",
-    "schema_version": "trace/0.3",
-    "acupoint_id": "KI1",
-    "date": null,
-    "kind": "body_record",
-    "context": {
-     "posture": "下犬式",
-     "method": null,
-     "attention": null,
-     "entered_via": null
-    },
-    "observation": {
-     "what": "手指和手心往回吸，力气经手臂、腰、腿，回到湧泉——这就是逆抽。",
-     "where": null,
-     "how_observed": "留痕的身体自己说的"
-    },
-    "linked_to": [],
-    "license": "CC0-1.0",
-    "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是湧泉不确定；不主张经络或气的路线实体存在，不推导疗效"
-   },
-   {
     "trace_id": "T-KI1-003",
     "schema_version": "trace/0.3",
     "acupoint_id": "KI1",
