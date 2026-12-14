@@ -603,7 +603,7 @@
      "entered_via": null
     },
     "observation": {
-     "what": "觉知放在湧泉。湧泉一旦对上太白，你就知道该怎么用后腿的力了，alignment 也有了。",
+     "what": "你一旦湧泉对上太溪以后，你就知道该怎么用后腿的力了，这个 alignment 也有了。",
      "where": null,
      "how_observed": "留痕的身体自己说的"
     },
@@ -624,7 +624,7 @@
      "entered_via": null
     },
     "observation": {
-     "what": "站立下轮的力线是从湧泉到太白到膝盖内侧，再到胯根前面的那个穴位。这个力线又对了，而且都是成对出现的。",
+     "what": "站立下轮的力线是从湧泉到太溪到血海，再到胯根前面的那个穴位。这个力线又对了，而且都是成对出现的。",
      "where": null,
      "how_observed": "留痕的身体自己说的"
     },
@@ -645,7 +645,7 @@
      "entered_via": null
     },
     "observation": {
-     "what": "支撑脚守湧泉，后腿守太白，两个点同时在。",
+     "what": "湧泉和太溪在扭转半月的时候的后腿，如果同时保持这个意识的话，后腿就是很稳的。",
      "where": null,
      "how_observed": "留痕的身体自己说的"
     },
@@ -835,6 +835,54 @@
       {
        "as_written": "胯跟",
        "likely": "胯根",
+       "confidence": "inferred"
+      }
+     ]
+    },
+    "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是湧泉不确定；不主张经络或气的路线实体存在，不推导疗效"
+   },
+   {
+    "trace_id": "T-KI1-016",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "KI1",
+    "date": "2026-12-14",
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": null,
+     "entered_via": null
+    },
+    "observation": {
+     "what": "太细和太白，我记得当时我就是看了一页纸，上面有10个最 popular 的穴位，然后我就查了一下，然后在练习的时候就把意识应该是先放在了太细还是太白上面，后来我意识到我把这2个穴位给搞错了，完全就是我自己的一个错误。",
+     "where": null,
+     "how_observed": "留痕的身体自己说的"
+    },
+    "linked_to": [
+     {
+      "trace_id": "T-KI1-004",
+      "relation": "correction"
+     },
+     {
+      "trace_id": "T-KI1-005",
+      "relation": "correction"
+     },
+     {
+      "trace_id": "T-KI1-006",
+      "relation": "correction"
+     },
+     {
+      "trace_id": "T-XINEI-003",
+      "relation": "correction"
+     }
+    ],
+    "license": "CC0-1.0",
+    "likely_intent": {
+     "system_inference": true,
+     "items": [
+      {
+       "as_written": "太细",
+       "likely": "太溪",
        "confidence": "inferred"
       }
      ]
