@@ -348,7 +348,7 @@ function writeHtml(){
     '<div class="row"><button type="button" class="b solid" id="put">' + T('放下', 'Leave it here') + '</button></div>';
 }
 function stuckHtml(){
-  return '<div class="name">' + (EN ? D.name + '<small lang="en">' + D.en + '</small>' : D.name) + '</div><p class="t">' + T('没找到？说一句，我们来改找法。', "Didn't find it? Tell us, and we'll fix the way we explain it.") + '</p>' +
+  return '<div class="name">' + (EN ? D.name + '<small lang="en">' + D.en + '</small>' : D.name) + '</div><p class="t">' + T('没找到，或者拿不准？说说发生了什么，我们会回头看找法怎么写。', "Didn't find it, or aren't sure? Tell us what happened, and we'll review the way we explain it.") + '</p>' +
     '<textarea id="w" data-w="1" aria-label="' + T('卡在哪里', 'Where you got stuck') + '" maxlength="1000"></textarea>' + SAY +
     '<div class="row"><button type="button" class="b solid" id="put">' + T('放下', 'Leave it here') + '</button></div>';
 }
