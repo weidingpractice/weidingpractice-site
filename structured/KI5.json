@@ -5,7 +5,17 @@
  "names": {
   "zh": "水泉",
   "trad": "水泉",
-  "pinyin": "Shuiquan"
+  "pinyin": "Shuiquan",
+  "gloss_en": {
+   "水": "water",
+   "泉": "spring"
+  },
+  "gloss_note": "逐字的英文词：水＝《說文》「象眾水並流」（B，转录本）；Kroll 第三版第 441 页第一义项 water; liquid, watery, fluid, aqueous; soluble.（A · leaf）；泉＝《說文》「水原也」（B，转录本）；英文词由本站选定"
+ },
+ "image": {
+  "en": "Below the inner anklebone, near the heel, a spring of water.",
+  "boundary_en": "The classical texts do not say this. It is our reading of the characters, not the reason for the name.",
+  "note": "意象句：我们写的一个画面，不是原文，不是译名；「水」「泉」两个字的字面意思都在句子里；位置取自这里的找法（内踝骨下面、靠近脚后跟），不是古书原文"
  },
  "license": {
   "traces": "CC0-1.0",
@@ -17,6 +27,8 @@
   {
    "id": "SF1",
    "text": "坐着，用食指到对侧的脚的内踝骨的下面往后一点，靠近脚后跟的地方摸，会摸到一个窝，差不多就是水泉。",
+   "en": "Sit. Reach your index finger to the inner anklebone of the opposite foot. Slide just below it, a little back towards the heel. Feel for a hollow. That is roughly Shuiquan.",
+   "en_note": "桥的翻译，不是原文",
    "origin": "身体痕迹（一个人坐着，用对侧手的食指找到）",
    "shown_first": true
   },
