@@ -25,10 +25,10 @@
     "grade": "本体系写法，2026-11-25 有一个人逐条试过"
    },
    {
-    "kind": "standard_region_term",
+    "kind": "common_anatomical_term",
     "text": "腹股沟",
-    "source": "GB/T 12346—2021 分区词；氣衝 ST30（5.3.30）、衝門 SP12（5.4.12）、急脉 LR12（5.12.12）都定位「在腹股沟」",
-    "grade": "A"
+    "source": "常用解剖词",
+    "grade": "Ours · position"
    }
   ],
   "can_change": "痕迹可以把这一片走宽或走窄；找法可以被别的找法并列；以上都是判断，可以被质疑"
