@@ -611,6 +611,7 @@ Under each place, sentences from the classics and present-day words left by peop
 - 陰陵泉 Yinlingquan SP9: https://weidingpractice.com/liuhen-yinlingquan.html · data: https://weidingpractice.com/structured/SP9.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=SP9
 - 極泉 Jiquan HT1: https://weidingpractice.com/liuhen-jiquan.html · data: https://weidingpractice.com/structured/HT1.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=HT1
 - 水泉 Shuiquan KI5: https://weidingpractice.com/liuhen-shuiquan.html · data: https://weidingpractice.com/structured/KI5.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=KI5
+- 廉泉 Lianquan CV23: https://weidingpractice.com/liuhen-lianquan.html · data: https://weidingpractice.com/structured/CV23.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=CV23
 
 许可：我们自己的话 CC BY 4.0；林子里留下的原话 CC0；古书原叶的照片属于收藏它的图书馆，只作证据（见本文件开头）。
 Licences: our own words CC BY 4.0; the words people leave in the forest CC0; photographs of old book leaves belong to the libraries that keep them and are evidence only (see the top of this file).
