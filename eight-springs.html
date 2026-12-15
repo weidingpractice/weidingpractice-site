@@ -124,17 +124,24 @@ g.innerHTML=S.map((s,i)=>s.at.map(([x,y])=>`<circle class="halo" data-i="${i}" c
 /* iPhone: Web Audio stays silent when the phone's silent switch is on. So the sound is written out as a WAV file in the page
    and played through an <audio> element, which iPhones play even in silent mode. */
 try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
-const SR=44100,STEP=[0,2.3,4.6,6.9,9.2,11.5,13.8,16.4],END=23.5,TAIL=4.5;
+const SR=44100,TAIL=4.5;
+/* 记号要在声音里做出来：Lento 慢、Piano 轻、Dolce 柔（暗一点、揉弦宽一点）、Forte 响（亮、弓头有力）、
+   Legato 连（从上一个音滑得更长）、Tenuto 撑满（略重）、A tempo 回原速、Fermata 停住、长长地延长。 */
+const ART={'Lento':{d:3.1,sw:.9},'Piano':{g:.45,br:.8},'Dolce':{g:.7,br:.6,vib:1.8,gl:.45},'Forte':{g:1.8,br:1.6,acc:.6},
+  'Legato':{gl:.8,d:2.6},'Tenuto':{d:3.0,g:1.15,acc:.25},'A tempo':{},'Fermata':{d:7.0,g:.95}};
+const AR=S.map(x=>Object.assign({d:2.3,g:1,br:1,vib:1,gl:.24,acc:0,sw:0},ART[x.m]||{}));
+const STEP=[];AR.reduce((t,a)=>(STEP.push(+t.toFixed(2)),t+a.d),0);
+const END=STEP[STEP.length-1]+AR[AR.length-1].d;
 /* 像二胡：弓拉出来的音慢慢长出来，音和音之间滑过去，音尾揉弦。旋律是这一页自己的八个音。 */
 function bow(buf,notes,gain){let ph=0;const n=buf.length,H=[1,.42,.22,.12,.06,.03],ease=u=>u<=0?0:u>=1?1:.5-.5*Math.cos(Math.PI*u);
   for(let j=0;j<n;j++){const t=j/SR;let k=-1;for(let q=0;q<notes.length;q++)if(t>=notes[q].at)k=q;if(k<0)continue;
     const N=notes[k],dt=t-N.at,stop=N.at+N.dur;if(t>stop)continue;
-    const prev=k>0?notes[k-1].f:N.f*.985,base=prev+(N.f-prev)*ease(dt/.24);
-    const f=base*(1+ease((dt-.5)/.8)*.0045/Math.sqrt(Math.max(1,N.f/220))*Math.sin(6.2832*5.2*t));ph+=6.2832*f/SR;
-    const u=Math.min(1,dt/Math.max(.4,N.dur));const swell=(k===0||N.solo?ease(dt/.5):1)*(.82+.18*Math.sin(Math.PI*Math.min(1,u*1.1)));
+    const A=N.a||{g:1,br:1,vib:1,gl:.24,acc:0,sw:0},prev=k>0?notes[k-1].f:N.f*.985,base=prev+(N.f-prev)*ease(dt/A.gl);
+    const f=base*(1+ease((dt-.5)/.8)*.0045*A.vib/Math.sqrt(Math.max(1,N.f/220))*Math.sin(6.2832*5.2*t));ph+=6.2832*f/SR;
+    const u=Math.min(1,dt/Math.max(.4,N.dur));const swell=(k===0||N.solo?ease(dt/(.5+A.sw)):1)*(1+A.acc*Math.exp(-dt/.22))*(.82+.18*Math.sin(Math.PI*Math.min(1,u*1.1)));
     const tail=(k===notes.length-1||N.solo)?Math.min(1,(stop-t)/(N.solo?.6:2.2)):1;
-    const r=Math.max(1,N.f/220),soft=Math.pow(r,-.6);let v=0;for(let h=0;h<H.length;h++)v+=H[h]*Math.pow(r,-1.6*h)*Math.sin(ph*(h+1));
-    buf[j]+=v*gain*swell*tail*soft}}
+    const r=Math.max(1,N.f/220),soft=Math.pow(r,-.6);let v=0;for(let h=0;h<H.length;h++)v+=H[h]*Math.pow(A.br,h)*Math.pow(r,-1.6*h)*Math.sin(ph*(h+1));
+    buf[j]+=v*gain*A.g*swell*tail*soft}}
 /* 底下一层雾：一直垫着的低音（宮、徵），慢慢进、慢慢散 */
 function mist(buf,notes){const n=buf.length,ease=u=>u<=0?0:u>=1?1:.5-.5*Math.cos(Math.PI*u),D=[.997,1,1.003];
   for(let j=0;j<n;j++){const t=j/SR,whole=ease(t/3)*Math.min(1,(n/SR-t)/4);let v=0;
@@ -158,9 +165,9 @@ function wav([L,R]){const n=L.length,b=new ArrayBuffer(44+n*4),d=new DataView(b)
 let piece=null,single=[];
 function build(){if(piece)return;
 const whole=new Float32Array(Math.ceil((END+TAIL)*SR));
-bow(whole,S.map((x,i)=>({at:STEP[i],dur:i===S.length-1?END-STEP[i]:STEP[i+1]-STEP[i],f:x.f[0]})),.07);
+bow(whole,S.map((x,i)=>({at:STEP[i],dur:AR[i].d,f:x.f[0],a:AR[i]})),.07);
 mist(whole,S.map((x,i)=>({at:STEP[i],f:x.f[0]})));
-piece=new Audio(wav(far(whole)));single=S.map(x=>{const b=new Float32Array(Math.ceil(6*SR));x.f.forEach(f=>bow(b,[{at:0,dur:2.9,f,solo:1}],.07/Math.sqrt(x.f.length)));return new Audio(wav(far(b)))});
+piece=new Audio(wav(far(whole)));single=S.map(x=>{const b=new Float32Array(Math.ceil(6*SR));x.f.forEach(f=>bow(b,[{at:0,dur:2.9,f,solo:1,a:AR[S.indexOf(x)]}],.07/Math.sqrt(x.f.length)));return new Audio(wav(far(b)))});
 piece.preload='auto';const C=document.querySelector('.ctl');piece.addEventListener('playing',()=>C.classList.add('quiet'));['pause','ended'].forEach(ev=>piece.addEventListener(ev,()=>C.classList.remove('quiet')));single.forEach(a=>a.preload='auto')}
 setTimeout(build,60);
 function show(i){const s=S[i];document.querySelectorAll(`[data-i="${i}"]`).forEach(e=>e.dataset.lit='1');
