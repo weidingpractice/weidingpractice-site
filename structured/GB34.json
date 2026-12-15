@@ -5,7 +5,18 @@
  "names": {
   "zh": "陽陵泉",
   "trad": "陽陵泉",
-  "pinyin": "Yanglingquan"
+  "pinyin": "Yanglingquan",
+  "gloss_en": {
+   "陽": "sunlit",
+   "陵": "mound",
+   "泉": "spring"
+  },
+  "gloss_note": "逐字的英文词：陽＝《說文》「高、明也」（B，转录本）；Kroll 第三版第 552 页第一义项 sunlight; sun-lit, hot-lit; solar(ity)，第二义项 south side of a mountain, north side of a river（A · leaf）；sunlit 取第一义项原词，意思按第二义项的方位义，和陰陵泉的「陰」shade 成对（《灵枢·本輸》陽之陵泉、陰之陵泉并举）；陵＝《說文》「大阜也」（B，转录本）；泉＝《說文》「水原也」（B，转录本）；英文词由本站选定"
+ },
+ "image": {
+  "en": "A spring comes out at the sunlit foot of the mound.",
+  "boundary_en": "The classical texts do not say this. It is our reading of the characters, not the reason for the name.",
+  "note": "意象句：我们写的一个画面，不是原文，不是译名；「陽」「陵」「泉」三个字的字面意思都在句子里；照陰陵泉的意象句对着写；foot of the mound 合找法里手指从那块高起来的圆骨头往前往下找到的窝"
  },
  "license": {
   "traces": "CC0-1.0",
@@ -17,6 +28,8 @@
   {
    "id": "YQF1",
    "text": "坐着，腿自然弯着。在膝盖外侧下面摸，会碰到一块高起来的圆骨头。用中指指腹从它往前、稍微往下滑一点，有一个窝，差不多就是陽陵泉。",
+   "en": "Sit down and let your leg bend naturally. Feel below the outer side of your knee for a raised, round bone. Slide the pad of your middle finger from it a little forward and a little down. There is a hollow. That is roughly Yanglingquan.",
+   "en_note": "桥的翻译，不是原文",
    "origin": "身体痕迹（一个人坐着，先摸到膝盖外侧下面那块高起来的圆骨头，用中指指腹往前稍往下找到）",
    "shown_first": true
   },
