@@ -36,6 +36,8 @@ main{width:100%;max-width:560px;padding:0 16px;display:grid;grid-template-column
 .dot.on{fill:var(--glow)}
 .halo{fill:var(--glow);opacity:0;transition:opacity 1.6s}
 .halo.on{opacity:.22}
+.dot.been{fill:var(--glow)}
+.halo.been,body.doors .halo.been{opacity:.3;animation:none}
 </style>
 <main>
 <div class="body"><img src="eight-springs-body.jpg" alt="" width="640" height="1940"><svg id="body" viewBox="0 0 320 970" role="img" aria-label="The body from the forest; eight springs on it, from the soles to the throat"><g id="pts"></g></svg></div>
@@ -157,6 +159,8 @@ const S=[
 ];
 const g=document.getElementById('pts'),card=document.getElementById('card');
 g.innerHTML=S.map((s,i)=>s.at.map(([x,y])=>`<circle class="halo" data-i="${i}" cx="${x}" cy="${y}" r="13"/><circle class="dot" data-i="${i}" cx="${x}" cy="${y}" r="3.6"/>`).join('')).join('');
+function been(){let v=[];try{v=JSON.parse(localStorage.getItem('wd8')||'[]')}catch(e){}S.forEach((s,i)=>{const on=v.indexOf(s.u)>=0;document.querySelectorAll(`[data-i="${i}"]`).forEach(e=>e.classList.toggle('been',on))})}
+been();addEventListener('pageshow',been);
 /* iPhone: Web Audio stays silent when the phone's silent switch is on. So the sound is written out as a WAV file in the page
    and played through an <audio> element, which iPhones play even in silent mode. */
 try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
