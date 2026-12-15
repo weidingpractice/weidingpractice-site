@@ -127,6 +127,7 @@ try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
 const SR=44100,TAIL=4.5;
 /* 记号要在声音里做出来：Lento 慢、Piano 轻、Dolce 柔（暗一点、揉弦宽一点）、Forte 响（整个音都饱满，不在开头加重）、
    Legato 连（从上一个音滑得更长）、Tenuto 撑满（略重）、A tempo 回原速、Fermata 停住、长长地延长。 */
+/* 音量变化用 0.6 秒慢慢过去，像弓压慢慢加上去，不一下子跳。 */
 const ART={'Lento':{d:3.1,sw:.9},'Piano':{g:.45,br:.8},'Dolce':{g:.7,br:.6,vib:1.8,gl:.45},'Forte':{g:1.3,br:1.12},
   'Legato':{gl:.8,d:2.6},'Tenuto':{d:3.0,g:1.15,acc:.25},'A tempo':{},'Fermata':{d:7.0,g:.95}};
 const AR=S.map(x=>Object.assign({d:2.3,g:1,br:1,vib:1,gl:.24,acc:0,sw:0},ART[x.m]||{}));
@@ -141,7 +142,7 @@ function bow(buf,notes,gain){let ph=0;const n=buf.length,H=[1,.42,.22,.12,.06,.0
     const u=Math.min(1,dt/Math.max(.4,N.dur));const swell=(k===0||N.solo?ease(dt/(.5+A.sw)):1)*(1+A.acc*Math.exp(-dt/.22))*(.82+.18*Math.sin(Math.PI*Math.min(1,u*1.1)));
     const tail=(k===notes.length-1||N.solo)?Math.min(1,(stop-t)/(N.solo?.6:2.2)):1;
     const r=Math.max(1,N.f/220),soft=Math.pow(r,-.6);let v=0;for(let h=0;h<H.length;h++)v+=H[h]*Math.pow(A.br,h)*Math.pow(r,-1.6*h)*Math.sin(ph*(h+1));
-    buf[j]+=v*gain*A.g*swell*tail*soft}}
+    const g0=k>0&&!N.solo?((notes[k-1].a||{g:1}).g):A.g,gNow=g0+(A.g-g0)*ease(dt/.6);buf[j]+=v*gain*gNow*swell*tail*soft}}
 /* 底下一层雾：一直垫着的低音（宮、徵），慢慢进、慢慢散 */
 function mist(buf,notes){const n=buf.length,ease=u=>u<=0?0:u>=1?1:.5-.5*Math.cos(Math.PI*u),D=[.997,1,1.003];
   for(let j=0;j<n;j++){const t=j/SR,whole=ease(t/3)*Math.min(1,(n/SR-t)/4);let v=0;
