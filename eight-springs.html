@@ -77,7 +77,7 @@ section.notes h2{font-weight:300;font-size:24px;margin:6px 0 4px}
 .five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;margin:12px 0}
 .five b{display:block;font-size:30px;font-weight:300;color:var(--glow)}.five span{color:var(--dim);font-size:13px}
 .seven{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center;margin:12px 0}.seven b{display:block;font-size:26px;font-weight:300;color:var(--glow)}.seven span{color:var(--dim);font-size:13px}
-.in{display:inline-block;margin-top:14px;font-size:15px;color:var(--glow);text-decoration:none;border-bottom:1px solid var(--line)}
+.in[hidden]{display:none}.in{display:inline-block;margin-top:14px;font-size:15px;color:var(--glow);text-decoration:none;border-bottom:1px solid var(--line)}
 body.doors .halo{opacity:.12;animation:breathe 4.5s ease-in-out infinite}body.doors .dot{fill:var(--glow)}@keyframes breathe{0%,100%{opacity:.1}50%{opacity:.34}}@media (prefers-reduced-motion:reduce){body.doors .halo{animation:none;opacity:.22}}
 table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}td,th{border-top:1px solid var(--line);padding:6px 4px;text-align:left}
 .gu{font-size:16px;line-height:1.9}
@@ -211,20 +211,24 @@ mist(whole,S.map((x,i)=>({at:STEP[i],f:x.f[0]||0})));
 piece=new Audio(wav(far(whole)));single=S.map(x=>{if(!x.f.length)return null;const b=new Float32Array(Math.ceil(6*SR));x.f.forEach(f=>bow(b,[{at:0,dur:2.9,f,solo:1,a:AR[S.indexOf(x)]}],.07/Math.sqrt(x.f.length)));return new Audio(wav(far(b)))});
 piece.preload='auto';const C=document.querySelector('.ctl');piece.addEventListener('playing',()=>C.classList.add('quiet'));['pause','ended'].forEach(ev=>piece.addEventListener(ev,()=>C.classList.remove('quiet')));single.forEach(a=>a&&(a.preload='auto'))}
 setTimeout(build,60);
+/* 曲子在走的时候也点得到「In the forest」：链接只建一次，换卡片时不重建；它落到手机底栏下面就把页面往上推一点，但不推到最上面那颗光点看不见 */
+const L=document.createElement('a');L.className='in';L.textContent='In the forest \u2192';L.hidden=true;
+function setCard(h,u){[...card.childNodes].forEach(n=>{if(n!==L)n.remove()});card.insertAdjacentHTML('afterbegin',h);if(u){L.href=u;L.hidden=false;if(L.parentNode!==card)card.appendChild(L)}else L.hidden=true}
+function reveal(){requestAnimationFrame(()=>{if(L.hidden||L.parentNode!==card)return;const b=L.getBoundingClientRect(),room=(window.visualViewport?visualViewport.height:innerHeight)-96;if(b.bottom>room){const top=Math.min(...[...g.querySelectorAll('.halo')].map(e=>e.getBoundingClientRect().top)),y=scrollY+Math.min(b.bottom-room,Math.max(0,top-12));try{window.scrollTo({top:y,behavior:'smooth'})}catch(e){window.scrollTo(0,y)}}})}
 function show(i){const s=S[i];document.querySelectorAll(`[data-i="${i}"]`).forEach(e=>e.dataset.lit='1');
   document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.toggle('on',e.dataset.lit==='1'));
-  card.innerHTML=`<div class="name zh">${s.n}</div><div class="py">${s.p}</div><div class="mark">${s.m}</div><div class="note zh">${s.tone}</div><div class="via zh">${s.via}</div><div class="via" lang="en">${s.viaEn}</div>`+`<a class="in" href="${s.u}">In the forest \u2192</a>`}
+  setCard(`<div class="name zh">${s.n}</div><div class="py">${s.p}</div><div class="mark">${s.m}</div><div class="note zh">${s.tone}</div><div class="via zh">${s.via}</div><div class="via" lang="en">${s.viaEn}</div>`,s.u);reveal()}
 let heard=false;
 let raf=0,last=-1;
 function follow(){const t=piece.currentTime;let i=-1;STEP.forEach((x,k)=>{if(t>=x)i=k});
-  if(i!==last&&i>=0){last=i;show(i)} if(piece.ended||t>STEP[STEP.length-1]+4){document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.add('on'));if(last!==99){last=99;setTimeout(()=>{if(last===99&&!card.querySelector('.nb'))(card.classList.add('fade'),setTimeout(()=>{if(last!==99)return;card.classList.remove('fade');card.innerHTML='<div class="cue last nb">\u201cYou can always start from the next breath.\u201d</div><div class="py nb nb2">Austin Ince</div>';setTimeout(()=>{if(last===99){heard=true;document.body.classList.add('doors')}},7000)},2200))},Math.max(0,((piece.duration||28)-piece.currentTime))*1000+600)}}
+  if(i!==last&&i>=0){last=i;show(i)} if(piece.ended||t>STEP[STEP.length-1]+4){document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.add('on'));if(last!==99){last=99;setTimeout(()=>{if(last===99&&!card.querySelector('.nb'))(card.classList.add('fade'),setTimeout(()=>{if(last!==99)return;card.classList.remove('fade');setCard('<div class="cue last nb">\u201cYou can always start from the next breath.\u201d</div><div class="py nb nb2">Austin Ince</div>',null);setTimeout(()=>{if(last===99){heard=true;document.body.classList.add('doors')}},7000)},2200))},Math.max(0,((piece.duration||28)-piece.currentTime))*1000+600)}}
   if(!piece.paused)raf=requestAnimationFrame(follow)}
 function stop(){if(!piece)return;piece.pause();single.forEach(a=>a&&a.pause());cancelAnimationFrame(raf)}
 function play(){build();try{window.scrollTo({top:0,behavior:'smooth'})}catch(e){}stop();document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});last=-1;piece.currentTime=0;
   piece.play().then(()=>{raf=requestAnimationFrame(follow)}).catch(()=>{card.querySelector('.note')&&(card.querySelector('.note').textContent='Sound could not start. Tap Play again.')})}
 document.getElementById('play').addEventListener('click',play);
 
-g.addEventListener('click',e=>{const i=e.target.dataset&&e.target.dataset.i;if(i===undefined)return;stop();document.querySelectorAll(`[data-i="${i}"]`).forEach(x=>x.dataset.lit='1');show(+i);build();const a=single[+i];if(a){a.currentTime=0;a.play().catch(()=>{})};requestAnimationFrame(()=>{const l=card.querySelector('a.in');if(!l)return;const b=l.getBoundingClientRect(),room=(window.visualViewport?visualViewport.height:innerHeight)-96;if(b.bottom>room)try{window.scrollBy({top:b.bottom-room,behavior:'smooth'})}catch(e){window.scrollBy(0,b.bottom-room)}})});
+g.addEventListener('click',e=>{const i=e.target.dataset&&e.target.dataset.i;if(i===undefined)return;stop();document.querySelectorAll(`[data-i="${i}"]`).forEach(x=>x.dataset.lit='1');show(+i);build();const a=single[+i];if(a){a.currentTime=0;a.play().catch(()=>{})};});
 }
 </script>
 </body>
