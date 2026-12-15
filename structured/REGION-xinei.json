@@ -75,28 +75,6 @@
   "classical_note": "古书里没有「膝盖内侧」这个词。放在这里的是附近的血海那一句，只并列；《甲乙經》写的血海在膝盖骨上面二寸半，和上面用手找到的窝不一定是同一处。",
   "traces": [
    {
-    "trace_id": "T-XINEI-001",
-    "schema_version": "trace/0.3",
-    "acupoint_id": "REGION-xinei",
-    "place_type": "region",
-    "date": "2026-11-14",
-    "kind": "body_record",
-    "context": {
-     "posture": "青蛙式",
-     "method": null,
-     "attention": "attention",
-     "entered_via": null
-    },
-    "observation": {
-     "what": "有一天，一低头就感觉头部胀，心里慌，做不了倒立。身体自己想做婴儿式，额头压着印堂左右轻轻晃，然后自动进了青蛙式。膝盖内侧和胯根最明显，脚内侧也有感觉，是一整条力线。头转向一边，不挤压脖子，停留 2 到 3 分钟，然后身体往前趴一点，很舒服。",
-     "where": "膝盖内侧",
-     "how_observed": "留痕的身体自己说的"
-    },
-    "linked_to": [],
-    "license": "CC0-1.0",
-    "explicitly_not_claimed": "单次身体记录；这是一片地方，不是穴位；不主张这一片有实体边界，不主张它等同于血海或任何一个穴位，不推导疗效"
-   },
-   {
     "trace_id": "T-XINEI-002",
     "schema_version": "trace/0.3",
     "acupoint_id": "REGION-xinei",
