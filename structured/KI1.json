@@ -528,27 +528,6 @@
   ],
   "traces": [
    {
-    "trace_id": "T-KI1-003",
-    "schema_version": "trace/0.3",
-    "acupoint_id": "KI1",
-    "date": null,
-    "kind": "body_record",
-    "context": {
-     "posture": "高弓步",
-     "method": "attention",
-     "attention": null,
-     "entered_via": null
-    },
-    "observation": {
-     "what": "进入时守環跳，后腿守湧泉；湧泉往下、往内，太白就有了。",
-     "where": null,
-     "how_observed": "留痕的身体自己说的"
-    },
-    "linked_to": [],
-    "license": "CC0-1.0",
-    "explicitly_not_claimed": "单次身体记录；「找到了」是留痕的人自己说找到了一个点，那个点是不是湧泉不确定；不主张经络或气的路线实体存在，不推导疗效"
-   },
-   {
     "trace_id": "T-KI1-004",
     "schema_version": "trace/0.3",
     "acupoint_id": "KI1",
