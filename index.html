@@ -344,10 +344,16 @@ function restHtml(open){ if (!D.rest.length) return '';
   return '<details' + (open ? ' open' : '') + ' id="rest"><summary>' + T('还有 ' + D.rest.length + ' 种找法', D.rest.length + (D.rest.length === 1 ? ' more way' : ' more ways')) + '</summary>' +
     D.rest.map(r => '<div class="item"><div class="' + (r.gu || r.id === 'F1' || r.id === 'F2' || r.id === 'F3' || r.id === 'F4' ? 'gu' : 't') + '">' + esc(r.text) + '</div>' + srcLine(r) + '</div>').join('') + '</details>';
 }
+/* 《八泉》的路（2026-12-15）：照曲子的顺序，一泉接一泉，到廉泉为止；打开过的泉只记在本机，回到《八泉》那个光点留亮 */
+const ES = [['KI1','liuhen-yongquan.html','湧泉','Yongquan'],['KI5','liuhen-shuiquan.html','水泉','Shuiquan'],['SP9','liuhen-yinlingquan.html','陰陵泉','Yinlingquan'],['GB34','liuhen-yanglingquan.html','陽陵泉','Yanglingquan'],['LR8','liuhen-ququan.html','曲泉','Ququan'],['PC2','liuhen-tianquan.html','天泉','Tianquan'],['HT1','liuhen-jiquan.html','極泉','Jiquan'],['CV23','liuhen-lianquan.html','廉泉','Lianquan']];
+function esNext(){ const k = ES.findIndex(e => e[0] === D.id); if (k < 0) return '';
+  try { const v = JSON.parse(localStorage.getItem('wd8') || '[]'); if (v.indexOf(ES[k][1]) < 0) { v.push(ES[k][1]); localStorage.setItem('wd8', JSON.stringify(v)); } } catch (e) {}
+  if (k === ES.length - 1) return '';
+  const n = ES[k + 1]; return '<p class="es"><a href="' + n[1] + '">' + T('下一个泉：' + n[2], 'Next spring: ' + n[3] + ' ' + n[2]) + ' →</a></p>'; }
 function findHtml(){
   return nameH() + enSign() +
     '<p class="lab">' + esc(EN && D.frontLabelEn ? D.frontLabelEn : D.frontLabel) + '</p><p class="t"' + (EN && D.front.en ? ' lang="en"' : '') + '>' + esc(EN && D.front.en ? D.front.en : D.front.text) + '</p>' +
-    restHtml(false) + (D.spring !== undefined ? '<p class="es"><a href="eight-springs.html">' + (D.spring ? T('这一泉在《八泉》里是「' + D.spring + '」', 'This spring sounds ' + D.spring + ' in Eight Springs') : T('这一泉在《八泉》里不响：古书没给任脈配音', 'This spring is silent in Eight Springs: the books give its vessel no note')) + ' →</a></p>' : '') +
+    restHtml(false) + (D.spring !== undefined ? '<p class="es"><a href="eight-springs.html">' + (D.spring ? T('这一泉在《八泉》里是「' + D.spring + '」', 'This spring sounds ' + D.spring + ' in Eight Springs') : T('这一泉在《八泉》里不响：古书没给任脈配音', 'This spring is silent in Eight Springs: the books give its vessel no note')) + ' →</a></p>' + esNext() : '') +
     '<div class="row"><button type="button" class="b" id="nf">' + T('没找到', "Didn't find it") + '</button><button type="button" class="b solid" id="yf">' + T('找到了', 'Found it') + '</button></div>';
 }
 function wireFind(){ wireLeaves(); wireSign();
