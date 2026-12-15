@@ -5,7 +5,17 @@
  "names": {
   "zh": "天泉",
   "trad": "天泉",
-  "pinyin": "Tianquan"
+  "pinyin": "Tianquan",
+  "gloss_en": {
+   "天": "top",
+   "泉": "spring"
+  },
+  "gloss_note": "逐字的英文词：天＝《說文》「顛也。至高無上」（B，转录本），取本义头顶、最高处；Kroll 第三版第 466 页第一义项 the sky, the heavens; celestial (as physical quality, paired with the earthly).（A · leaf）；top 这个英文词不在 Kroll 里，意思取自《說文》，按意思最接近第一义的「在上、高处」；泉＝《說文》「水原也」（B，转录本）；英文词由本站选定"
+ },
+ "image": {
+  "en": "A spring at the top of the arm.",
+  "boundary_en": "The classical texts do not say this. It is our reading of the characters, not the reason for the name.",
+  "note": "意象句：我们写的一个画面，不是原文，不是译名；「天」「泉」两个字的字面意思都在句子里；位置取自这里的找法（手臂上端、腋窝下面），不是国标定位"
  },
  "license": {
   "traces": "CC0-1.0",
@@ -17,6 +27,8 @@
   {
    "id": "SF1",
    "text": "把手臂举起来，放松，让腋窝空出来。另一只手的手指从腋窝往手肘的方向摸，大约三根手指那么宽的地方，有一个凹陷，按进去挺酸，差不多就是天泉。",
+   "en": "Raise your arm and let it relax, so the armpit opens. Move the fingers of your other hand from the armpit towards the elbow. Stop about three fingers' width down. Feel for a hollow. Press in and notice the ache. That is roughly Tianquan.",
+   "en_note": "桥的翻译，不是原文",
    "origin": "身体痕迹（一个人举起手臂，用另一只手从腋窝往手肘方向找到）",
    "shown_first": true
   },
