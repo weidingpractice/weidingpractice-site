@@ -160,7 +160,6 @@
  "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=REGION-xinei",
  "posture_prompts": {
   "postures": [
-   "树式",
    "鞍式",
    "站立下轮"
   ],
