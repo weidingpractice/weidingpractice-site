@@ -50,6 +50,7 @@ main{width:100%;max-width:560px;padding:0 16px;display:grid;grid-template-column
 .cue{margin-top:6px;font-size:18px}
 .note{color:var(--dim);font-size:13px;margin-top:8px}
 .via{color:var(--dim);font-size:12.5px;margin-top:4px;opacity:.85}
+td .en,th .en{display:block;font-size:12.5px;color:var(--dim)}
 .ctl{display:flex;justify-content:center;padding:6px 0 2px;transition:opacity 2.5s ease}.ctl.quiet{opacity:0;pointer-events:none}
 button{font:inherit;font-weight:300;font-size:14px;letter-spacing:.28em;text-transform:lowercase;color:var(--dim);background:none;border:0;padding:12px 18px;min-height:44px;cursor:pointer}
 
@@ -91,29 +92,30 @@ a{color:var(--glow)}
 </div>
 
 <section class="notes">
-<h2 class="zh">宮 商 角 徵 羽</h2>
+<h2><span class="zh">宮 商 角 徵 羽</span> · The five notes</h2>
 <p>The Chinese five-note scale names its notes 宮 gōng, 商 shāng, 角 jué, 徵 zhǐ, 羽 yǔ: roughly do, re, mi, sol, la. These five are the bones of the music, with no half-step between any two of them. Chinese music also had its own fa and ti; they come further down this page. (Ours · reading)</p>
 <div class="five zh"><div><b>宮</b><span>do</span></div><div><b>商</b><span>re</span></div><div><b>角</b><span>mi</span></div><div><b>徵</b><span>sol</span></div><div><b>羽</b><span>la</span></div></div>
 <p>In the <i>Lingshu</i>, each note stands beside an organ, a colour, a taste and a season:</p>
-<table class="zh"><tr><th>音</th><th>藏</th><th>色</th><th>味</th><th>時</th></tr>
-<tr><td>徵</td><td>心 heart</td><td>赤 red</td><td>苦 bitter</td><td>夏 summer</td></tr>
-<tr><td>羽</td><td>腎 kidneys</td><td>黑 black</td><td>鹹 salty</td><td>冬 winter</td></tr>
-<tr><td>宮</td><td>脾 spleen</td><td>黃 yellow</td><td>甘 sweet</td><td>季夏 late summer</td></tr>
-<tr><td>商</td><td>肺 lungs</td><td>白 white</td><td>辛 pungent</td><td>秋 autumn</td></tr>
-<tr><td>角</td><td>肝 liver</td><td>青 blue-green</td><td>酸 sour</td><td>春 spring</td></tr></table>
+<table class="zh"><tr><th>音 <span class="en" lang="en">note</span></th><th>藏 <span class="en" lang="en">organ</span></th><th>色 <span class="en" lang="en">colour</span></th><th>味 <span class="en" lang="en">taste</span></th><th>時 <span class="en" lang="en">season</span></th></tr>
+<tr><td>徵 <span class="en" lang="en">zhǐ</span></td><td>心 heart</td><td>赤 red</td><td>苦 bitter</td><td>夏 summer</td></tr>
+<tr><td>羽 <span class="en" lang="en">yǔ</span></td><td>腎 kidneys</td><td>黑 black</td><td>鹹 salty</td><td>冬 winter</td></tr>
+<tr><td>宮 <span class="en" lang="en">gōng</span></td><td>脾 spleen</td><td>黃 yellow</td><td>甘 sweet</td><td>季夏 late summer</td></tr>
+<tr><td>商 <span class="en" lang="en">shāng</span></td><td>肺 lungs</td><td>白 white</td><td>辛 pungent</td><td>秋 autumn</td></tr>
+<tr><td>角 <span class="en" lang="en">jué</span></td><td>肝 liver</td><td>青 blue-green</td><td>酸 sour</td><td>春 spring</td></tr></table>
 <p class="gu zh" lang="lzh">上徵與右徵同……手少陰，藏心，色赤，味苦，時夏。上羽與大羽同……足少陰，藏腎，色黑，味鹹，時冬。上宮與大宮同……足太陰，藏脾，色黃，味甘，時季夏。上商與右商同……手大陰，藏肺，色白，味辛，時秋。上角與大角同……足厥陰，藏肝，色青，味酸，時春。</p>
+<p>In English, line by line: upper 徵 is like right 徵 … hand shaoyin, its organ the heart, its colour red, its taste bitter, its season summer. Upper 羽 is like great 羽 … foot shaoyin, the kidneys, black, salty, winter. Upper 宮 is like great 宮 … foot taiyin, the spleen, yellow, sweet, late summer. Upper 商 is like right 商 … hand taiyin, the lungs, white, pungent, autumn. Upper 角 is like great 角 … foot jueyin, the liver, blue-green, sour, spring. (Ours · translation)</p>
 <p class="small">《靈樞·五音五味》，元刻本，逐字照录 A · leaf, read word for word on the original page. The grains, animals and fruits listed in each line are left out (……). The leaf writes 手大陰 in the lung line. The punctuation is ours; the leaf has none. English words in the table are ours.</p>
-<figure><img src="yuanye/lingshu-yuan-2-27-wuyin.jpg" alt="The Yuan printing of the Lingshu, chapter Wuyin wuwei, opening leaf" loading="lazy"><figcaption>元至元五年胡氏古林書堂刻本《靈樞》，中國國家圖書館藏，第 2 冊，五音五味第六十五。這一葉卷首題「黃帝素問靈樞集註卷之十」；全書只有卷一首葉題「新刊黃帝內經靈樞」，館藏著錄用這個名字。Shown in reverse tone to sit on this page.</figcaption></figure>
+<figure><img src="yuanye/lingshu-yuan-2-27-wuyin.jpg" alt="The Yuan printing of the Lingshu, chapter Wuyin wuwei, opening leaf" loading="lazy"><figcaption>元至元五年胡氏古林書堂刻本《靈樞》，中國國家圖書館藏，第 2 冊，五音五味第六十五。此葉卷首題「黃帝素問靈樞集註卷之十」；全書只有卷一首葉題「新刊黃帝內經靈樞」，館藏著錄即用此名。<br>The Yuan printing of the <i>Lingshu</i>, National Library of China, vol. 2, chapter 65. The heading on this leaf reads 黃帝素問靈樞集註卷之十; only the first leaf of volume one is headed 新刊黃帝內經靈樞, the name the library catalogues the whole set under.Shown in reverse tone to sit on this page.</figcaption></figure>
 <h2>Where each note comes from</h2>
 <p><b>In Eight Springs each spring sounds the note the <i>Lingshu</i> gives to the channel it lies on.</b> The books give notes to the five organs and their channels, never to a point. What sounds here is the channel's note, not a sound of the point itself. (Ours · position)</p>
-<table class="zh"><tr><th>泉</th><th>經</th><th>古書</th><th>音</th></tr>
-<tr><td>湧泉 · 水泉</td><td>足少陰</td><td>上羽與大羽同……足少陰，藏腎</td><td>羽</td></tr>
-<tr><td>陰陵泉</td><td>足太陰</td><td>上宮與大宮同……足太陰，藏脾</td><td>宮</td></tr>
-<tr><td>曲泉</td><td>足厥陰</td><td>上角與大角同……足厥陰，藏肝</td><td>角</td></tr>
-<tr><td>極泉</td><td>手少陰</td><td>上徵與右徵同……手少陰，藏心</td><td>徵</td></tr>
-<tr><td>陽陵泉</td><td>足少陽</td><td>肝合膽；藏肝</td><td>角</td></tr>
-<tr><td>天泉</td><td>手厥陰</td><td>心主手厥陰心包絡之脉；包絡者，心主之脉也；藏心</td><td>徵</td></tr>
-<tr><td>廉泉</td><td>任脈</td><td>—</td><td>—</td></tr></table>
+<table class="zh"><tr><th>泉 <span class="en" lang="en">spring</span></th><th>經 <span class="en" lang="en">channel</span></th><th>古書 <span class="en" lang="en">the book</span></th><th>音 <span class="en" lang="en">note</span></th></tr>
+<tr><td>湧泉 · 水泉 <span class="en" lang="en">Yongquan · Shuiquan</span></td><td>足少陰 <span class="en" lang="en">Kidney channel (foot shaoyin)</span></td><td>上羽與大羽同……足少陰，藏腎 <span class="en" lang="en">… foot shaoyin, its organ the kidneys</span></td><td>羽 <span class="en" lang="en">yǔ</span></td></tr>
+<tr><td>陰陵泉 <span class="en" lang="en">Yinlingquan</span></td><td>足太陰 <span class="en" lang="en">Spleen channel (foot taiyin)</span></td><td>上宮與大宮同……足太陰，藏脾 <span class="en" lang="en">… foot taiyin, its organ the spleen</span></td><td>宮 <span class="en" lang="en">gōng</span></td></tr>
+<tr><td>曲泉 <span class="en" lang="en">Ququan</span></td><td>足厥陰 <span class="en" lang="en">Liver channel (foot jueyin)</span></td><td>上角與大角同……足厥陰，藏肝 <span class="en" lang="en">… foot jueyin, its organ the liver</span></td><td>角 <span class="en" lang="en">jué</span></td></tr>
+<tr><td>極泉 <span class="en" lang="en">Jiquan</span></td><td>手少陰 <span class="en" lang="en">Heart channel (hand shaoyin)</span></td><td>上徵與右徵同……手少陰，藏心 <span class="en" lang="en">… hand shaoyin, its organ the heart</span></td><td>徵 <span class="en" lang="en">zhǐ</span></td></tr>
+<tr><td>陽陵泉 <span class="en" lang="en">Yanglingquan</span></td><td>足少陽 <span class="en" lang="en">Gallbladder channel (foot shaoyang)</span></td><td>肝合膽；藏肝 <span class="en" lang="en">the liver is paired with the gallbladder; the liver</span></td><td>角 <span class="en" lang="en">jué</span></td></tr>
+<tr><td>天泉 <span class="en" lang="en">Tianquan</span></td><td>手厥陰 <span class="en" lang="en">Pericardium channel (hand jueyin)</span></td><td>心主手厥陰心包絡之脉；包絡者，心主之脉也；藏心 <span class="en" lang="en">the heart master's hand jueyin vessel, the heart's wrapping; the wrapping is the heart master's vessel; the heart</span></td><td>徵 <span class="en" lang="en">zhǐ</span></td></tr>
+<tr><td>廉泉 <span class="en" lang="en">Lianquan</span></td><td>任脈 <span class="en" lang="en">Conception vessel</span></td><td>— <span class="en" lang="en">no line gives it a note</span></td><td>— <span class="en" lang="en">—</span></td></tr></table>
 <p>Five springs take their note from one line of the <i>Lingshu</i>. Two take it in more than one step, and the book never puts the steps together; we did. Yanglingquan lies on the Gallbladder channel. The <i>Benshu</i> chapter says 「肝合膽」, the liver is paired with the gallbladder, and the liver's note is 角. Tianquan lies on the Pericardium channel, which the <i>Jingmai</i> chapter names 「心主手厥陰心包絡之脉」, the vessel of the heart's master, the heart's wrapping. The <i>Xieke</i> chapter says that what reaches the heart lodges in that wrapping, and that the wrapping is the heart master's vessel: 「諸邪之在於心者，皆在於心之包絡，包絡者，心主之脉也」. The heart's note is 徵. (Ours · reading)</p>
 <p>Lianquan lies on the Conception vessel, and no line we have read gives that vessel a note. It does not sound here because we found no source, not because it has no sound. Its fermata is held over silence. (Ours · position)</p>
 <p class="small">The lines on 足少陽, 肝合膽 and the heart's wrapping: 《靈樞·本輸》 vol. 1, scan pages 10–11 (「陽之陵泉……足少陽也」「肝合膽，膽者中精之府」); 《靈樞·經脈》, juan 3 (「心主手厥陰心包絡之脉」); 《靈樞·邪客》 vol. 2, scan page 33, left leaf. Same Yuan printing as the leaf above, National Library of China. A · leaf, read word for word on the original pages; scan order, not the book's own leaf numbers.</p>
@@ -146,14 +148,14 @@ a{color:var(--glow)}
 <script>
 {
 const S=[
- {n:'湧泉',u:'liuhen-yongquan.html',p:'Yǒngquán · KI1',at:[[144.6,912.2],[191.5,912.2]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',m:'Lento'},
- {n:'水泉',u:'liuhen-shuiquan.html',p:'Shuǐquán · KI5',at:[[153.8,878.6],[181.0,878.6]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',m:'Piano'},
- {n:'陰陵泉',u:'liuhen-yinlingquan.html',p:'Yīnlíngquán · SP9',at:[[148.2,721.0],[180.3,721.0]],f:[196.0],tone:'宮',via:'足太陰 · 藏脾',m:'Dolce'},
- {n:'陽陵泉',u:'liuhen-yanglingquan.html',p:'Yánglíngquán · GB34',at:[[119.8,726.3],[208.8,726.3]],f:[246.94],tone:'角',via:'足少陽 · 肝合膽 · 藏肝',m:'Forte'},
- {n:'曲泉',u:'liuhen-ququan.html',p:'Qūquán · LR8',at:[[152.7,701.0],[175.0,701.0]],f:[246.94],tone:'角',via:'足厥陰 · 藏肝',m:'Legato'},
- {n:'天泉',u:'liuhen-tianquan.html',p:'Tiānquán · PC2',at:[[75.0,216.1],[233.4,224.7]],f:[293.66],tone:'徵',via:'手厥陰 · 心之包絡 · 藏心',m:'Tenuto'},
- {n:'極泉',u:'liuhen-jiquan.html',p:'Jíquán · HT1',at:[[90.5,184.0],[216.7,192.6]],f:[293.66],tone:'徵',via:'手少陰 · 藏心',m:'A tempo'},
- {n:'廉泉',u:'liuhen-lianquan.html',p:'Liánquán · CV23',at:[[152.4,127.1]],f:[],tone:'',via:'任脈 · 古書未給它配音',m:'Fermata'}
+ {n:'湧泉',u:'liuhen-yongquan.html',p:'Yǒngquán · KI1',at:[[144.6,912.2],[191.5,912.2]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',viaEn:"on the Kidney channel; the book gives the kidneys 羽",m:'Lento'},
+ {n:'水泉',u:'liuhen-shuiquan.html',p:'Shuǐquán · KI5',at:[[153.8,878.6],[181.0,878.6]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',viaEn:"on the Kidney channel; the book gives the kidneys 羽",m:'Piano'},
+ {n:'陰陵泉',u:'liuhen-yinlingquan.html',p:'Yīnlíngquán · SP9',at:[[148.2,721.0],[180.3,721.0]],f:[196.0],tone:'宮',via:'足太陰 · 藏脾',viaEn:"on the Spleen channel; the book gives the spleen 宮",m:'Dolce'},
+ {n:'陽陵泉',u:'liuhen-yanglingquan.html',p:'Yánglíngquán · GB34',at:[[119.8,726.3],[208.8,726.3]],f:[246.94],tone:'角',via:'足少陽 · 肝合膽 · 藏肝',viaEn:"on the Gallbladder channel; the liver is paired with the gallbladder, and the liver has 角",m:'Forte'},
+ {n:'曲泉',u:'liuhen-ququan.html',p:'Qūquán · LR8',at:[[152.7,701.0],[175.0,701.0]],f:[246.94],tone:'角',via:'足厥陰 · 藏肝',viaEn:"on the Liver channel; the book gives the liver 角",m:'Legato'},
+ {n:'天泉',u:'liuhen-tianquan.html',p:'Tiānquán · PC2',at:[[75.0,216.1],[233.4,224.7]],f:[293.66],tone:'徵',via:'手厥陰 · 心之包絡 · 藏心',viaEn:"on the Pericardium channel, the heart's wrapping; the heart has 徵",m:'Tenuto'},
+ {n:'極泉',u:'liuhen-jiquan.html',p:'Jíquán · HT1',at:[[90.5,184.0],[216.7,192.6]],f:[293.66],tone:'徵',via:'手少陰 · 藏心',viaEn:"on the Heart channel; the book gives the heart 徵",m:'A tempo'},
+ {n:'廉泉',u:'liuhen-lianquan.html',p:'Liánquán · CV23',at:[[152.4,127.1]],f:[],tone:'',via:'任脈 · 古書未給它配音',viaEn:"on the Conception vessel; the books give it no note",m:'Fermata'}
 ];
 const g=document.getElementById('pts'),card=document.getElementById('card');
 g.innerHTML=S.map((s,i)=>s.at.map(([x,y])=>`<circle class="halo" data-i="${i}" cx="${x}" cy="${y}" r="13"/><circle class="dot" data-i="${i}" cx="${x}" cy="${y}" r="3.6"/>`).join('')).join('');
@@ -209,7 +211,7 @@ piece.preload='auto';const C=document.querySelector('.ctl');piece.addEventListen
 setTimeout(build,60);
 function show(i){const s=S[i];document.querySelectorAll(`[data-i="${i}"]`).forEach(e=>e.dataset.lit='1');
   document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.toggle('on',e.dataset.lit==='1'));
-  card.innerHTML=`<div class="name zh">${s.n}</div><div class="py">${s.p}</div><div class="mark">${s.m}</div><div class="note zh">${s.tone}</div><div class="via zh">${s.via}</div>`+(heard?`<a class="in" href="${s.u}">In the forest \u2192</a>`:'')}
+  card.innerHTML=`<div class="name zh">${s.n}</div><div class="py">${s.p}</div><div class="mark">${s.m}</div><div class="note zh">${s.tone}</div><div class="via zh">${s.via}</div><div class="via" lang="en">${s.viaEn}</div>`+(heard?`<a class="in" href="${s.u}">In the forest \u2192</a>`:'')}
 let heard=false;
 let raf=0,last=-1;
 function follow(){const t=piece.currentTime;let i=-1;STEP.forEach((x,k)=>{if(t>=x)i=k});
