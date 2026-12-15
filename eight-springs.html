@@ -72,6 +72,9 @@ section.notes{border-top:1px solid var(--line);margin-top:22px;padding-top:14px;
 section.notes h2{font-weight:300;font-size:24px;margin:6px 0 4px}
 .five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;margin:12px 0}
 .five b{display:block;font-size:30px;font-weight:300;color:var(--glow)}.five span{color:var(--dim);font-size:13px}
+.seven{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center;margin:12px 0}.seven b{display:block;font-size:26px;font-weight:300;color:var(--glow)}.seven span{color:var(--dim);font-size:13px}
+.in{display:inline-block;margin-top:14px;font-size:15px;color:var(--glow);text-decoration:none;border-bottom:1px solid var(--line)}
+body.doors .halo{opacity:.12;animation:breathe 4.5s ease-in-out infinite}body.doors .dot{fill:var(--glow)}@keyframes breathe{0%,100%{opacity:.1}50%{opacity:.34}}@media (prefers-reduced-motion:reduce){body.doors .halo{animation:none;opacity:.22}}
 table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}td,th{border-top:1px solid var(--line);padding:6px 4px;text-align:left}
 .gu{font-size:16px;line-height:1.9}
 figure{margin:12px 0}figure img{width:100%;height:auto;display:block;filter:invert(.9) sepia(.2)}figcaption{color:var(--dim);font-size:13px;margin-top:6px}
@@ -88,7 +91,7 @@ a{color:var(--glow)}
 
 <section class="notes">
 <h2 class="zh">宮 商 角 徵 羽</h2>
-<p>The Chinese five-note scale names its notes 宮 gōng, 商 shāng, 角 jué, 徵 zhǐ, 羽 yǔ: roughly do, re, mi, sol, la. There is no fa and no ti, so nothing in it grinds. (Ours · reading)</p>
+<p>The Chinese five-note scale names its notes 宮 gōng, 商 shāng, 角 jué, 徵 zhǐ, 羽 yǔ: roughly do, re, mi, sol, la. These five are the bones of the music, with no half-step between any two of them. Chinese music also had its own fa and ti; they come further down this page. (Ours · reading)</p>
 <div class="five zh"><div><b>宮</b><span>do</span></div><div><b>商</b><span>re</span></div><div><b>角</b><span>mi</span></div><div><b>徵</b><span>sol</span></div><div><b>羽</b><span>la</span></div></div>
 <p>In the <i>Lingshu</i>, each note stands beside an organ, a colour, a taste and a season:</p>
 <table class="zh"><tr><th>音</th><th>藏</th><th>色</th><th>味</th><th>時</th></tr>
@@ -101,7 +104,26 @@ a{color:var(--glow)}
 <p class="small">《靈樞·五音五味》，元刻本，逐字照录 A · leaf, read word for word on the original page. The grains, animals and fruits listed in each line are left out (……). The leaf writes 手大陰 in the lung line. The punctuation is ours; the leaf has none. English words in the table are ours.</p>
 <figure><img src="yuanye/lingshu-yuan-2-27-wuyin.jpg" alt="The Yuan printing of the Lingshu, chapter Wuyin wuwei, opening leaf" loading="lazy"><figcaption>《新刊黃帝內經靈樞》元至元五年胡氏古林書堂刻本，中國國家圖書館藏，第 2 冊，五音五味第六十五。Shown in reverse tone to sit on this page.</figcaption></figure>
 <p><b>In Eight Springs the notes go up with the body, low at the feet and high at the throat. They do not follow this pairing.</b> Yongquan, a Kidney point, sounds 宮 here, while the <i>Lingshu</i> sets 羽 beside the kidneys. The scale is the Chinese one; the order is ours. (Ours · position)</p>
-<p class="small">The body is the one from the forest on this site. The positions on it are drawn for the eye, not measured. Two of the eight places are lit in the forest so far, <a href="liuhen-yongquan.html">Yongquan</a> and <a href="liuhen-ququan.html">Ququan</a>; the others will be walked one at a time.</p>
+
+<h2>How the five were found</h2>
+<p>The <i>Guanzi</i>, a book put together in the Warring States period, counts the five out of one length of string or pipe. Start from 81: that is 宮. Add a third, 108: 徵. Take a third away, 72: 商. Add a third, 96: 羽. Take a third away, 64: 角. A shorter length sounds higher, so the five fall into place. This way of counting is called 三分損益, "a third less, a third more". (Ours · account of the text)</p>
+<p>The same chapter says what each note sounds like:</p>
+<p class="gu zh" lang="lzh">凡聽徵，如負豬豕，覺而駭。凡聽羽，如鳴馬在野。凡聽宮，如牛鳴窌中。凡聽商，如離羣羊。凡聽角，如雉登木以鳴，音疾以清。</p>
+<p>徵, like a pig being carried off, startled awake. 羽, like a horse neighing in the open. 宮, like an ox lowing in a cellar. 商, like a sheep that has lost its flock. 角, like a pheasant calling from a tree, quick and clear. (Ours · translation)</p>
+<p class="small">《管子·地員》. B · transcription (Wikisource, Chinese Text Project); not read on an original page. The punctuation is the transcription's.</p>
+
+<h2>Fa and ti: the changed notes</h2>
+<p>Between 角 and 徵, and between 羽 and the next 宮, Chinese music had two more notes: 變徵 biàn zhǐ, "changed 徵", and 變宮 biàn gōng, "changed 宮". With them the scale has seven, roughly do, re, mi, a raised fa, sol, la, ti. Other seven-note scales used 清角 (fa) or 閏 (a lowered ti) instead. (B · reference works)</p>
+<p>The best-known 變徵 in Chinese writing is a farewell. At the Yi river, Jing Ke set out to kill the king of Qin, and everyone knew he would not come back. His friend Gao Jianli played the <i>zhu</i>, a struck zither, and Jing Ke sang. The <i>Shiji</i> says:</p>
+<p class="gu zh" lang="lzh">為變徵之聲，士皆垂淚涕泣。</p>
+<p>He sang in the changed 徵, and everyone there wept. Then he sang in 羽, and the story says their hair rose under their caps. (Ours · account)</p>
+<p class="small">《史記·刺客列傳》; the same scene is in 《戰國策·燕策》. B · transcription; not read on an original page.</p>
+
+<h2>The names that were sung: 工尺</h2>
+<p>宮 商 角 are the names in the books. Musicians who sang from a score used another set of characters, and sang them aloud the way one sings do, re, mi. The notation is called 工尺譜 gōngchě pǔ, after two of its characters. It grew out of the music writing of the Tang and Song, and was the everyday notation of the Ming and Qing. (B · reference works)</p>
+<div class="seven zh"><div><b>上</b><span>do</span></div><div><b>尺</b><span>re</span></div><div><b>工</b><span>mi</span></div><div><b>凡</b><span>fa</span></div><div><b>六</b><span>sol</span></div><div><b>五</b><span>la</span></div><div><b>乙</b><span>ti</span></div></div>
+<p>The notes below 上 are written 合 四 一 (sol, la, ti). 凡 sits somewhere between fa and a raised fa, and 乙 between a lowered ti and ti; traditions differ. (B · reference works)</p>
+<p class="small">The body is the one from the forest on this site. The positions on it are drawn for the eye, not measured. All eight places are now lit in the forest. Each has a way to find it, one classical sentence checked on the original leaf, and what one person left there: <a href="liuhen-yongquan.html"><span class="zh">湧泉</span> Yongquan</a> · <a href="liuhen-shuiquan.html"><span class="zh">水泉</span> Shuiquan</a> · <a href="liuhen-yinlingquan.html"><span class="zh">陰陵泉</span> Yinlingquan</a> · <a href="liuhen-yanglingquan.html"><span class="zh">陽陵泉</span> Yanglingquan</a> · <a href="liuhen-ququan.html"><span class="zh">曲泉</span> Ququan</a> · <a href="liuhen-tianquan.html"><span class="zh">天泉</span> Tianquan</a> · <a href="liuhen-jiquan.html"><span class="zh">極泉</span> Jiquan</a> · <a href="liuhen-lianquan.html"><span class="zh">廉泉</span> Lianquan</a>.</p>
 <p class="small"><a href="/">Seeing Through One Body · 以身观身</a> · <a href="journal.html">Journal</a> · <a href="use.html">CC BY 4.0</a> · <a href="privacy.html">Privacy</a></p>
 </section>
 </footer>
@@ -110,14 +132,14 @@ a{color:var(--glow)}
 <script>
 {
 const S=[
- {n:'湧泉',p:'Yǒngquán · KI1',at:[[144.6,912.2],[191.5,912.2]],f:[196.0],tone:'宮',m:'Lento'},
- {n:'水泉',p:'Shuǐquán · KI5',at:[[153.8,878.6],[181.0,878.6]],f:[220.0],tone:'商',m:'Piano'},
- {n:'陰陵泉',p:'Yīnlíngquán · SP9',at:[[148.2,721.0],[180.3,721.0]],f:[246.94],tone:'角',m:'Dolce'},
- {n:'陽陵泉',p:'Yánglíngquán · GB34',at:[[119.8,726.3],[208.8,726.3]],f:[293.66],tone:'徵',m:'Forte'},
- {n:'曲泉',p:'Qūquán · LR8',at:[[152.7,701.0],[175.0,701.0]],f:[329.63],tone:'羽',m:'Legato'},
- {n:'天泉',p:'Tiānquán · PC2',at:[[75.0,216.1],[233.4,224.7]],f:[392.0],tone:'宮',m:'Tenuto'},
- {n:'極泉',p:'Jíquán · HT1',at:[[90.5,184.0],[216.7,192.6]],f:[440.0],tone:'商',m:'A tempo'},
- {n:'廉泉',p:'Liánquán · CV23',at:[[152.4,127.1]],f:[493.88],tone:'角',m:'Fermata'}
+ {n:'湧泉',u:'liuhen-yongquan.html',p:'Yǒngquán · KI1',at:[[144.6,912.2],[191.5,912.2]],f:[196.0],tone:'宮',m:'Lento'},
+ {n:'水泉',u:'liuhen-shuiquan.html',p:'Shuǐquán · KI5',at:[[153.8,878.6],[181.0,878.6]],f:[220.0],tone:'商',m:'Piano'},
+ {n:'陰陵泉',u:'liuhen-yinlingquan.html',p:'Yīnlíngquán · SP9',at:[[148.2,721.0],[180.3,721.0]],f:[246.94],tone:'角',m:'Dolce'},
+ {n:'陽陵泉',u:'liuhen-yanglingquan.html',p:'Yánglíngquán · GB34',at:[[119.8,726.3],[208.8,726.3]],f:[293.66],tone:'徵',m:'Forte'},
+ {n:'曲泉',u:'liuhen-ququan.html',p:'Qūquán · LR8',at:[[152.7,701.0],[175.0,701.0]],f:[329.63],tone:'羽',m:'Legato'},
+ {n:'天泉',u:'liuhen-tianquan.html',p:'Tiānquán · PC2',at:[[75.0,216.1],[233.4,224.7]],f:[392.0],tone:'宮',m:'Tenuto'},
+ {n:'極泉',u:'liuhen-jiquan.html',p:'Jíquán · HT1',at:[[90.5,184.0],[216.7,192.6]],f:[440.0],tone:'商',m:'A tempo'},
+ {n:'廉泉',u:'liuhen-lianquan.html',p:'Liánquán · CV23',at:[[152.4,127.1]],f:[493.88],tone:'角',m:'Fermata'}
 ];
 const g=document.getElementById('pts'),card=document.getElementById('card');
 g.innerHTML=S.map((s,i)=>s.at.map(([x,y])=>`<circle class="halo" data-i="${i}" cx="${x}" cy="${y}" r="13"/><circle class="dot" data-i="${i}" cx="${x}" cy="${y}" r="3.6"/>`).join('')).join('');
@@ -173,13 +195,14 @@ piece.preload='auto';const C=document.querySelector('.ctl');piece.addEventListen
 setTimeout(build,60);
 function show(i){const s=S[i];document.querySelectorAll(`[data-i="${i}"]`).forEach(e=>e.dataset.lit='1');
   document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.toggle('on',e.dataset.lit==='1'));
-  card.innerHTML=`<div class="name zh">${s.n}</div><div class="py">${s.p}</div><div class="mark">${s.m}</div><div class="note zh">${s.tone}</div>`}
+  card.innerHTML=`<div class="name zh">${s.n}</div><div class="py">${s.p}</div><div class="mark">${s.m}</div><div class="note zh">${s.tone}</div>`+(heard?`<a class="in" href="${s.u}">In the forest \u2192</a>`:'')}
+let heard=false;
 let raf=0,last=-1;
 function follow(){const t=piece.currentTime;let i=-1;STEP.forEach((x,k)=>{if(t>=x)i=k});
-  if(i!==last&&i>=0){last=i;show(i)} if(piece.ended||t>STEP[STEP.length-1]+4){document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.add('on'));if(last!==99){last=99;setTimeout(()=>{if(last===99&&!card.querySelector('.nb'))(card.classList.add('fade'),setTimeout(()=>{if(last!==99)return;card.classList.remove('fade');card.innerHTML='<div class="cue last nb">\u201cYou can always start from the next breath.\u201d</div><div class="py nb nb2">Austin Ince</div>'},2200))},Math.max(0,((piece.duration||28)-piece.currentTime))*1000+600);card.innerHTML='<div class="cue last">\u201cThank yourself for the hard work.<br>Now let it go.\u201d</div>'}}
+  if(i!==last&&i>=0){last=i;show(i)} if(piece.ended||t>STEP[STEP.length-1]+4){document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.add('on'));if(last!==99){last=99;setTimeout(()=>{if(last===99&&!card.querySelector('.nb'))(card.classList.add('fade'),setTimeout(()=>{if(last!==99)return;card.classList.remove('fade');card.innerHTML='<div class="cue last nb">\u201cYou can always start from the next breath.\u201d</div><div class="py nb nb2">Austin Ince</div>';setTimeout(()=>{if(last===99){heard=true;document.body.classList.add('doors')}},7000)},2200))},Math.max(0,((piece.duration||28)-piece.currentTime))*1000+600);card.innerHTML='<div class="cue last">\u201cThank yourself for the hard work.<br>Now let it go.\u201d</div>'}}
   if(!piece.paused)raf=requestAnimationFrame(follow)}
 function stop(){if(!piece)return;piece.pause();single.forEach(a=>a.pause());cancelAnimationFrame(raf)}
-function play(){build();try{window.scrollTo({top:0,behavior:'smooth'})}catch(e){}stop();document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});last=-1;piece.currentTime=0;
+function play(){build();heard=false;document.body.classList.remove('doors');try{window.scrollTo({top:0,behavior:'smooth'})}catch(e){}stop();document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});last=-1;piece.currentTime=0;
   piece.play().then(()=>{raf=requestAnimationFrame(follow)}).catch(()=>{card.querySelector('.note')&&(card.querySelector('.note').textContent='Sound could not start. Tap Play again.')})}
 document.getElementById('play').addEventListener('click',play);
 
