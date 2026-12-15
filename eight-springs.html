@@ -125,9 +125,9 @@ g.innerHTML=S.map((s,i)=>s.at.map(([x,y])=>`<circle class="halo" data-i="${i}" c
    and played through an <audio> element, which iPhones play even in silent mode. */
 try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
 const SR=44100,TAIL=4.5;
-/* 记号要在声音里做出来：Lento 慢、Piano 轻、Dolce 柔（暗一点、揉弦宽一点）、Forte 响（亮、弓头有力）、
+/* 记号要在声音里做出来：Lento 慢、Piano 轻、Dolce 柔（暗一点、揉弦宽一点）、Forte 响（整个音都饱满，不在开头加重）、
    Legato 连（从上一个音滑得更长）、Tenuto 撑满（略重）、A tempo 回原速、Fermata 停住、长长地延长。 */
-const ART={'Lento':{d:3.1,sw:.9},'Piano':{g:.45,br:.8},'Dolce':{g:.7,br:.6,vib:1.8,gl:.45},'Forte':{g:1.3,br:1.12,acc:.12},
+const ART={'Lento':{d:3.1,sw:.9},'Piano':{g:.45,br:.8},'Dolce':{g:.7,br:.6,vib:1.8,gl:.45},'Forte':{g:1.3,br:1.12},
   'Legato':{gl:.8,d:2.6},'Tenuto':{d:3.0,g:1.15,acc:.25},'A tempo':{},'Fermata':{d:7.0,g:.95}};
 const AR=S.map(x=>Object.assign({d:2.3,g:1,br:1,vib:1,gl:.24,acc:0,sw:0},ART[x.m]||{}));
 const STEP=[];AR.reduce((t,a)=>(STEP.push(+t.toFixed(2)),t+a.d),0);
