@@ -5,7 +5,17 @@
  "names": {
   "zh": "率谷",
   "trad": "率谷",
-  "pinyin": "Shuaigu"
+  "pinyin": "Shuaigu",
+  "gloss_en": {
+   "率": "net",
+   "谷": "valley"
+  },
+  "gloss_note": "逐字的英文词：率（shuài）＝《說文》「捕鳥畢也。象絲网，上下其竿柄也」（B，转录本）；Kroll 第三版第 440 页 shuài 第一义项 netting to catch birds; spread out a bird-net（A · leaf）；谷＝《說文》「泉出通川為谷」（B，转引）；Kroll 第三版第 145 页第一义项 valley, vale（A · leaf）；英文词由本站选定"
+ },
+ "image": {
+  "en": "A net cast over the valley.",
+  "boundary_en": "The classical texts do not say this. It is our reading of the characters, not the reason for the name.",
+  "note": "意象句：本站写的一个画面，不是原文，不是译名；「率」「谷」两个字的字面意思都在句子里；cast 取「上下其竿柄」由上罩下之意，over 把网放在谷上"
  },
  "variant_readings": [
   {
@@ -23,8 +33,10 @@
  "finding_paths": [
   {
    "id": "SGF1",
-   "text": "把食指、中指、无名指放在耳朵上方的头发里。上下两排牙齿完全闭合，咬紧一点，停一两秒，手指底下会鼓起来一片，大约两指宽。在鼓起来的这一片里，耳朵正上方，有一个小窝。差不多就是率谷。",
-   "origin": "身体痕迹（一个人把三根手指放在耳朵上方的头发里，咬紧牙，在鼓起来的一片里、耳朵正上方摸到一个小窝）",
+   "text": "把食指、中指、无名指放在耳朵上方的头发里。上下两排牙齿完全闭合，咬紧一点，停一两秒，手指底下会鼓起来一片，大约两指宽。在鼓起来的这一片里，有一个小窝。差不多就是率谷。",
+   "en": "Rest your index, middle and ring fingers in the hair just above the ear. Close your teeth fully. Clench a little and hold for a second or two. Feel a patch about two fingers wide swell under your fingers. Find a small hollow in it. That is roughly Shuaigu.",
+   "en_note": "桥的翻译，不是原文",
+   "origin": "身体痕迹（一个人把三根手指放在耳朵上方的头发里，咬紧牙，在鼓起来的一片里摸到一个小窝）",
    "shown_first": true
   },
   {
