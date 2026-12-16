@@ -5,8 +5,25 @@
  "names": {
   "zh": "陷谷",
   "trad": "陷谷",
-  "pinyin": "Xiangu"
+  "pinyin": "Xiangu",
+  "gloss_en": {
+   "陷": "sunken",
+   "谷": "valley"
+  },
+  "gloss_note": "逐字的英文词：陷＝《說文》「高下也」（B，转录本）；Kroll 第三版第 515 页第一义项 a pit, ditch, trap; fall into; trapped in（A · leaf）；谷＝《說文》「泉出通川為谷」（B，转引）；Kroll 第三版第 145 页第一义项 valley, vale（A · leaf）；英文词由本站选定"
  },
+ "image": {
+  "en": "A sunken valley between the bones of the foot.",
+  "boundary_en": "The classical texts do not say this. It is our reading of the characters, not the reason for the name.",
+  "note": "意象句：留痕的人自己写的一个画面，不是原文，不是译名；「陷」「谷」两个字的字面意思都在句子里"
+ },
+ "variant_readings": [
+  {
+   "text": "他本作「在足大指次指外間本節後陷者中」，《针灸大成》作「足大指次指外间，本节后陷中」",
+   "grade": "B",
+   "note": "转引，未见原叶；四库本第 111 页这一行无「外」字（A）。有「外」字指第二、第三趾之间；无「外」字，字面可读成第一、第二趾之间。这里的找法合有「外」的一系、现代标准和今人对《靈樞·本輸》「上中指內間」的读法"
+  }
+ ],
  "license": {
   "traces": "CC0-1.0",
   "site_text": "CC-BY-4.0",
@@ -17,6 +34,8 @@
   {
    "id": "XGF1",
    "text": "勾脚。用中指在第二、第三脚趾之间的缝里，往脚踝的方向摸，过了脚趾根的关节，再往脚踝那边一点，有一个窝。差不多就是陷谷。",
+   "en": "Draw your foot up towards your shin. Use your middle finger in the gap between the second and third toes. Slide towards the ankle. Pass the joint at the base of the toes. Move a little further towards the ankle. Feel for a hollow. That is roughly Xiangu.",
+   "en_note": "桥的翻译，不是原文",
    "origin": "身体痕迹（一个人勾着脚，用中指从第二、第三脚趾之间的缝往脚踝方向摸，过了脚趾根的关节找到）",
    "shown_first": true
   },
