@@ -1,0 +1,121 @@
+{
+ "schema_version": "point/0.2",
+ "id": "KI10",
+ "type": "point",
+ "names": {
+  "zh": "陰谷",
+  "trad": "陰谷",
+  "pinyin": "Yingu"
+ },
+ "license": {
+  "traces": "CC0-1.0",
+  "site_text": "CC-BY-4.0",
+  "classical_text": "公有领域",
+  "leaf_images": "各收藏馆条款"
+ },
+ "finding_paths": [
+  {
+   "id": "YGF1",
+   "text": "腿弯着。用对侧手的中指，卡在膝盖内侧两条筋当中。腿一屈一伸，指头底下是一个窝，差不多一个指头大。差不多就是陰谷。",
+   "origin": "身体痕迹（一个人腿弯着，用对侧手的中指卡在膝盖内侧两条筋当中，腿一屈一伸，摸到一个窝）",
+   "shown_first": true
+  },
+  {
+   "id": "YGF2",
+   "text": "隂谷，在膝下内輔骨後，大筋之下，小筋之上，按之應手，屈膝得之。",
+   "origin": "《针灸甲乙经》卷三 · 四库全书本（浙江大学图书馆藏，archive.org 06049929.cn）· 扫描件第 110 页（扫描件页序，不是原书叶码） · 逐字照录 A · 只说位置 · 这是古书写的，不是国标定位",
+   "grade": "A",
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
+   "glyph_pending": false,
+   "leaf_image": "yuanye/jiayi-siku-3-110.jpg",
+   "scan_page": "扫描件第 110 页",
+   "page_note": "这是扫描件页序，不是原书叶码",
+   "leaf_url": "https://archive.org/details/06049929.cn/page/n109"
+  }
+ ],
+ "finding_paths_not_on_site": [
+  {
+   "id": "国标",
+   "why": "GB/T 12346—2021 的定位原文；国标文本受著作权保护，因版权限制不公开，原文和条号后台留档"
+  }
+ ],
+ "here": {
+  "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
+  "classical": [
+   {
+    "id": "YG-01",
+    "text": "隂谷者水也在膝下内輔骨後大筋之下小筋之上按之應手屈膝得之足少隂脈之所入也為合",
+    "punctuated": "隂谷者，水也，在膝下内輔骨後，大筋之下，小筋之上，按之應手，屈膝得之，足少隂脈之所入也，為合。",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《针灸甲乙经》",
+     "chapter": "卷三·足少陰及股并陰蹻陰維凡二十六穴第三十二",
+     "base_text": "四库全书本",
+     "page": "扫描件第 110 页",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "note": "原叶这一句收到「為合」；其后是刺灸内容，不收。「隂」两处照原叶（不作「陰」）；「内」中间一笔不出头，照原叶",
+     "leaf_image": "yuanye/jiayi-siku-3-110.jpg",
+     "frame_percent": [
+      [
+       69.5,
+       10,
+       77.5,
+       89
+      ],
+      [
+       61.5,
+       10,
+       69,
+       75.5
+      ]
+     ],
+     "held": "浙江大学图书馆藏 四库全书本《鍼灸甲乙經》卷三～卷四，CADAL 扫描（archive.org 06049929.cn）"
+    }
+   }
+  ],
+  "traces": [
+   {
+    "trace_id": "T-KI10-001",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "KI10",
+    "date": "2026-12-16",
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": "attention",
+     "entered_via": "找到了"
+    },
+    "observation": {
+     "what": "一屈一伸的时候，我可以感觉到，力线是往大腿前侧，是往大腿前侧再往上走。",
+     "how_observed": "留痕的身体自己说的；这一句是留痕的人自己改写定的"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   }
+  ]
+ },
+ "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=KI10",
+ "grades": {
+  "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
+  "B": "二手录文，未对原叶"
+ },
+ "explicitly_not_claimed": "记录的是古书原文和身体痕迹；不主张穴位实体存在，不推导疗效；「找到了」只说找到了一个窝，那个窝是不是陰谷不确定；古书没说「大筋」「小筋」是哪两条，「两条筋」是一种读法",
+ "channel": [
+  {
+   "zh": "足少陰",
+   "en": "Kidney channel"
+  }
+ ],
+ "channel_source": {
+  "text": "《针灸甲乙经》四库全书本（浙江大学图书馆藏，archive.org 06049929.cn）卷三·足少陰及股并陰蹻陰維凡二十六穴第三十二，扫描件第 110 页（隂谷條「足少隂脈之所入也」）",
+  "grade": "A",
+  "note": "经名照《甲乙經》：这一句自己写的「之會」，否则所在篇名；篇名在原叶上看过"
+ }
+}
