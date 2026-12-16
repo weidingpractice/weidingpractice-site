@@ -329,13 +329,15 @@ function openPoint(pid){ if (document.body.classList.contains('walk')) return; s
 /* 返回键（2026-12-09 07:12：Google App 左下角箭头直接把页面关了）：碰一处、写一句各记一步；返回从写一句回到找法，再返回回到林子；写了一半的字留着 */
 let HS = 0, IGN = 0, STEP = '', DRAFT = '';
 function hpush(){ try { history.pushState({wd: 1}, ''); HS++; } catch (e) {} }
-function closePoint(){ panel.classList.remove('on'); document.body.classList.remove('walk'); setTimeout(() => { panel.innerHTML = ''; }, 400);
+function closePoint(){ if ($('leaf').classList.contains('on')) shutLeaf(); panel.classList.remove('on'); document.body.classList.remove('walk'); setTimeout(() => { panel.innerHTML = ''; }, 400);
   STEP = ''; if (HS > 0) { IGN++; try { history.go(-HS); } catch (e) { IGN--; } } HS = 0; }
 function show(h){ const wstep = /data-w="1"/.test(h); if (wstep && STEP !== 'w') hpush();
   STEP = wstep ? 'w' : (h.indexOf('id="yf"') >= 0 ? 'f' : 'e');
   panel.innerHTML = '<div class="in">' + h + '</div>'; panel.scrollTop = 0; panel.classList.add('on'); }
 addEventListener('popstate', () => { if (IGN) { IGN--; return; } if (!document.body.classList.contains('walk')) return;
   HS = Math.max(0, HS - 1);
+  /* 原叶开着时，返回只关原叶（2026-12-16 04:35：看完原叶按返回，整个页面走掉了） */
+  if ($('leaf').classList.contains('on')) { shutLeaf(); return; }
   if (STEP === 'w' && !D.noFind) { const t = $('w'); if (t) DRAFT = t.value; show(findHtml()); wireFind(); } else closePoint(); });
 $('x').onclick = closePoint;
 
@@ -453,10 +455,11 @@ function echo(L){
 const LEAVES = {}; Object.values(PL).forEach(D => { D.classical.forEach(c => LEAVES[c.id] = {src:c.leaf.src, frame:c.leaf.frame, held:c.leaf.held, text:c.punctuated, where:c.where || '《灵枢·' + c.chapter + '》 · 元刻本'});
 D.rest.forEach(r => { if (r.leaf) LEAVES[r.id] = {src:r.leaf.src, frame:r.leaf.frame, held:r.leaf.held, text:r.leaf.text, where:r.line}; }); });
 function wireLeaves(){ panel.querySelectorAll('[data-leaf]').forEach(b => b.onclick = () => openLeaf(b.dataset.leaf)); }
+function shutLeaf(){ const box = $('leaf'); box.classList.remove('on'); box.innerHTML = ''; }
 function openLeaf(id){ const L = LEAVES[id], box = $('leaf');
   box.innerHTML = '<button type="button" class="shut" aria-label="' + T('关上', 'Close') + '">×</button><div class="cap"><div class="gu" lang="lzh">' + esc(L.text) + '</div>' + esc(L.where) + '<br>' + esc(L.held) + T('。框是我们加的；整张是原尺寸，可以左右拖着看。', '. The frame is ours; the image is full size, drag to look around.') + '</div>' +
     '<div class="pic"><img alt="' + T('原叶影像', 'Image of the original leaf') + '" src="' + esc(L.src) + '">' + L.frame.map(f => '<div class="fr" style="left:' + f[0] + '%;top:' + f[1] + '%;width:' + (f[2]-f[0]) + '%;height:' + (f[3]-f[1]) + '%"></div>').join('') + '</div>';
-  box.classList.add('on'); box.querySelector('.shut').onclick = () => { box.classList.remove('on'); box.innerHTML = ''; };
+  box.classList.add('on'); hpush(); box.querySelector('.shut').onclick = () => { shutLeaf(); if (HS > 0) { HS--; IGN++; try { history.back(); } catch (e) { IGN--; } } };
   const img = box.querySelector('img'); img.onload = () => { const f = L.frame[0], pic = box.querySelector('.pic');
     box.scrollLeft = Math.max(0, pic.offsetWidth*((f[0]+f[2])/200) - box.clientWidth/2); box.scrollTop = Math.max(0, pic.offsetTop + pic.offsetHeight*(f[1]/100) - 80); }; }
 
