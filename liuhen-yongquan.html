@@ -56,7 +56,7 @@ button.b{font:inherit;font-size:15px;min-height:44px;padding:.3rem 1.1rem;border
 button.b.solid{background:#e9c98f;color:#0b1312;border-color:#e9c98f}
 textarea,input[type=text]{width:100%;font:inherit;font-size:16px;background:#0b1312;color:#dfe8e3;border:1px solid rgba(201,214,207,.3);border-radius:8px;padding:.6rem;margin-top:.3rem}
 textarea{min-height:6rem}
-.quiet{font-size:12.5px;color:#7f918a;line-height:1.6;margin-top:.4rem}.es{font-size:13px;margin:.7rem 0 0}.es a{color:#c9a46a;text-decoration:none;border-bottom:1px solid rgba(201,164,106,.35)}.chips{display:flex;gap:.45rem;margin:.55rem 0 0;flex-wrap:wrap}.chip{font:inherit;font-size:13.5px;min-height:34px;padding:.15rem .85rem;border-radius:999px;border:1px dashed rgba(201,214,207,.35);background:none;color:#b9c8c1;cursor:pointer}.quiet a{color:#9fb0a8}
+.quiet{font-size:12.5px;color:#7f918a;line-height:1.6;margin-top:.4rem}.gl-t{color:inherit;text-decoration:none;border-bottom:1px dotted rgba(201,164,106,.55)}.es{font-size:13px;margin:.7rem 0 0}.es a{color:#c9a46a;text-decoration:none;border-bottom:1px solid rgba(201,164,106,.35)}.chips{display:flex;gap:.45rem;margin:.55rem 0 0;flex-wrap:wrap}.chip{font:inherit;font-size:13.5px;min-height:34px;padding:.15rem .85rem;border-radius:999px;border:1px dashed rgba(201,214,207,.35);background:none;color:#b9c8c1;cursor:pointer}.quiet a{color:#9fb0a8}
 .mine{border-left:2px solid #e9c98f;padding-left:.8rem;margin:.4rem 0 .8rem}
 .ddj{margin:1.2rem 0 .4rem;padding:.9rem 0 .2rem;border-top:1px solid rgba(201,214,207,.14)}.ddj .gu{font-size:17px;line-height:1.9;letter-spacing:.06em}.ddj .sup{margin-top:.5rem;background:none;border:0;padding:.3rem 0;color:#c9b27f;font-size:13px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:32px}
 .again{margin-top:1.4rem;padding-top:.8rem;border-top:1px solid rgba(201,214,207,.14)}
@@ -318,9 +318,23 @@ let HS = 0, IGN = 0, STEP = '', DRAFT = '';
 function hpush(){ try { history.pushState({wd: 1}, ''); HS++; } catch (e) {} }
 function closePoint(){ if ($('leaf').classList.contains('on')) shutLeaf(); panel.classList.remove('on'); document.body.classList.remove('walk'); setTimeout(() => { panel.innerHTML = ''; }, 400);
   STEP = ''; if (HS > 0) { IGN++; try { history.go(-HS); } catch (e) { IGN--; } } HS = 0; }
+/* 词汇表的词在林子里出现，就链到词汇表那一条（2026-12-16 定）：找法、界面、痕迹、古书原文都算；
+   只在是词汇表那个意思时加（吸气、呼气是呼吸，氣府論是书名，氣街是地名，尺寸是大小，都不加）；一张卡片里同一个词只加第一次。 */
+const GL = [['胯根','kua-root'],['穴位','point'],['經筋','sinew-channel'],['经筋','sinew-channel'],['經絡','channel'],['经络','channel'],['三焦','sanjiao'],['丹田','dantian'],['窝','hollow'],['寸','cun'],['气','qi'],['氣','qi']];
+const GL_NOT = { '寸': (a, b) => a === '尺', '气': (a, b, c) => a === '吸' || a === '呼' || c === '水', '氣': (a, b, c, d) => c === '街' || (c + d) === '府論' };
+function glossLink(root){ const done = {}; const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentNode.closest('a,button,textarea,input,summary,script,style') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  const q = []; while (w.nextNode()) q.push(w.currentNode);
+  while (q.length) { const n = q.shift(), t = n.nodeValue; let hit = null;
+    for (const [k, id] of GL) { if (done[id]) continue; let i = -1;
+      while ((i = t.indexOf(k, i + 1)) >= 0) { const no = GL_NOT[k]; if (!no || !no(t[i - 1] || '', k, t[i + k.length] || '', t[i + k.length + 1] || '')) break; }
+      if (i >= 0 && (!hit || i < hit.i)) hit = { i, k, id }; }
+    if (!hit) continue; done[hit.id] = 1;
+    const a = document.createElement('a'); a.href = 'glossary.html#' + hit.id; a.className = 'gl-t'; a.target = '_blank'; a.rel = 'noopener'; a.textContent = hit.k;
+    const rest = n.splitText(hit.i); rest.nodeValue = rest.nodeValue.slice(hit.k.length); n.parentNode.insertBefore(a, rest);
+    q.unshift(rest); } }
 function show(h){ const wstep = /data-w="1"/.test(h); if (wstep && STEP !== 'w') hpush();
   STEP = wstep ? 'w' : (h.indexOf('id="yf"') >= 0 ? 'f' : 'e');
-  panel.innerHTML = '<div class="in">' + h + '</div>'; panel.scrollTop = 0; panel.classList.add('on'); }
+  panel.innerHTML = '<div class="in">' + h + '</div>'; glossLink(panel); panel.scrollTop = 0; panel.classList.add('on'); }
 addEventListener('popstate', () => { if (IGN) { IGN--; return; } if (!document.body.classList.contains('walk')) return;
   HS = Math.max(0, HS - 1);
   /* 原叶开着时，返回只关原叶（2026-12-16 04:35：看完原叶按返回，整个页面走掉了） */
