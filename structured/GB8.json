@@ -1,0 +1,152 @@
+{
+ "schema_version": "point/0.2",
+ "id": "GB8",
+ "type": "point",
+ "names": {
+  "zh": "率谷",
+  "trad": "率谷",
+  "pinyin": "Shuaigu"
+ },
+ "variant_readings": [
+  {
+   "text": "《针灸大成》《针灸资生经》作「耳上入发际寸半，陷者宛宛中」；《针灸资生经》把「嚼而取之」标作《明堂下经》的话；《类经图翼》作「嚼牙取之」",
+   "grade": "B",
+   "note": "转引，未见原叶；四库本《甲乙經》第 27 页无「陷者宛宛中」（A）"
+  }
+ ],
+ "license": {
+  "traces": "CC0-1.0",
+  "site_text": "CC-BY-4.0",
+  "classical_text": "公有领域",
+  "leaf_images": "各收藏馆条款"
+ },
+ "finding_paths": [
+  {
+   "id": "SGF1",
+   "text": "把食指、中指、无名指放在耳朵上方的头发里。上下两排牙齿完全闭合，咬紧一点，停一两秒，手指底下会鼓起来一片，大约两指宽。在鼓起来的这一片里，耳朵正上方，有一个小窝。差不多就是率谷。",
+   "origin": "身体痕迹（一个人把三根手指放在耳朵上方的头发里，咬紧牙，在鼓起来的一片里、耳朵正上方摸到一个小窝）",
+   "shown_first": true
+  },
+  {
+   "id": "SGF2",
+   "text": "率谷，在耳上入髮際一寸五分，嚼而取之。",
+   "origin": "《针灸甲乙经》卷三 · 四库全书本（浙江大学图书馆藏，archive.org 06049929.cn）· 扫描件第 27 页（扫描件页序，不是原书叶码） · 逐字照录 A · 只说位置 · 这是古书写的，不是国标定位",
+   "grade": "A",
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
+   "glyph_pending": false,
+   "leaf_image": "yuanye/jiayi-siku-3-027.jpg",
+   "scan_page": "扫描件第 27 页",
+   "page_note": "这是扫描件页序，不是原书叶码",
+   "leaf_url": "https://archive.org/details/06049929.cn/page/n26"
+  }
+ ],
+ "finding_paths_not_on_site": [
+  {
+   "id": "国标",
+   "why": "GB/T 12346—2021 的定位原文；国标文本受著作权保护，因版权限制不公开，原文和条号后台留档"
+  }
+ ],
+ "here": {
+  "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
+  "classical": [
+   {
+    "id": "SG-01",
+    "text": "率谷在耳上入髮際一寸五分足太陽少陽之會嚼而取之",
+    "punctuated": "率谷，在耳上入髮際一寸五分，足太陽、少陽之會，嚼而取之。",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《针灸甲乙经》",
+     "chapter": "卷三·頭緣耳上卻行至完骨凡十二穴第五",
+     "base_text": "四库全书本",
+     "page": "扫描件第 27 页",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "note": "第 27 页从右数第 3、4 行，整句照录；「嚼而取之」是取穴的办法，收；其后是刺灸内容，不收。首字原叶字形与通行「率」略异，照通行繁体。「一寸五分」是原叶的话，照录",
+     "leaf_image": "yuanye/jiayi-siku-3-027.jpg",
+     "frame_percent": [
+      [
+       43,
+       9,
+       49,
+       93
+      ],
+      [
+       33,
+       9,
+       40,
+       19
+      ]
+     ],
+     "held": "浙江大学图书馆藏 四库全书本《鍼灸甲乙經》卷三～卷四，CADAL 扫描（archive.org 06049929.cn）"
+    }
+   }
+  ],
+  "traces": [
+   {
+    "trace_id": "T-GB8-001",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "GB8",
+    "date": "2026-12-16",
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": "attention",
+     "entered_via": "找到了"
+    },
+    "observation": {
+     "what": "动的地方是一片，并不是一个点，好像有两指那么宽的一块区域是会动的。",
+     "how_observed": "留痕的身体自己说的；口语词由系统去掉，留痕的人看过"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   },
+   {
+    "trace_id": "T-GB8-002",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "GB8",
+    "date": "2026-12-16",
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": "attention",
+     "entered_via": "找到了"
+    },
+    "observation": {
+     "what": "有一点点，好像按到神经那种一跳一跳的感觉，只是一点点。",
+     "how_observed": "留痕的身体自己说的；口语词由系统去掉，留痕的人看过"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   }
+  ]
+ },
+ "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=GB8",
+ "grades": {
+  "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
+  "B": "二手录文，未对原叶"
+ },
+ "explicitly_not_claimed": "记录的是古书原文和身体痕迹；不主张穴位实体存在，不推导疗效；「找到了」只说找到了一个窝，那个窝是不是率谷不确定；「嚼而取之」读成咬紧牙时去摸，是一种读法（《类经图翼》作「嚼牙取之」）",
+ "channel": [
+  {
+   "zh": "足太陽",
+   "en": "Bladder channel"
+  },
+  {
+   "zh": "足少陽",
+   "en": "Gallbladder channel"
+  }
+ ],
+ "channel_source": {
+  "text": "《针灸甲乙经》四库全书本（浙江大学图书馆藏，archive.org 06049929.cn）卷三·頭緣耳上卻行至完骨凡十二穴第五，扫描件第 27 页（率谷條「足太陽少陽之會」）",
+  "grade": "A",
+  "note": "经名照《甲乙經》：这一句自己写的「之會」，否则所在篇名；篇名在原叶上看过"
+ }
+}
