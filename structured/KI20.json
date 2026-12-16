@@ -1,0 +1,127 @@
+{
+ "schema_version": "point/0.2",
+ "id": "KI20",
+ "type": "point",
+ "names": {
+  "zh": "腹通谷",
+  "trad": "腹通谷",
+  "pinyin": "Futonggu",
+  "classical": "通谷"
+ },
+ "variant_readings": [
+  {
+   "text": "《针灸大成》作「幽门下一寸，去腹中行各一寸五分」，幽门「夹巨阙两旁各一寸五分」",
+   "grade": "B",
+   "note": "转引，未见原叶；四库本《甲乙經》幽門作「在巨闕兩傍各五分」，通谷只说「幽門下一寸」，不给旁开数（A）"
+  }
+ ],
+ "license": {
+  "traces": "CC0-1.0",
+  "site_text": "CC-BY-4.0",
+  "classical_text": "公有领域",
+  "leaf_images": "各收藏馆条款"
+ },
+ "finding_paths": [
+  {
+   "id": "FTF1",
+   "text": "在胸骨最下端的小尖和肚脐之间，从小尖往下三分之一多一点的地方，贴着正中线两旁，左右各一处。",
+   "origin": "方位，不是找到的：照《甲乙經》幽門、通谷一串参照点和骨度「蔽骨至臍八寸」的比例推出；没有人在这里摸到窝",
+   "shown_first": true
+  },
+  {
+   "id": "FTF2",
+   "text": "通谷，在幽門下一寸陷者中。",
+   "origin": "《针灸甲乙经》卷三 · 四库全书本（浙江大学图书馆藏，archive.org 06049929.cn）· 扫描件第 71 页（扫描件页序，不是原书叶码） · 逐字照录 A · 只说位置 · 这是古书写的，不是国标定位",
+   "grade": "A",
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
+   "glyph_pending": false,
+   "leaf_image": "yuanye/jiayi-siku-3-071.jpg",
+   "scan_page": "扫描件第 71 页",
+   "page_note": "这是扫描件页序，不是原书叶码",
+   "leaf_url": "https://archive.org/details/06049929.cn/page/n70"
+  }
+ ],
+ "finding_paths_not_on_site": [
+  {
+   "id": "国标",
+   "why": "GB/T 12346—2021 的定位原文；国标文本受著作权保护，因版权限制不公开，原文和条号后台留档"
+  }
+ ],
+ "here": {
+  "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
+  "classical": [
+   {
+    "id": "FT-01",
+    "text": "通谷在幽門下一寸陷者中衝脈足少隂之會",
+    "punctuated": "通谷，在幽門下一寸陷者中，衝脈、足少隂之會。",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《针灸甲乙经》",
+     "chapter": "卷三·腹自幽門侠巨闕兩傍各半寸循衝脈下行至橫骨凡二十一穴第二十",
+     "base_text": "四库全书本",
+     "page": "扫描件第 71 页",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "note": "第 71 页从右数第 5 行，整句照录；其后是刺灸内容和《氣府論》注的刺灸数，不收。「隂」右旁人下一横接云，照原叶。《甲乙》只作「通谷」，「腹」是今天和足通谷分开的叫法。「一寸」「幽門」是原叶的话，照录",
+     "leaf_image": "yuanye/jiayi-siku-3-071.jpg",
+     "frame_percent": [
+      [
+       43,
+       9,
+       50,
+       82
+      ]
+     ],
+     "held": "浙江大学图书馆藏 四库全书本《鍼灸甲乙經》卷三～卷四，CADAL 扫描（archive.org 06049929.cn）"
+    }
+   }
+  ],
+  "traces": [
+   {
+    "trace_id": "T-KI20-001",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "KI20",
+    "date": "2026-12-16",
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": "attention",
+     "entered_via": "没找到"
+    },
+    "observation": {
+     "what": "这个找不到，因为每个人的肚子的形状和大小不一样。",
+     "how_observed": "留痕的身体自己说的；这一句由留痕的人自己改定"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   }
+  ]
+ },
+ "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=KI20",
+ "grades": {
+  "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
+  "B": "二手录文，未对原叶"
+ },
+ "explicitly_not_claimed": "记录的是古书原文和身体痕迹；不主张穴位实体存在，不推导疗效；这一处没有人摸到窝，找法只写方位；「从小尖往下三分之一多一点」是照骨度比例推的一种读法",
+ "channel": [
+  {
+   "zh": "衝脈",
+   "en": "Penetrating vessel"
+  },
+  {
+   "zh": "足少陰",
+   "en": "Kidney channel"
+  }
+ ],
+ "channel_source": {
+  "text": "《针灸甲乙经》四库全书本（浙江大学图书馆藏，archive.org 06049929.cn）卷三·腹自幽門侠巨闕兩傍各半寸循衝脈下行至橫骨凡二十一穴第二十，扫描件第 71 页（通谷條「衝脈足少隂之會」）",
+  "grade": "A",
+  "note": "经名照《甲乙經》：这一句自己写的「之會」，否则所在篇名；篇名在原叶上看过"
+ }
+}
