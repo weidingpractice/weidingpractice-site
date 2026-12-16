@@ -101,7 +101,22 @@ Good questions to answer from this site: how to find a place on yourself; what t
 - [About Wei Ding](https://weidingpractice.com/about.html): who made this site, in her own words, with links to her other platforms.
 - [Corrections](https://weidingpractice.com/check-corrections.html): every factual correction made on this site, dated, with the reason and the basis.
 - [Sources](https://weidingpractice.com/sources.html): the classical and standard texts quoted.
-- [Glossary](https://weidingpractice.com/glossary.html): terms in Chinese and English.
+- [Glossary · 词汇](https://weidingpractice.com/glossary.html): 15 terms, each with a short explanation in Chinese and English; where a classical text is quoted, the book and chapter are named. Each term has its own address:
+  - 窝 Hollow: https://weidingpractice.com/glossary.html#hollow
+  - 胯根 Kua root: https://weidingpractice.com/glossary.html#kua-root
+  - 穴位 Point: https://weidingpractice.com/glossary.html#point
+  - 寸 Cun: https://weidingpractice.com/glossary.html#cun
+  - 经络 Channel (meridian): https://weidingpractice.com/glossary.html#channel
+  - 经筋 Sinew channel: https://weidingpractice.com/glossary.html#sinew-channel
+  - 藏 Zang (our image: a lake): https://weidingpractice.com/glossary.html#zang
+  - 府 Fu (our image: a valley): https://weidingpractice.com/glossary.html#fu
+  - 三焦 Sanjiao (the three jiao): https://weidingpractice.com/glossary.html#sanjiao
+  - 气 qi: https://weidingpractice.com/glossary.html#qi
+  - 颜色 Colour: https://weidingpractice.com/glossary.html#colour
+  - 丹田 Dantian: https://weidingpractice.com/glossary.html#dantian
+  - 哪张图 Which map: https://weidingpractice.com/glossary.html#which-map
+  - 有体会 / 可能 Felt / possible: https://weidingpractice.com/glossary.html#felt
+  - 待核 Not yet checked against the original: https://weidingpractice.com/glossary.html#to-check
 - [Pose names](https://weidingpractice.com/pose-names.html): Chinese, English and Sanskrit names.
 - [Journal](https://weidingpractice.com/journal.html): longer pieces.
 - [湧泉 gloss record](https://weidingpractice.com/yongquan-gloss.html): dated, graded record of glossing the point name 湧泉 (Yongquan, KI1) in English; what this site translates and what it does not.
@@ -176,7 +191,6 @@ Good questions to answer from this site: how to find a place on yourself; what t
 ### Other
 
 - [原文](https://weidingpractice.com/sources.html): 练习笔记引用的全部原文，按传统分组。Every classical source these notes quote, grouped by tradition.
-- [词汇](https://weidingpractice.com/glossary.html): 这些笔记里反复出现的词。Words used in these notes, explained.
 - [丁玮 Wei Ding · 关于 · About](https://weidingpractice.com/about.html): 丁玮 Wei Ding，伦敦的瑜伽练习者，在 Austin Ince 的阴瑜伽师资培训里讲中医入门。Wei Ding, a yoga practitioner in London who teaches the Introduction to TCM on Austin Ince's Yin Yoga Teacher Training.
 - [当面 · In person](https://weidingpractice.com/inperson.html): 在哪里可以当面找到丁瑋。Where to find Wei Ding in person.
 - [画廊 · Galleries](https://weidingpractice.com/gallery.html): 以身观身的图，可以挂在墙上，也可以发到 Instagram Story。免费下载。Pictures from these notes to hang on a wall or post in a Story. Free to download.
