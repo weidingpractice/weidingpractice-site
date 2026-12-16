@@ -333,16 +333,18 @@ function closePoint(){ if ($('leaf').classList.contains('on')) shutLeaf(); panel
   STEP = ''; if (HS > 0) { IGN++; try { history.go(-HS); } catch (e) { IGN--; } } HS = 0; }
 /* 词汇表的词在林子里出现，就链到词汇表那一条（2026-12-16 定）：找法、界面、痕迹、古书原文都算；
    只在是词汇表那个意思时加（吸气、呼气是呼吸，氣府論是书名，氣街是地名，尺寸是大小，都不加）；一张卡片里同一个词只加第一次。 */
-const GL = [['胯根','kua-root'],['穴位','point'],['經筋','sinew-channel'],['经筋','sinew-channel'],['經絡','channel'],['经络','channel'],['三焦','sanjiao'],['丹田','dantian'],['窝','hollow'],['寸','cun'],['气','qi'],['氣','qi']];
+const GL = [['胯根','kua-root'],['穴位','point'],['經筋','sinew-channel'],['经筋','sinew-channel'],['經絡','channel'],['经络','channel'],['三焦','sanjiao'],['丹田','dantian'],['窝','hollow'],['寸','cun'],['气','qi'],['氣','qi'],
+  ['kua root','kua-root'],['sinew channel','sinew-channel'],['channel','channel'],['sanjiao','sanjiao'],['dantian','dantian'],['hollow','hollow'],['cun','cun'],['qi','qi'],['point','point']];  /* 英文也算（2026-12-16）；point 现在只出现在「穴位」的意思里，新页面上线前逐处核 */
 const GL_NOT = { '寸': (a, b) => a === '尺', '气': (a, b, c) => a === '吸' || a === '呼', '氣': (a, b, c, d) => c === '街' || (c + d) === '府論' };
 function glossLink(root){ const done = {}; const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentNode.closest('a,button,textarea,input,summary,script,style') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
   const q = []; while (w.nextNode()) q.push(w.currentNode);
   while (q.length) { const n = q.shift(), t = n.nodeValue; let hit = null;
     for (const [k, id] of GL) { if (done[id]) continue; let i = -1;
-      while ((i = t.indexOf(k, i + 1)) >= 0) { const no = GL_NOT[k]; if (!no || !no(t[i - 1] || '', k, t[i + k.length] || '', t[i + k.length + 1] || '')) break; }
+      const en = /^[a-z ]+$/.test(k), tt = en ? t.toLowerCase() : t;
+      while ((i = tt.indexOf(k, i + 1)) >= 0) { if (en && (/[a-z]/i.test(t[i - 1] || '') || /[a-z]/i.test(t[i + k.length] || '') && !/^s\b/.test(t.slice(i + k.length)))) continue; const no = GL_NOT[k]; if (!no || !no(t[i - 1] || '', k, t[i + k.length] || '', t[i + k.length + 1] || '')) break; }
       if (i >= 0 && (!hit || i < hit.i)) hit = { i, k, id }; }
     if (!hit) continue; done[hit.id] = 1;
-    const a = document.createElement('a'); a.href = 'glossary.html#' + hit.id; a.className = 'gl-t'; a.target = '_blank'; a.rel = 'noopener'; a.textContent = hit.k;
+    const a = document.createElement('a'); a.href = 'glossary.html#' + hit.id; a.className = 'gl-t'; a.target = '_blank'; a.rel = 'noopener'; a.textContent = t.substr(hit.i, hit.k.length);
     const rest = n.splitText(hit.i); rest.nodeValue = rest.nodeValue.slice(hit.k.length); n.parentNode.insertBefore(a, rest);
     q.unshift(rest); } }
 function show(h){ const wstep = /data-w="1"/.test(h); if (wstep && STEP !== 'w') hpush();
