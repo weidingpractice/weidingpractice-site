@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+<meta charset="utf-8"><link rel="stylesheet" href="fonts.css?v=eaa36c82">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ten Valleys · 十谷</title>
+<meta name="description" content="Ten Valleys · 十谷: ten acupoints whose names contain 谷 (valley), each sounding the note the Lingshu gives to the channel it lies on, with an Italian marking. One lies where two channels meet and sounds both notes.">
+<link rel="canonical" href="https://weidingpractice.com/ten-valleys.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Ten Valleys · 十谷", "inLanguage": ["en", "zh-Hant", "lzh"], "dateCreated": "2026-12-16", "url": "https://weidingpractice.com/ten-valleys.html", "isPartOf": {"@type": "WebSite", "name": "Seeing Through One Body · 以身观身", "url": "https://weidingpractice.com/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "description": "Ten Valleys · 十谷: ten acupoints whose names contain 谷 (valley), each sounding the note the Lingshu gives to the channel it lies on, with an Italian marking. One lies where two channels meet and sounds both notes.", "hasPart": [{"@type": "Quotation", "inLanguage": "lzh", "text": "上徵與右徵同……手少陰，藏心，色赤，味苦，時夏。上羽與大羽同……足少陰，藏腎，色黑，味鹹，時冬。上宮與大宮同……足太陰，藏脾，色黃，味甘，時季夏。上商與右商同……手大陰，藏肺，色白，味辛，時秋。上角與大角同……足厥陰，藏肝，色青，味酸，時春。", "citation": "《靈樞·五音五味第六十五》，元至元五年胡氏古林書堂刻《新刊黃帝內經靈樞》，中國國家圖書館藏，第 2 冊（扫描件第 27 页，不是原书叶码）；逐字照录 A，中间穀、畜、果三项从略", "image": "https://weidingpractice.com/yuanye/lingshu-yuan-2-27-wuyin.jpg"}]}</script>
+<style>i,em{font-style:normal}
+</style>
+<style>
+:root{color-scheme:dark;--bg:#1b0c0c;--ink:#efe3d6;--dim:#9c8a7c;--glow:#f2c890;--line:rgba(239,227,214,.14)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:17px/1.55 var(--display);overflow-x:clip;min-height:100dvh;display:flex;flex-direction:column;align-items:center}
+.zh{font-family:var(--body)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{text-align:center;padding:28px 16px 4px}
+h1{font-weight:300;font-size:clamp(30px,8vw,46px);line-height:1.05;margin:0;letter-spacing:.02em}
+h1 .zh{display:block;font-size:.8em;margin-top:6px;color:var(--glow)}
+.sub{color:var(--dim);font-size:15px;margin:10px 0 0}
+</style>
+<header>
+<h1>Ten Valleys<span class="zh">十谷</span></h1>
+</header>
+
+<style>
+main{width:100%;max-width:560px;padding:0 16px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.body{position:relative;width:min(100%,calc(46dvh*320/970));margin:0 auto}.body img{width:100%;height:auto;display:block;-webkit-mask-image:radial-gradient(ellipse 70% 55% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 70% 55% at 50% 50%,#000 55%,transparent 100%)}.body svg{position:absolute;inset:0;width:100%;height:100%;touch-action:manipulation}
+.dot{fill:#5b3a2c;transition:fill .5s,r .5s;cursor:pointer}
+.dot.on{fill:var(--glow)}
+.halo{fill:var(--glow);opacity:0;transition:opacity 1.6s}
+.halo.on{opacity:.22}
+.dot.been{fill:var(--glow)}
+.halo.been,body.doors .halo.been{opacity:.3;animation:none}
+</style>
+<main>
+<div class="body"><img src="eight-springs-body.jpg" alt="" width="640" height="1940"><svg id="body" viewBox="0 0 320 970" role="img" aria-label="The body from the forest; ten valleys on it, from the feet to the head"><g id="pts"></g></svg></div>
+<div class="ctl"><button id="play">Play</button></div>
+
+<style>
+.card{min-height:190px;border-top:1px solid var(--line);padding:10px 4px 8px;text-align:center}
+.name{font-size:34px;font-weight:300;line-height:1.1;letter-spacing:.08em}
+.py{color:var(--dim);font-size:14px;margin-top:2px}
+.mark{font-size:22px;color:var(--glow);margin-top:6px}
+.mark small{font-style:normal;color:var(--dim);font-size:14px;margin-left:6px}
+.cue{margin-top:6px;font-size:18px}
+.note{color:var(--dim);font-size:13px;margin-top:8px}
+.via{color:var(--dim);font-size:12.5px;margin-top:4px;opacity:.85}
+td .en,th .en{display:block;font-size:12.5px;color:var(--dim)}
+.ctl{display:flex;justify-content:center;padding:6px 0 2px;transition:opacity 2.5s ease}.ctl.quiet{opacity:0;pointer-events:none}
+button{font:inherit;font-weight:300;font-size:14px;letter-spacing:.28em;text-transform:lowercase;color:var(--dim);background:none;border:0;padding:12px 18px;min-height:44px;cursor:pointer}
+
+button:focus-visible{outline:1px solid var(--line);outline-offset:2px}
+.cue.last{margin-top:18px}.nb{animation:nb 3s ease both}.nb2{animation-delay:4s}#card>*{transition:opacity 2s ease}#card.fade>*{opacity:0}@keyframes nb{from{opacity:0}to{opacity:1}}
+</style>
+<section class="card" id="card" aria-live="polite">
+<div class="name zh">谷</div>
+<div class="py">gǔ · valley</div>
+</section>
+
+
+<style>
+footer{color:var(--dim);font-size:13px;text-align:center;padding:22px 16px 34px;max-width:520px}
+.ded{color:var(--ink);font-size:18px;margin:0 0 14px}
+</style>
+<style>
+.credits{margin:26px 0 8px;text-align:center;line-height:1.9;color:var(--ink)}
+.credits p{margin:0 0 14px}.credits p.small{font-size:14px;opacity:.8;max-width:34em;margin:0 auto 6px;text-align:left}.credits .t{font-size:22px;color:var(--glow);margin-bottom:6px}
+section.notes{border-top:1px solid var(--line);margin-top:22px;padding-top:14px;font-size:16px;text-align:left}
+section.notes h2{font-weight:300;font-size:24px;margin:6px 0 4px}
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;margin:12px 0}
+.five b{display:block;font-size:30px;font-weight:300;color:var(--glow)}.five span{color:var(--dim);font-size:13px}
+.seven{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center;margin:12px 0}.seven b{display:block;font-size:26px;font-weight:300;color:var(--glow)}.seven span{color:var(--dim);font-size:13px}
+.in[hidden]{display:none}.in{display:inline-block;margin-top:14px;font-size:15px;color:var(--glow);text-decoration:none;border-bottom:1px solid var(--line)}
+body.doors .halo{opacity:.12;animation:breathe 4.5s ease-in-out infinite}body.doors .dot{fill:var(--glow)}@keyframes breathe{0%,100%{opacity:.1}50%{opacity:.34}}@media (prefers-reduced-motion:reduce){body.doors .halo{animation:none;opacity:.22}}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}td,th{border-top:1px solid var(--line);padding:6px 4px;text-align:left}
+.gu{font-size:16px;line-height:1.9}
+figure{margin:12px 0}figure img{width:100%;height:auto;display:block;filter:invert(.9) sepia(.2)}figcaption{color:var(--dim);font-size:13px;margin-top:6px}
+.small{color:var(--dim);font-size:13px}
+a{color:var(--glow)}
+</style>
+<footer>
+<div class="credits">
+<p class="t">Ten Valleys · 十谷</p>
+<p>Wei Ding<br><span class="zh">師承</span> Student of<br>Austin Ince</p>
+</div>
+
+<section class="notes">
+<h2>Where each note comes from</h2>
+<p><b>In Ten Valleys, as in <a href="eight-springs.html">Eight Springs</a>, each valley sounds the note the <i>Lingshu</i> gives to the channel it lies on.</b> The books give notes to the five organs and their channels, never to a point. What sounds here is the channel's note, not a sound of the point itself. (Ours · position)</p>
+<table class="zh"><tr><th>谷 <span class="en" lang="en">valley</span></th><th>經 <span class="en" lang="en">channel</span></th><th>古書 <span class="en" lang="en">the book</span></th><th>音 <span class="en" lang="en">note</span></th></tr>
+<tr><td>然谷 · 陰谷 <span class="en" lang="en">Rangu · Yingu</span></td><td>足少陰 <span class="en" lang="en">Kidney channel (foot shaoyin)</span></td><td>上羽與大羽同……足少陰，藏腎 <span class="en" lang="en"><i>Wuyin wuwei</i></span></td><td>羽 <span class="en" lang="en">yǔ</span></td></tr>
+<tr><td>漏谷 <span class="en" lang="en">Lougu</span></td><td>足太陰 <span class="en" lang="en">Spleen channel (foot taiyin)</span></td><td>上宮與大宮同……足太陰，藏脾 <span class="en" lang="en"><i>Wuyin wuwei</i></span></td><td>宮 <span class="en" lang="en">gōng</span></td></tr>
+<tr><td>足通谷 <span class="en" lang="en">Zutonggu</span></td><td>足太陽 <span class="en" lang="en">Bladder channel (foot taiyang)</span></td><td>腎合膀胱；藏腎 <span class="en" lang="en"><i>Benshu</i>; <i>Wuyin wuwei</i></span></td><td>羽 <span class="en" lang="en">yǔ</span></td></tr>
+<tr><td>陷谷 <span class="en" lang="en">Xiangu</span></td><td>足陽明 <span class="en" lang="en">Stomach channel (foot yangming)</span></td><td>脾合胃；藏脾 <span class="en" lang="en"><i>Benshu</i>; <i>Wuyin wuwei</i></span></td><td>宮 <span class="en" lang="en">gōng</span></td></tr>
+<tr><td>前谷 · 陽谷 <span class="en" lang="en">Qiangu · Yanggu</span></td><td>手太陽 <span class="en" lang="en">Small Intestine channel (hand taiyang)</span></td><td>心合小腸；藏心 <span class="en" lang="en"><i>Benshu</i>; <i>Wuyin wuwei</i></span></td><td>徵 <span class="en" lang="en">zhǐ</span></td></tr>
+<tr><td>合谷 <span class="en" lang="en">Hegu</span></td><td>手陽明 <span class="en" lang="en">Large Intestine channel (hand yangming)</span></td><td>肺合大腸；藏肺 <span class="en" lang="en"><i>Benshu</i>; <i>Wuyin wuwei</i></span></td><td>商 <span class="en" lang="en">shāng</span></td></tr>
+<tr><td>腹通谷 <span class="en" lang="en">Futonggu</span></td><td>衝脈、足少陰之會 <span class="en" lang="en">where the Penetrating vessel meets the Kidney channel</span></td><td>衝脈足少陰之會；藏腎 <span class="en" lang="en"><i>Zhenjiu jiayi jing</i>; <i>Wuyin wuwei</i></span></td><td>羽 <span class="en" lang="en">yǔ</span></td></tr>
+<tr><td>率谷 <span class="en" lang="en">Shuaigu</span></td><td>足太陽、少陽之會 <span class="en" lang="en">where the Bladder and Gallbladder channels meet</span></td><td>足太陽少陽之會；腎合膀胱；肝合膽；藏腎；藏肝 <span class="en" lang="en"><i>Zhenjiu jiayi jing</i>; <i>Benshu</i>; <i>Wuyin wuwei</i></span></td><td>羽 角 <span class="en" lang="en">yǔ and jué</span></td></tr></table>
+<p>Three valleys lie on the channels of zang organs and take their note from one line of the <i>Lingshu</i>. Six lie on the channels of fu organs and take it in two steps, as Yanglingquan does in Eight Springs: the <i>Benshu</i> chapter pairs each fu with a zang (「肺合大腸」「心合小腸」「肝合膽」「脾合胃」「腎合膀胱」), and the <i>Wuyin wuwei</i> chapter gives the zang its note. The book never puts the two steps together; we did. (Ours · reading)</p>
+<p>Futonggu lies where the Penetrating vessel meets the Kidney channel. No line we have read gives the Penetrating vessel a note, so it sounds the Kidney channel's 羽. (Ours · position)</p>
+<p>Shuaigu lies where two channels meet, the foot taiyang and the foot shaoyang. Each has its note, so it sounds both, 羽 and 角 together, and its fermata is held over the two. Today's standard numbering puts it on the Gallbladder channel alone (GB8). (Ours · position)</p>
+<p>In the books both Zutonggu and Futonggu are called 通谷. The 足 and 腹 in front of their names are today's way of telling them apart. (Ours · note)</p>
+<p class="small">Which channel each valley lies on, and the pairings: 《靈樞·本輸》 vol. 1, scan pages 9–11 (「溜于然谷」「入于陰谷」「足少陰經也」; 「膀胱出於至陰……溜于通谷」; 「注于陷谷」「足陽明胃脉也」; 「手太陽小腸者……溜于前谷……行于陽谷」; 「大腸上合手陽明」「過于合谷」; 「肺合大腸」「心合小腸」「肝合膽」「脾合胃」「腎合膀胱」). The Yuan printing, National Library of China, as on Eight Springs. Lougu, Futonggu and Shuaigu are not in the <i>Benshu</i>: 《針灸甲乙經》, Siku edition, scan page 102 (「漏谷……足太陰絡」), scan page 71 (「通谷……衝脈足少陰之會」) and scan page 27 (「率谷……足太陽少陽之會」). The lines of the <i>Wuyin wuwei</i> chapter are given in full on <a href="eight-springs.html">Eight Springs</a>. A · leaf, read word for word on the original pages; scan order, not the book's own leaf numbers.</p>
+<p>Each note keeps the pitch it has in Eight Springs, with 宮 on G. 商, which Eight Springs never sounds, sits between 宮 and 角. Neither the pitch of 宮 nor the octaves come from the books. (Ours · position)</p>
+<p>What the five notes are, and how they were found, is on <a href="eight-springs.html">Eight Springs</a>.</p>
+<p class="small">The body is the one from the forest on this site. The positions on it are drawn for the eye, not measured. The valleys are not in the forest yet; as each one is written there, its light here will open a door into it.</p>
+<p class="small"><a href="/">Seeing Through One Body · 以身观身</a> · <a href="journal.html">Journal</a> · <a href="use.html">CC BY 4.0</a> · <a href="privacy.html">Privacy</a></p>
+</section>
+</footer>
+
+</main>
+
+<script>
+{
+const S=[
+ {n:'足通谷',u:null,p:'Zútōnggǔ · BL66',at:[[126.0,922.0],[210.0,922.0]],f:[164.81],tone:'羽',via:'足太陽 · 腎合膀胱 · 藏腎',viaEn:"on the Bladder channel",m:'Adagio'},
+ {n:'然谷',u:null,p:'Rángǔ · KI2',at:[[160.0,892.0],[176.0,892.0]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',viaEn:"on the Kidney channel",m:'Sotto voce'},
+ {n:'陷谷',u:null,p:'Xiàngǔ · ST43',at:[[138.0,934.0],[198.0,934.0]],f:[196.0],tone:'宮',via:'足陽明 · 脾合胃 · 藏脾',viaEn:"on the Stomach channel",m:'Cantabile'},
+ {n:'漏谷',u:null,p:'Lòugǔ · SP7',at:[[150.0,792.0],[178.0,792.0]],f:[196.0],tone:'宮',via:'足太陰 · 藏脾',viaEn:"on the Spleen channel",m:'Leggero'},
+ {n:'陰谷',u:null,p:'Yīngǔ · KI10',at:[[142.0,712.0],[186.0,712.0]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',viaEn:"on the Kidney channel",m:'Sostenuto'},
+ {n:'前谷',u:null,p:'Qiángǔ · SI2',at:[[34.0,500.0],[276.0,500.0]],f:[293.66],tone:'徵',via:'手太陽 · 心合小腸 · 藏心',viaEn:"on the Small Intestine channel",m:'Animato'},
+ {n:'合谷',u:null,p:'Hégǔ · LI4',at:[[46.0,480.0],[264.0,480.0]],f:[220.0],tone:'商',via:'手陽明 · 肺合大腸 · 藏肺',viaEn:"on the Large Intestine channel",m:'Forte'},
+ {n:'陽谷',u:null,p:'Yánggǔ · SI5',at:[[36.0,456.0],[274.0,456.0]],f:[293.66],tone:'徵',via:'手太陽 · 心合小腸 · 藏心',viaEn:"on the Small Intestine channel",m:'Espressivo'},
+ {n:'腹通谷',u:null,p:'Fùtōnggǔ · KI20',at:[[148.0,395.0],[160.0,395.0]],f:[164.81],tone:'羽',via:'衝脈、足少陰之會 · 藏腎',viaEn:"where the Penetrating vessel meets the Kidney channel",m:'Calando'},
+ {n:'率谷',u:null,p:'Shuàigǔ · GB8',at:[[124.0,58.0],[186.0,58.0]],f:[164.81,246.94],tone:'羽 角',via:'足太陽、少陽之會 · 藏腎 · 藏肝',viaEn:"where the Bladder and Gallbladder channels meet",m:'Fermata'}
+];
+
+const g=document.getElementById('pts'),card=document.getElementById('card');
+g.innerHTML=S.map((s,i)=>s.at.map(([x,y])=>`<circle class="halo" data-i="${i}" cx="${x}" cy="${y}" r="13"/><circle class="dot" data-i="${i}" cx="${x}" cy="${y}" r="3.6"/>`).join('')).join('');
+function been(){let v=[];try{v=JSON.parse(localStorage.getItem('wd10')||'[]')}catch(e){}S.forEach((s,i)=>{const on=!!s.u&&v.indexOf(s.u)>=0;document.querySelectorAll(`[data-i="${i}"]`).forEach(e=>e.classList.toggle('been',on))})}
+been();addEventListener('pageshow',been);
+/* iPhone: Web Audio stays silent when the phone's silent switch is on. So the sound is written out as a WAV file in the page
+   and played through an <audio> element, which iPhones play even in silent mode. */
+try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+const SR=44100,TAIL=4.5;
+/* 记号要在声音里做出来：Lento 慢、Piano 轻、Dolce 柔（暗一点、揉弦宽一点）、Forte 响（整个音都饱满，不在开头加重）、
+   Legato 连（从上一个音滑得更长）、Tenuto 撑满（略重）、A tempo 回原速、Fermata 停住、长长地延长。 */
+/* 音量变化用 0.6 秒慢慢过去，像弓压慢慢加上去，不一下子跳。 */
+const ART={'Adagio':{d:3.0,sw:.8},'Sotto voce':{g:.45,br:.75},'Cantabile':{vib:1.6,gl:.4,d:2.6},'Leggero':{g:.7,br:.85,d:1.9},
+  'Sostenuto':{d:3.0,g:1.05},'Animato':{d:1.7,acc:.15},'Forte':{g:1.3,br:1.12},'Espressivo':{vib:1.8,g:1.1,gl:.45},'Calando':{g:.6,d:2.8},'Fermata':{d:7.0,g:.95}};
+/* 十谷的记号：Adagio 慢、Sotto voce 压低、Cantabile 如歌（揉弦宽、滑得长）、Leggero 轻快、Sostenuto 撑住、Animato 活起来、
+   Forte 响（商第一次出现）、Espressivo 有表情、Calando 渐弱渐慢、Fermata 停住（两个音一起）。 */
+
+const AR=S.map(x=>Object.assign({d:2.3,g:1,br:1,vib:1,gl:.24,acc:0,sw:0},ART[x.m]||{}));
+const STEP=[];AR.reduce((t,a)=>(STEP.push(+t.toFixed(2)),t+a.d),0);
+const END=STEP[STEP.length-1]+AR[AR.length-1].d;
+/* 像二胡：弓拉出来的音慢慢长出来，音和音之间滑过去，音尾揉弦。旋律是这一页自己的十个音。 */
+function bow(buf,notes,gain){let ph=0;const n=buf.length,H=[1,.42,.22,.12,.06,.03],ease=u=>u<=0?0:u>=1?1:.5-.5*Math.cos(Math.PI*u);
+  for(let j=0;j<n;j++){const t=j/SR;let k=-1;for(let q=0;q<notes.length;q++)if(t>=notes[q].at)k=q;if(k<0)continue;
+    const N=notes[k],dt=t-N.at,stop=N.at+N.dur;if(t>stop)continue;
+    const A=N.a||{g:1,br:1,vib:1,gl:.24,acc:0,sw:0},prev=k>0?notes[k-1].f:N.f*.985,base=prev+(N.f-prev)*ease(dt/A.gl);
+    const f=base*(1+ease((dt-.5)/.8)*.0045*A.vib/Math.sqrt(Math.max(1,N.f/220))*Math.sin(6.2832*5.2*t));ph+=6.2832*f/SR;
+    const u=Math.min(1,dt/Math.max(.4,N.dur));const swell=(k===0||N.solo?ease(dt/(.5+A.sw)):1)*(1+A.acc*Math.exp(-dt/.22))*(.82+.18*Math.sin(Math.PI*Math.min(1,u*1.1)));
+    const tail=(k===notes.length-1||N.solo)?Math.min(1,(stop-t)/(N.solo?.6:2.2)):1;
+    const r=Math.max(1,N.f/220),soft=Math.pow(r,-.6);let v=0;for(let h=0;h<H.length;h++)v+=H[h]*Math.pow(A.br,h)*Math.pow(r,-1.6*h)*Math.sin(ph*(h+1));
+    const g0=k>0&&!N.solo?((notes[k-1].a||{g:1}).g):A.g,gNow=g0+(A.g-g0)*ease(dt/.6);buf[j]+=v*gain*gNow*swell*tail*soft}}
+/* 底下一层雾：一直垫着的低音（宮、徵），慢慢进、慢慢散 */
+function mist(buf,notes){const n=buf.length,ease=u=>u<=0?0:u>=1?1:.5-.5*Math.cos(Math.PI*u),D=[.997,1,1.003];
+  for(let j=0;j<n;j++){const t=j/SR,whole=ease(t/3)*Math.min(1,(n/SR-t)/4);let v=0;
+    for(const f of [98,146.83])for(const d of D)v+=.5*Math.sin(6.2832*f*d*t);
+    v*=.55*whole;
+    buf[j]+=v*.016}}
+/* 隔着水听：声音先变远（高音被水面和空气吃掉一点），再在湖面上散开，左右两边各自回响，尾巴拖得很长 */
+function lp(x,fc){const a=1-Math.exp(-6.2832*fc/SR);let y=0;const o=new Float32Array(x.length);for(let i=0;i<x.length;i++){y+=a*(x[i]-y);o[i]=y}return o}
+function hall(x,sp){const o=new Float32Array(x.length),pre=Math.floor(.05*SR),C=[1116,1188,1277,1356,1422,1491,1557,1617],A=[556,441,341,225];
+  C.forEach(c=>{const n=c+sp,b=new Float32Array(n);let k=0,z=0;for(let i=0;i<x.length;i++){const y=b[k];z=y*.45+z*.55;b[k]=(i>=pre?x[i-pre]:0)*.015+z*.76;o[i]+=y;k=(k+1)%n}});
+  A.forEach(a=>{const n=a+sp,b=new Float32Array(n);let k=0;for(let i=0;i<o.length;i++){const bv=b[k];b[k]=o[i]+bv*.5;o[i]=bv-o[i];k=(k+1)%n}});
+  return o}
+function far(x){const d=lp(lp(x,2000),2000),L=hall(d,0),R=hall(d,23);
+  const l=new Float32Array(x.length),r=new Float32Array(x.length);for(let i=0;i<x.length;i++){l[i]=d[i]*.6+L[i]*.8;r[i]=d[i]*.6+R[i]*.8}
+  let m=0;for(let i=0;i<x.length;i++)m=Math.max(m,Math.abs(l[i]),Math.abs(r[i]));const k=m>0?.8/m:1;for(let i=0;i<x.length;i++){l[i]*=k;r[i]*=k}return[l,r]}
+function wav([L,R]){const n=L.length,b=new ArrayBuffer(44+n*4),d=new DataView(b),w=(o,s)=>{for(let i=0;i<s.length;i++)d.setUint8(o+i,s.charCodeAt(i))};
+  w(0,'RIFF');d.setUint32(4,36+n*4,true);w(8,'WAVE');w(12,'fmt ');d.setUint32(16,16,true);d.setUint16(20,1,true);d.setUint16(22,2,true);
+  d.setUint32(24,SR,true);d.setUint32(28,SR*4,true);d.setUint16(32,4,true);d.setUint16(34,16,true);w(36,'data');d.setUint32(40,n*4,true);
+  for(let i=0;i<n;i++){d.setInt16(44+i*4,Math.max(-1,Math.min(1,L[i]))*32000,true);d.setInt16(46+i*4,Math.max(-1,Math.min(1,R[i]))*32000,true)}
+  return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))}
+let piece=null,single=[];
+function build(){if(piece)return;
+const whole=new Float32Array(Math.ceil((END+TAIL)*SR));
+bow(whole,S.map((x,i)=>({at:STEP[i],dur:AR[i].d,f:x.f[0],a:AR[i]})).filter(n=>n.f),.07);
+/* 率谷在两条经的交会处，两个音一起响：第二个音另起一弓，和第一个音同时进 */
+S.forEach((x,i)=>x.f.slice(1).forEach(f=>bow(whole,[{at:STEP[i],dur:AR[i].d,f,solo:1,a:AR[i]}],.05)));
+mist(whole,S.map((x,i)=>({at:STEP[i],f:x.f[0]||0})));
+piece=new Audio(wav(far(whole)));single=S.map(x=>{if(!x.f.length)return null;const b=new Float32Array(Math.ceil(6*SR));x.f.forEach(f=>bow(b,[{at:0,dur:2.9,f,solo:1,a:AR[S.indexOf(x)]}],.07/Math.sqrt(x.f.length)));return new Audio(wav(far(b)))});
+piece.preload='auto';const C=document.querySelector('.ctl');piece.addEventListener('playing',()=>C.classList.add('quiet'));['pause','ended'].forEach(ev=>piece.addEventListener(ev,()=>C.classList.remove('quiet')));single.forEach(a=>a&&(a.preload='auto'))}
+setTimeout(build,60);
+/* 曲子在走的时候也点得到「In the forest」：链接只建一次，换卡片时不重建；它落到手机底栏下面就把页面往上推一点，但不推到最上面那个光点看不见 */
+const L=document.createElement('a');L.className='in';L.textContent='In the forest \u2192';L.hidden=true;
+function setCard(h,u){[...card.childNodes].forEach(n=>{if(n!==L)n.remove()});card.insertAdjacentHTML('afterbegin',h);if(u){L.href=u;L.hidden=false;if(L.parentNode!==card)card.appendChild(L)}else L.hidden=true}
+function reveal(){requestAnimationFrame(()=>{if(L.hidden||L.parentNode!==card)return;const b=L.getBoundingClientRect(),room=(window.visualViewport?visualViewport.height:innerHeight)-96;if(b.bottom>room){const top=Math.min(...[...g.querySelectorAll('.halo')].map(e=>e.getBoundingClientRect().top)),y=scrollY+Math.min(b.bottom-room,Math.max(0,top-12));try{window.scrollTo({top:y,behavior:'smooth'})}catch(e){window.scrollTo(0,y)}}})}
+function show(i){const s=S[i];document.querySelectorAll(`[data-i="${i}"]`).forEach(e=>e.dataset.lit='1');
+  document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.toggle('on',e.dataset.lit==='1'));
+  setCard(`<div class="name zh">${s.n}</div><div class="py">${s.p}</div><div class="mark">${s.m}</div><div class="note zh">${s.tone}</div><div class="via zh">${s.via}</div><div class="via" lang="en">${s.viaEn}</div>`,s.u);reveal()}
+let heard=false;
+let raf=0,last=-1;
+function follow(){const t=piece.currentTime;let i=-1;STEP.forEach((x,k)=>{if(t>=x)i=k});
+  if(i!==last&&i>=0){last=i;show(i)} if(piece.ended||t>STEP[STEP.length-1]+4){document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.add('on'));if(last!==99){last=99;setTimeout(()=>{if(last===99&&!card.querySelector('.nb'))(card.classList.add('fade'),setTimeout(()=>{if(last!==99)return;card.classList.remove('fade');setCard('<div class="cue last nb">\u201cYou can always start from the next breath.\u201d</div><div class="py nb nb2">Austin Ince</div>',null);setTimeout(()=>{if(last===99){heard=true;document.body.classList.add('doors')}},7000)},2200))},Math.max(0,((piece.duration||28)-piece.currentTime))*1000+600)}}
+  if(!piece.paused)raf=requestAnimationFrame(follow)}
+function stop(){if(!piece)return;piece.pause();single.forEach(a=>a&&a.pause());cancelAnimationFrame(raf)}
+function play(){build();try{window.scrollTo({top:0,behavior:'smooth'})}catch(e){}stop();document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});last=-1;piece.currentTime=0;
+  piece.play().then(()=>{raf=requestAnimationFrame(follow)}).catch(()=>{card.querySelector('.note')&&(card.querySelector('.note').textContent='Sound could not start. Tap Play again.')})}
+document.getElementById('play').addEventListener('click',play);
+
+g.addEventListener('click',e=>{const i=e.target.dataset&&e.target.dataset.i;if(i===undefined)return;stop();document.querySelectorAll(`[data-i="${i}"]`).forEach(x=>x.dataset.lit='1');show(+i);build();const a=single[+i];if(a){a.currentTime=0;a.play().catch(()=>{})};});
+}
+</script>
+</body>
+</html>
