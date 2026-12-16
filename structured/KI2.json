@@ -5,7 +5,17 @@
  "names": {
   "zh": "然谷",
   "trad": "然谷",
-  "pinyin": "Rangu"
+  "pinyin": "Rangu",
+  "gloss_en": {
+   "然": "burning",
+   "谷": "valley"
+  },
+  "gloss_note": "逐字的英文词：然＝《說文》「燒也」（B，转引）；Kroll 第三版第 396 页第一义项 burn; light a fire, kindle（A · leaf）；谷＝《說文》「泉出通川為谷」（B，转引）；Kroll 第三版第 145 页第一义项 valley, vale（A · leaf）；英文词由本站选定"
+ },
+ "image": {
+  "en": "A valley where the water runs and a fire burns beneath.",
+  "boundary_en": "The classical texts do not say this. It is our reading of the characters, not the reason for the name.",
+  "note": "意象句：留痕的人自己写的一个画面，不是原文，不是译名；「然」「谷」两个字的字面意思都在句子里；water runs 合《說文》谷「泉出通川」"
  },
  "license": {
   "traces": "CC0-1.0",
@@ -17,6 +27,8 @@
   {
    "id": "RGF1",
    "text": "翘二郎腿。在翘起那只脚的踝骨前下方，用大拇指摸到一块凸出来的大骨头，非常明显。从它往大脚趾和脚心的方向稍稍一摸，沿着骨头有一个窝。差不多就是然谷。",
+   "en": "Sit and cross one leg over the other. Use your thumb on the raised foot. Find the large bone that sticks out in front of and below the anklebone. Notice how clearly it stands out. Feel from it a little towards the big toe and the sole. Follow the bone to a hollow. That is roughly Rangu.",
+   "en_note": "桥的翻译，不是原文",
    "origin": "身体痕迹（一个人翘着二郎腿，用大拇指先摸到踝骨前下方那块凸出来的大骨头，再往大脚趾和脚心的方向找到）",
    "shown_first": true
   },
@@ -45,8 +57,8 @@
   "classical": [
    {
     "id": "RG-01",
-    "text": "然谷一名龍淵在足内踝前起大骨下陷者中",
-    "punctuated": "然谷，一名龍淵，在足内踝前起大骨下陷者中。",
+    "text": "然谷者火也一名龍淵在足内踝前起大骨下陷者中",
+    "punctuated": "然谷者，火也，一名龍淵，在足内踝前起大骨下陷者中。",
     "punctuation": "标点是我们加的，原叶无标点",
     "source": {
      "book": "《针灸甲乙经》",
@@ -58,7 +70,7 @@
      "grade_level": "verbatim",
      "grade_label": "逐字照录 A",
      "glyph_pending": false,
-     "note": "原叶「然谷」后有「者火也」，是五行，不收；「一名龍淵」是别名，照引；下一页接「足少陰脈之所溜也為滎」和刺灸内容，不收。「内」中间一笔不出头，照原叶",
+     "note": "第 107 页这一行整行照录，「者火也」也收；下一页接「足少陰脈之所溜也為滎」和刺灸内容，不收。「内」中间一笔不出头，照原叶",
      "leaf_image": "yuanye/jiayi-siku-3-107.jpg",
      "frame_percent": [
       [
