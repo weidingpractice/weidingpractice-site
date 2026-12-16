@@ -112,5 +112,16 @@
   "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
   "B": "二手录文，未对原叶"
  },
- "explicitly_not_claimed": "记录的是古书原文和身体痕迹；不主张穴位实体存在，不推导疗效；「腋窝正中」只说找的地方，不说那里就是極泉；「腋」原叶右旁作「亦」，认作「腋」"
+ "explicitly_not_claimed": "记录的是古书原文和身体痕迹；不主张穴位实体存在，不推导疗效；「腋窝正中」只说找的地方，不说那里就是極泉；「腋」原叶右旁作「亦」，认作「腋」",
+ "channel": [
+  {
+   "zh": "手少陰",
+   "en": "Heart channel"
+  }
+ ],
+ "channel_source": {
+  "text": "《针灸甲乙经》四库全书本（浙江大学图书馆藏，archive.org 06049929.cn）卷三·手少陰及臂凡一十六穴第二十六，扫描件第 91 页",
+  "grade": "A",
+  "note": "经名照《甲乙經》：这一句自己写的「之會」，否则所在篇名；篇名在原叶上看过"
+ }
 }
