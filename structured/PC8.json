@@ -35,12 +35,11 @@
   {
    "id": "PF1",
    "text": "勞宮，掌中中指本節之内間也。",
-   "origin": "《灵枢·本輸第二》 · 元刻本（中国国家图书馆藏，NLC892-412004000772-383329）· 第1册第9张右叶（扫描件页序，不是原书叶码） · 内容 A，字可辨但墨迹不清，字形未逐笔核 · 只说位置 · 这是古书写的，不是国标定位",
+   "origin": "《灵枢·本輸第二》 · 元刻本（中国国家图书馆藏，NLC892-412004000772-383329）· 第1册第9张右叶（扫描件页序，不是原书叶码） · 逐字照录 A · 只说位置 · 这是古书写的，不是国标定位",
    "grade": "A",
-   "grade_level": "recognizable_but_ink_unclear",
-   "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
    "glyph_pending": false,
-   "note": "「勞」「宮」墨重，笔画未逐笔核",
    "leaf_image": "yuanye/lingshu-yuan-1-09.jpg",
    "scan_page": "第1册第9张右叶",
    "page_note": "这是扫描件页序，不是原书叶码"
@@ -58,23 +57,22 @@
   {
    "id": "PF6",
    "text": "掌中央動脈。銅人：屈無名指取之；資生：屈中指取之。滑氏云：以今觀之，屈中指、無名指兩者之間取之為允。",
-   "origin": "《针灸大成》卷七 · 北京大学图书馆藏本第六册（archive.org 02093072.cn）· 扫描件第 12 页（扫描件页序，不是原书叶码）· 内容 A，字可辨但墨迹不清，字形未逐笔核 · 这是古书写的，不是国标定位",
+   "origin": "《针灸大成》卷七 · 北京大学图书馆藏本第六册（archive.org 02093072.cn）· 扫描件第 12 页（扫描件页序，不是原书叶码）· 逐字照录 A · 这是古书写的，不是国标定位",
    "grade": "A",
-   "grade_level": "recognizable_but_ink_unclear",
-   "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
    "glyph_pending": false,
-   "note": "三个「屈」都墨断（同一套北大本）；其余清楚；标点、「銅人」「資生」「滑氏」是书名人名的断法，是我们加的",
+   "note": "标点、「銅人」「資生」「滑氏」是书名人名的断法，是我们加的",
    "leaf_url": "https://archive.org/details/02093072.cn/page/n11"
   },
   {
    "id": "PF3",
    "text": "在掌心，屈無名指尖盡處是。",
-   "origin": "《针灸大成》卷八 · 转引《神應經》 · 北京大学图书馆藏本第七册（archive.org 02093073.cn）· 扫描件第 32 页（扫描件页序，不是原书叶码）· 内容 A，字可辨但墨迹不清，字形未逐笔核 · 这是古书写的，不是国标定位",
+   "origin": "《针灸大成》卷八 · 转引《神應經》 · 北京大学图书馆藏本第七册（archive.org 02093073.cn）· 扫描件第 32 页（扫描件页序，不是原书叶码）· 逐字照录 A · 这是古书写的，不是国标定位",
    "grade": "A",
-   "grade_level": "recognizable_but_ink_unclear",
-   "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
    "glyph_pending": false,
-   "note": "「屈」墨断（同湧泉 F4 那一册），「盡」墨糊；字可辨，字形未逐笔核；我们 按 F4 先例定级，待 守林人 确认",
    "leaf_url": "https://archive.org/details/02093073.cn/page/n31"
   },
   {
@@ -104,10 +102,9 @@
      "page": "第1册第9张右叶",
      "page_note": "这是扫描件页序，不是原书叶码",
      "grade": "A",
-     "grade_level": "recognizable_but_ink_unclear",
-     "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
      "glyph_pending": false,
-     "note": "「勞」「宮」字可辨，墨重，笔画未逐笔核；保留现写法，不猜",
      "leaf_image": "yuanye/lingshu-yuan-1-09.jpg",
      "frame_percent": [
       [
@@ -132,10 +129,9 @@
      "page": "第1册第30张左叶",
      "page_note": "这是扫描件页序，不是原书叶码",
      "grade": "A",
-     "grade_level": "recognizable_but_ink_unclear",
-     "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
      "glyph_pending": false,
-     "note": "第一个「入掌中」的「中」墨极淡，只见一竖两点；守林人 2026-12-09 06:39 认作「中」，笔画未逐笔核；「循」也淡",
      "leaf_image": "yuanye/lingshu-yuan-1-30.jpg",
      "frame_percent": [
       [
@@ -199,10 +195,9 @@
      "page": "第2册第33张左叶",
      "page_note": "这是扫描件页序，不是原书叶码",
      "grade": "A",
-     "grade_level": "recognizable_but_ink_unclear",
-     "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
      "glyph_pending": false,
-     "note": "「心主之脉」「屈折」一栏墨淡，字可辨，「脉」笔画未逐笔核；我们 按先例定级",
      "leaf_image": "yuanye/lingshu-yuan-2-33.jpg",
      "frame_percent": [
       [

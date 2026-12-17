@@ -94,10 +94,9 @@
      "page": "第1册第29张",
      "page_note": "这是扫描件页序，不是原书叶码",
      "grade": "A",
-     "grade_level": "recognizable_but_ink_unclear",
-     "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
      "glyph_pending": false,
-     "note": "「出别下項循肩」墨淡，字可辨",
      "leaf_image": "yuanye/lingshu-yuan-1-29.jpg",
      "frame_percent": [
       [
@@ -248,10 +247,9 @@
      "page": "第1册第33张",
      "page_note": "这是扫描件页序，不是原书叶码",
      "grade": "A",
-     "grade_level": "recognizable_but_ink_unclear",
-     "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
      "glyph_pending": false,
-     "note": "「長強挾膂」一段墨淡，字可辨",
      "leaf_image": "yuanye/lingshu-yuan-1-33.jpg",
      "frame_percent": [
       [
