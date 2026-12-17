@@ -198,7 +198,7 @@ function setCard(h,u){[...card.childNodes].forEach(n=>{if(n!==L)n.remove()});car
 function reveal(){requestAnimationFrame(()=>{if(L.hidden||L.parentNode!==card)return;const b=L.getBoundingClientRect(),room=(window.visualViewport?visualViewport.height:innerHeight)-96;if(b.bottom>room){const top=Math.min(...[...g.querySelectorAll('.halo')].map(e=>e.getBoundingClientRect().top)),y=scrollY+Math.min(b.bottom-room,Math.max(0,top-12));try{window.scrollTo({top:y,behavior:'smooth'})}catch(e){window.scrollTo(0,y)}}})}
 function show(i){const s=S[i];document.body.classList.add('live');document.querySelectorAll(`[data-i="${i}"]`).forEach(e=>e.dataset.lit='1');
   document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.toggle('on',e.dataset.lit==='1'));
-  setCard(`<div class="name zh">${s.n}</div><div class="py">${s.p}</div><div class="mark">${s.m}</div><div class="note zh">${s.tone}</div><div class="via zh">${s.via}</div><div class="via" lang="en">${s.viaEn}</div>`,s.u);reveal()}
+  setCard(`<div class="name zh">${s.n}</div><div class="py">${s.p}</div><div class="mark">${s.m}</div><div class="note zh">${s.tone}</div><div class="via zh">${s.via}</div><div class="via" lang="en">${s.viaEn}</div>`,s.u);if(!piece||piece.paused)reveal()}
 let heard=false;
 let raf=0,last=-1;
 function follow(){const t=piece.currentTime;let i=-1;STEP.forEach((x,k)=>{if(t>=x)i=k});
