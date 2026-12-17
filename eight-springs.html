@@ -38,6 +38,7 @@ main{width:100%;max-width:560px;padding:0 16px;display:grid;grid-template-column
 .halo.on{opacity:.22}
 .dot.been{fill:var(--glow)}
 .halo.been,body.doors .halo.been{opacity:.3;animation:none}
+body.live .dot.been:not(.on){fill:#5b3a2c}body.live .halo.been:not(.on){opacity:0}
 </style>
 <main>
 <div class="body"><img src="eight-springs-body.jpg" alt="" width="640" height="1940"><svg id="body" viewBox="0 0 320 970" role="img" aria-label="The body from the forest; eight springs on it, from the soles to the throat"><g id="pts"></g></svg></div>
@@ -209,13 +210,13 @@ const whole=new Float32Array(Math.ceil((END+TAIL)*SR));
 bow(whole,S.map((x,i)=>({at:STEP[i],dur:AR[i].d,f:x.f[0],a:AR[i]})).filter(n=>n.f),.07);
 mist(whole,S.map((x,i)=>({at:STEP[i],f:x.f[0]||0})));
 piece=new Audio(wav(far(whole)));single=S.map(x=>{if(!x.f.length)return null;const b=new Float32Array(Math.ceil(6*SR));x.f.forEach(f=>bow(b,[{at:0,dur:2.9,f,solo:1,a:AR[S.indexOf(x)]}],.07/Math.sqrt(x.f.length)));return new Audio(wav(far(b)))});
-piece.preload='auto';const C=document.querySelector('.ctl');piece.addEventListener('playing',()=>C.classList.add('quiet'));['pause','ended'].forEach(ev=>piece.addEventListener(ev,()=>C.classList.remove('quiet')));single.forEach(a=>a&&(a.preload='auto'))}
+piece.preload='auto';const C=document.querySelector('.ctl');piece.addEventListener('playing',()=>C.classList.add('quiet'));['pause','ended'].forEach(ev=>piece.addEventListener(ev,()=>C.classList.remove('quiet')));piece.addEventListener('ended',()=>document.body.classList.remove('live'));single.forEach(a=>a&&(a.preload='auto',a.addEventListener('ended',()=>document.body.classList.remove('live'))))}
 setTimeout(build,60);
 /* 曲子在走的时候也点得到「In the forest」：链接只建一次，换卡片时不重建；它落到手机底栏下面就把页面往上推一点，但不推到最上面那个光点看不见 */
 const L=document.createElement('a');L.className='in';L.textContent='In the forest \u2192';L.hidden=true;
 function setCard(h,u){[...card.childNodes].forEach(n=>{if(n!==L)n.remove()});card.insertAdjacentHTML('afterbegin',h);if(u){L.href=u;L.hidden=false;if(L.parentNode!==card)card.appendChild(L)}else L.hidden=true}
 function reveal(){requestAnimationFrame(()=>{if(L.hidden||L.parentNode!==card)return;const b=L.getBoundingClientRect(),room=(window.visualViewport?visualViewport.height:innerHeight)-96;if(b.bottom>room){const top=Math.min(...[...g.querySelectorAll('.halo')].map(e=>e.getBoundingClientRect().top)),y=scrollY+Math.min(b.bottom-room,Math.max(0,top-12));try{window.scrollTo({top:y,behavior:'smooth'})}catch(e){window.scrollTo(0,y)}}})}
-function show(i){const s=S[i];document.querySelectorAll(`[data-i="${i}"]`).forEach(e=>e.dataset.lit='1');
+function show(i){const s=S[i];document.body.classList.add('live');document.querySelectorAll(`[data-i="${i}"]`).forEach(e=>e.dataset.lit='1');
   document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.toggle('on',e.dataset.lit==='1'));
   setCard(`<div class="name zh">${s.n}</div><div class="py">${s.p}</div><div class="mark">${s.m}</div><div class="note zh">${s.tone}</div><div class="via zh">${s.via}</div><div class="via" lang="en">${s.viaEn}</div>`,s.u);reveal()}
 let heard=false;
