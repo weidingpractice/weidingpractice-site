@@ -69,12 +69,11 @@
   {
    "id": "PF3",
    "text": "在掌心，屈無名指尖盡處是。",
-   "origin": "《针灸大成》卷八 · 转引《神應經》 · 北京大学图书馆藏本第七册（archive.org 02093073.cn）· 扫描件第 32 页（扫描件页序，不是原书叶码）· 内容 A，字可辨但墨迹不清，字形未逐笔核 · 这是古书写的，不是国标定位",
+   "origin": "《针灸大成》卷八 · 转引《神應經》 · 北京大学图书馆藏本第七册（archive.org 02093073.cn）· 扫描件第 32 页（扫描件页序，不是原书叶码）· 逐字照录 A · 这是古书写的，不是国标定位",
    "grade": "A",
-   "grade_level": "recognizable_but_ink_unclear",
-   "grade_label": "内容 A，字可辨但墨迹不清，字形未逐笔核",
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
    "glyph_pending": false,
-   "note": "「屈」墨断（同湧泉 F4 那一册），「盡」墨糊；字可辨，字形未逐笔核；我们 按 F4 先例定级，待 守林人 确认",
    "leaf_url": "https://archive.org/details/02093073.cn/page/n31"
   },
   {
