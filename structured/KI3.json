@@ -5,7 +5,17 @@
  "names": {
   "zh": "太谿",
   "trad": "太谿",
-  "pinyin": "Taixi"
+  "pinyin": "Taixi",
+  "gloss_en": {
+   "太": "great",
+   "谿": "streambed"
+  },
+  "gloss_note": "逐字的英文词：太＝Kroll 第三版第 457 页第一义项 great(est), grand(est)（A · leaf）；《說文》无「太」字头，古文「夳」归「泰」下，训「滑也」（B，转录本）；元刻《灵枢·本輸》作「大谿」（A · leaf）。谿＝Kroll 第三版第 504 页第一义项 stream-bed or watercourse in the mountains (with or without water)（A · leaf）；《說文》「山瀆无所通者」（B，转录本），与「谷」「泉出通川」相对，所以不用十谷的 valley；也不用 hollow（本站 hollow 是「窝」）；英文词由本站选定"
+ },
+ "image": {
+  "en": "A great streambed, behind the inner ankle.",
+  "boundary_en": "The classical texts do not say this. It is our reading of the characters, not the reason for the name.",
+  "note": "意象句：我们写的一个画面，不是原文，不是译名；「太」「谿」两个字的字面意思都在句子里；behind the inner ankle 取古书「内踝後」"
  },
  "license": {
   "traces": "CC0-1.0",
@@ -17,6 +27,8 @@
   {
    "id": "TXF1",
    "text": "跷二郎腿坐着，用对侧手的中指，摸脚后跟上方的内侧，有一个窝。差不多就是太谿。",
+   "en": "Sit and cross one leg over the other. Use the middle finger of the opposite hand. Touch just above the heel, on the inner side. There is a hollow. That is roughly Taixi.",
+   "en_note": "桥的翻译，不是原文",
    "origin": "身体痕迹（一个人跷二郎腿坐着，用对侧手的中指，在脚后跟上方的内侧摸到一个窝）",
    "shown_first": true
   },
