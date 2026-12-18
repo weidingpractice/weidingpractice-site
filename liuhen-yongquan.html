@@ -389,7 +389,7 @@ function vsNext(){ const k = VS.findIndex(e => e[0] === D.id); if (k < 0) return
   const n = VS[k + 1]; NEXT = n[0]; return '<p class="sr"><a href="' + n[1] + '" data-go="' + n[0] + '">' + T('下一个谷：' + n[2], 'Next valley: ' + n[3] + ' ' + n[2]) + '</a></p>'; }
 /* 古书自带的路（2026-12-16）：碰「溜于然谷」，一道光像水一样从这里流到那里，那一处亮起来，再打开它。中文不译；英文只说书做了什么 (Ours) */
 function flowHtml(){ const f = D.flow; if (!f || !PL[f.to]) return '';
-  return '<div class="fl"><button type="button" class="flb" data-to="' + f.to + '"><span lang="lzh">' + esc(f.q) + '</span> →</button>' + (EN ? '<p class="t" lang="en">' + esc(f.en) + ' <small>(Ours)</small></p>' : '') + '</div>'; }
+  return '<div class="fl"><button type="button" class="flb" data-to="' + f.to + '"><span lang="lzh">' + esc(f.q) + '</span> →</button>' + (EN ? '<p class="t" lang="en">' + esc(f.en) + '</p>' : '') + '</div>'; }
 function flowTo(from, to){ const A = PL[from], B = PL[to]; if (!A || !B) return openPoint(to);
   const ns = 'http://www.w3.org/2000/svg', g = document.createElementNS(ns, 'g'); g.id = 'flw'; fig.insertBefore(g, fig.querySelector('.spot'));
   [0, 1].forEach(side => { const a = ST(A.spots[Math.min(side, A.spots.length - 1)]), b = ST(B.spots[Math.min(side, B.spots.length - 1)]);
