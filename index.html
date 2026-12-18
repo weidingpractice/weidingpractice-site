@@ -415,7 +415,7 @@ panel.addEventListener('click', e => { const a = e.target.closest && e.target.cl
 panel.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.flb'); if (!b) return; const from = D.id, to = b.dataset.to; closePoint(); setTimeout(() => flowTo(from, to), 450); });
 function findHtml(){
   return nameH() + enSign() +
-    '<p class="lab">' + esc(EN && D.frontLabelEn ? D.frontLabelEn : D.frontLabel) + '</p><p class="t"' + (EN && D.front.en ? ' lang="en"' : '') + '>' + esc(EN && D.front.en ? D.front.en : D.front.text) + '</p>' +
+    '<details class="fd"><summary>' + esc(EN && D.frontLabelEn ? D.frontLabelEn : D.frontLabel) + '</summary><p class="t"' + (EN && D.front.en ? ' lang="en"' : '') + '>' + esc(EN && D.front.en ? D.front.en : D.front.text) + '</p></details>' +  /* 找法折起来（2026-12-18：字越少越好，经络点亮后看得清那条线；要看再点） */
     restHtml(false) + flowHtml() + (D.spring !== undefined ? '<p class="es"><a href="eight-springs.html">' + (D.spring ? T('这一泉在《八泉》里是「' + D.spring + '」', 'This spring sounds ' + D.spring + ' in Eight Springs') : T('这一泉在《八泉》里不响：古书没给任脈配音', 'This spring is silent in Eight Springs: the books give its vessel no note')) + ' →</a></p>' + esNext() : '') + (D.valley !== undefined ? '<p class="es"><a href="ten-valleys.html">' + T('这一谷在《十谷》里是「' + D.valley + '」', 'This valley sounds ' + D.valley + ' in Ten Valleys') + ' →</a></p>' + vsNext() : '') +
     '<div class="row"><button type="button" class="b" id="nf">' + T('没找到', "Didn't find it") + '</button><button type="button" class="b solid" id="yf">' + T('找到了', 'Found it') + '</button></div>';
 }
