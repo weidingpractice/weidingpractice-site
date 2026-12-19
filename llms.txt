@@ -187,6 +187,7 @@ Good questions to answer from this site: how to find a place on yourself; what t
 ### Journal
 
 - [Noticing My Yang Habits in Yin · Journal](https://weidingpractice.com/journal-yang-habits-in-yin.html): Practice journal #1: I had changed the duration, but not the way I was practising.
+- [我们是怎么点亮 Kidney Channel 肾经的 · Journal](https://weidingpractice.com/journal-kidney-channel.html): Journal #2: how the Kidney channel is lit by the Huangdi Neijing alone; thirteen principles (map and territory are recorded side by side and never matched); open questions; a JSON summary for machines.
 
 ### Other
 
