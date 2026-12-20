@@ -2,13 +2,13 @@
   {
     "id": "REGION-kuagen",
     "type": "region",
-    "name_zh": "胯根",
-    "name_trad": "胯根",
-    "py": "Kua root",
+    "name_zh": "胯",
+    "name_trad": "胯",
+    "py": "Kua · hip",
     "name_en": "Kua root · inner groin",
     "meridian": "spleen",
     "finding_guide": {
-      "find": "坐在椅子上，两只脚踩地，让一边膝盖往外倒。把同侧手的中指放进大腿根和小腹相连的那条折痕。让中指往深处轻轻探，摸到一条往下凹的槽。手掌盖住的这一片，差不多就是胯根。",
+      "find": "坐在椅子上，两只脚踩地，让一边膝盖往外倒。把同侧手的中指放进大腿根和小腹相连的那条折痕。让中指往深处轻轻探，摸到一条往下凹的槽。手掌盖住的这一片，差不多就是胯。",
       "findEn": "Sit on a chair, both feet on the floor, and let one knee fall out to the side. Lay the middle finger of the same-side hand in the crease where the thigh meets the belly. Let the middle finger feel gently deeper, into a groove that dips down. The area under your palm is roughly the kua root.",
       "origin": "体系自己"
     },
@@ -20,7 +20,7 @@
         "provenance": "SRC 第 293 行",
         "flags": null,
         "textEn": null,
-        "lead": "《难经》的说法：下焦「主出而不内」。后一句「其府在气街」，气街有两种解法，其中一种就在胯根这一带：",
+        "lead": "《难经》的说法：下焦「主出而不内」。后一句「其府在气街」，气街有两种解法，其中一种就在胯这一带：",
         "leadEn": "The Classic of Difficulties: the lower jiao \"lets out and never takes in\". The next line places the Sanjiao's seat at the qi street, which can be read two ways; one of them lies in the groin, where the kua root is:",
         "note": "这是体系自己的引语，不是古籍原文"
       },
@@ -551,7 +551,7 @@
           "flag": "版本页码待核"
         },
         "textEn": null,
-        "lead": "《甲乙经》说環跳就在髀枢中，在大腿外侧，不是前面的胯根：",
+        "lead": "《甲乙经》说環跳就在髀枢中，在大腿外侧，不是前面的胯：",
         "leadEn": "The Jiayi jing places Huantiao within the bi shu, on the outside of the thigh, not at the kua root in front:",
         "note": "这是体系自己的引语，不是古籍原文"
       },
