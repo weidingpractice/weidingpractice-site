@@ -1,0 +1,121 @@
+{
+ "id": "VESSEL-chongmai",
+ "names": {
+  "trad": "衝脈",
+  "en": "Penetrating vessel"
+ },
+ "scope": "Only what the Huangdi Neijing (Lingshu and Suwen) writes about the course of this vessel. Later books are not used for its course.",
+ "forest_location": {
+  "lit_places_on_course": [],
+  "note_zh": "林子里现在亮着的地方，名字都没有出现在下面这几句里；所以林子画面上衝脈落在 0 处。只按句子本身对，不按位置像不像对，也不拿《內經》以外的书接。以后林子里亮起一处、它的名字就在这几句里，再在那一处的经名一行带上衝脈。",
+  "note_en": "None of the places now lit in the forest is named in the lines below, so the Penetrating vessel appears at no place in the forest picture. Matching is by the words of the lines only, not by where places look alike, and no book outside the Neijing is used to connect them."
+ },
+ "not_course_evidence": [
+  {
+   "place": "KI20",
+   "place_name": "腹通谷",
+   "text": "衝脈足少隂之會",
+   "book": "《针灸甲乙经》",
+   "note_zh": "说的是衝脈在这里相会（这个穴的属性），不是衝脈的走向；腹通谷卡片经名一行的「衝脈」出自这一句，不算衝脈经过腹通谷。",
+   "note_en": "This says the vessel meets at this point (a property of the point), not that its course passes here. It is not used as evidence of the course."
+  }
+ ],
+ "course": [
+  {
+   "id": "CM-1",
+   "book": "《黃帝內經素問》",
+   "chapter": "骨空論第六十",
+   "text": "衝脈者，起于氣街，並少陰之經，俠齊上行，至胷中而散。",
+   "places_named": [
+    "氣街",
+    "少陰之經",
+    "齊",
+    "胷中"
+   ],
+   "grade": "B",
+   "grade_label": "转录本，未对原叶（没有原叶影像）",
+   "punctuation": "标点是我们加的"
+  },
+  {
+   "id": "CM-2",
+   "book": "《黃帝內經靈樞》",
+   "chapter": "逆順肥瘦第三十八",
+   "edition": "元刻《黃帝內經靈樞》（中國國家圖書館藏，NLC892-412004000772）",
+   "page": "第 1 冊，扫描件第 62 页左半叶",
+   "page_note": "这是扫描件页序，不是原书叶码",
+   "text": "夫衝脉者，五藏六府之海也，五藏六府皆稟焉。其上者出於頏顙，滲諸陽，灌諸精；其下者注少隂之大絡，出于氣街，循隂股内廉，入膕中，伏行䯒骨内，下至内踝之後，屬而別；其下者並于少隂之經，滲三隂；其前者伏行出跗屬下，循跗入大指間，滲諸絡而溫肌肉。",
+   "places_named": [
+    "頏顙",
+    "少隂之大絡",
+    "氣街",
+    "隂股内廉",
+    "膕中",
+    "䯒骨内",
+    "内踝之後",
+    "少隂之經",
+    "跗",
+    "大指間"
+   ],
+   "grade": "A",
+   "grade_label": "内容 A，字形待核",
+   "glyph_pending": true,
+   "note": "字句在原叶上逐字对过；隂、膕、䯒、並、別、溫、稟几个字的字形还没逐笔定。",
+   "punctuation": "标点是我们加的"
+  },
+  {
+   "id": "CM-3",
+   "book": "《黃帝內經靈樞》",
+   "chapter": "動輸第六十二",
+   "edition": "元刻《黃帝內經靈樞》（中國國家圖書館藏，NLC892-412004000772）",
+   "page": "第 2 冊，扫描件第 23 页右半叶",
+   "page_note": "这是扫描件页序，不是原书叶码",
+   "text": "衝脉者，十二經之海也，與少隂之大絡起于腎下，出于氣街，循隂股内廉，邪入膕中，循脛骨内廉，並少隂之經，下入内踝之後，入足下；其别者邪入踝，出屬跗上，入大指之間，注諸絡，以溫足脛。",
+   "places_named": [
+    "腎下",
+    "氣街",
+    "隂股内廉",
+    "膕中",
+    "脛骨内廉",
+    "少隂之經",
+    "内踝之後",
+    "足下",
+    "踝",
+    "跗上",
+    "大指之間",
+    "足脛"
+   ],
+   "grade": "A",
+   "grade_label": "内容 A，字形待核",
+   "glyph_pending": true,
+   "note": "字句在原叶上逐字对过；隂、膕、並、别、溫几个字的字形还没逐笔定。",
+   "punctuation": "标点是我们加的"
+  },
+  {
+   "id": "CM-4",
+   "book": "《黃帝內經靈樞》",
+   "chapter": "五音五味第六十五",
+   "edition": "元刻《黃帝內經靈樞》（中國國家圖書館藏，NLC892-412004000772）",
+   "page": "第 2 冊，扫描件第 28 页右半叶",
+   "page_note": "这是扫描件页序，不是原书叶码",
+   "text": "衝脈任脈皆起於胞中，上循背裏，為經絡之海。其浮而外者，循腹右上行，會於咽喉，別而絡脣口。",
+   "places_named": [
+    "胞中",
+    "背裏",
+    "腹右",
+    "咽喉",
+    "脣口"
+   ],
+   "grade": "A",
+   "grade_label": "逐字照录 A",
+   "punctuation": "标点是我们加的"
+  }
+ ],
+ "lines_drawn": false,
+ "stations_ordered": false,
+ "note_en": "The lines are given in Chinese only. Places are listed as the lines name them; we do not say which present-day place each one is.",
+ "license": {
+  "site_text": "CC-BY-4.0",
+  "classical_text": "公有领域",
+  "leaf_images": "各收藏馆条款"
+ }
+}
