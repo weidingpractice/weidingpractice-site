@@ -37,7 +37,7 @@ body.walk .terrain,body.walk .water,body.walk #dk{opacity:.25}
 #dark .dkl{font-size:11.5px;color:#6f8079;margin-top:.7rem}
 #dark .dkc{font-size:15px;color:#c9d6cf;line-height:1.8}#dark .dkc b{font-family:var(--display);font-weight:400;color:#e9c98f;font-size:17px}
 #dark .dkx{position:absolute;right:max(8px,env(safe-area-inset-right));margin-top:.2rem;width:44px;height:44px;border:0;background:none;color:#9fb0a8;font-size:22px;cursor:pointer}
-.pos{position:fixed;left:max(10px,env(safe-area-inset-left));bottom:max(6px,env(safe-area-inset-bottom));font-size:10px;color:rgba(223,232,227,.32);pointer-events:none}
+.pos{position:fixed;left:max(10px,env(safe-area-inset-left));bottom:max(6px,env(safe-area-inset-bottom));font-size:10px;max-width:calc(100vw - 20px);line-height:1.35;color:rgba(223,232,227,.32);pointer-events:none}
 body.walk .pos,#dark.on~.pos{display:none}body.walk .spot.off{opacity:.18}
 #panel{position:fixed;left:0;right:0;bottom:0;top:var(--top,40vh);overflow:auto;padding:0 max(18px,env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left));opacity:0;pointer-events:none;transition:opacity .9s ease}
 #panel.on{opacity:1;pointer-events:auto}#wc{transition:filter .9s ease}body:has(#panel.on) #wc{filter:brightness(.4)}
@@ -83,7 +83,7 @@ body.walk .x{display:block}
 <div id="panel" aria-live="polite"></div>
 <div id="leaf" role="dialog" aria-label="原叶"></div>
 <div id="dark" aria-live="polite"></div>
-<div class="pos">位置是示意，不是国标定位</div>
+<div class="pos">色块是向 Mark Rothko 学的；身体、地点和文字是我们的。</div>
 <style>html,body{background:#1b0c0c}#dark{background:linear-gradient(to bottom,rgba(27,12,12,0),rgba(27,12,12,.93) 1.2rem)}.emerge{animation:emerge 4.5s ease-out .2s both}@keyframes emerge{0%{opacity:.07}100%{opacity:1}}@media (prefers-reduced-motion:reduce){.emerge{animation:none}}body{touch-action:none}#panel,#leaf,#dark{touch-action:pan-y}#world{position:fixed;left:0;top:0;width:580px;height:1240px;transform-origin:0 0;will-change:transform}#world #fig,#world .bake{position:absolute;left:0;top:0;width:580px;height:1240px;inset:auto;transform:none!important;transition:none}.bake{pointer-events:none;animation:emerge 4.5s ease-out .2s both}.bake.lite{animation:emerge 4.5s ease-out .2s both,isl 16s ease-in-out 4.7s infinite}.bake.veilimg{animation:emerge 4.5s ease-out .2s both,veil 11s ease-in-out 4.7s infinite}.bake.marks{animation:emerge 4.5s ease-out .2s both,isl 16s ease-in-out 4.7s infinite}.bake.grown{animation:emerge 4.5s ease-out .2s both,isl 16s ease-in-out 4.7s infinite}.bake.lite{filter:brightness(.55)}.bake.marks{opacity:.8}body.moving .bake{animation-play-state:paused}@media (prefers-reduced-motion:reduce){.bake,.bake.lite,.bake.veilimg,.bake.marks,.bake.grown{animation:none}}</style>
 <script>
 {
@@ -303,7 +303,7 @@ const chLine = () => D.ch ? '<p class="ch">' + D.ch.map(c => '<button type="butt
 const nameTop = () => '<div class="name">' + D.name + '<small lang="en">' + D.en + (/^REGION-/.test(D.id) ? '' : ' · ' + D.id) + '</small></div>' + chLine() + (D.gloss ? '<p class="gl" lang="en">' + esc(D.gloss) + '</p>' : '');
 /* 名字那块折起来（2026-12-13 起，所有地方都这样）：只显示名字＋逐字；点名字才展开意象句，边界句紧跟在意象句下面 */
 const nameH = () => EN ? (D.image ? '<details class="nmd"><summary class="nms">' + nameTop() + '</summary>' + imgH() + imgNote() + '</details>' : nameTop()) : '<div class="name">' + D.name + '<small lang="en">' + D.en + '</small></div>' + chLine();
-if (EN) { document.documentElement.lang = 'en'; document.title = D.en + ' · Seeing Through One Body'; try { document.querySelectorAll('.pos').forEach(e => e.textContent = 'Positions are approximate, not standard locations.'); $('x').setAttribute('aria-label', 'Back to the forest'); $('leaf').setAttribute('aria-label', 'Original leaf'); } catch (e) {} }
+if (EN) { document.documentElement.lang = 'en'; document.title = D.en + ' · Seeing Through One Body'; try { document.querySelectorAll('.pos').forEach(e => e.textContent = 'Colour fields learned from Mark Rothko; the body, places and words are ours.'); $('x').setAttribute('aria-label', 'Back to the forest'); $('leaf').setAttribute('aria-label', 'Original leaf'); } catch (e) {} }
 
 /* ---- 碰了不弹框：身体让开、缩小上移，那个点一直亮，字从下面淡出来 ---- */
 function fit(){ const vv = window.visualViewport, h = Math.min(innerHeight, vv ? vv.height : innerHeight);
