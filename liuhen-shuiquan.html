@@ -395,10 +395,14 @@ function flowHtml(){ const f = D.flow; if (!f || !PL[f.to]) return '';
   return '<div class="fl"><button type="button" class="flb" data-to="' + f.to + '"><span lang="lzh">' + esc(f.q) + '</span> →</button>' + (EN ? '<p class="t" lang="en">' + esc(f.en) + '</p>' : '') + '</div>'; }
 function flowTo(from, to){ const A = PL[from], B = PL[to]; if (!A || !B) return openPoint(to);
   const ns = 'http://www.w3.org/2000/svg', g = document.createElementNS(ns, 'g'); g.id = 'flw'; fig.insertBefore(g, fig.querySelector('.spot'));
+  /* 2026-12-20：光的速度一样（像同一条水），时间按距离算；最短 1200 毫秒，最长 2200 毫秒；光带长度按绝对长度，不按比例 */
+  const a0 = ST(A.spots[0]), b0 = ST(B.spots[0]), d = Math.hypot(b0[0] - a0[0], b0[1] - a0[1]) || 1;
+  const ms = Math.min(2200, Math.max(1200, Math.round(d * 8))), dash = Math.min(60, 2400 / d);
   [0, 1].forEach(side => { const a = ST(A.spots[Math.min(side, A.spots.length - 1)]), b = ST(B.spots[Math.min(side, B.spots.length - 1)]);
-    const l = document.createElementNS(ns, 'line'); l.setAttribute('x1', a[0]); l.setAttribute('y1', a[1]); l.setAttribute('x2', b[0]); l.setAttribute('y2', b[1]); l.setAttribute('class', 'flow'); l.setAttribute('pathLength', '100'); g.appendChild(l); });
-  fig.querySelectorAll('.spot').forEach(s => s.classList.toggle('flon', s.dataset.pid === to));
-  setTimeout(() => { g.remove(); fig.querySelectorAll('.spot.flon').forEach(s => s.classList.remove('flon')); openPoint(to); }, reduce ? 300 : 2600); }
+    const l = document.createElementNS(ns, 'line'); l.setAttribute('x1', a[0]); l.setAttribute('y1', a[1]); l.setAttribute('x2', b[0]); l.setAttribute('y2', b[1]); l.setAttribute('class', 'flow'); l.setAttribute('pathLength', '100');
+    l.style.strokeDasharray = dash + ' 100'; l.style.strokeDashoffset = dash; l.style.animationDuration = ms + 'ms'; g.appendChild(l); });
+  fig.querySelectorAll('.spot').forEach(s => { s.classList.toggle('flon', s.dataset.pid === to); if (s.dataset.pid === to) s.querySelectorAll('.dot').forEach(x => x.style.animationDuration = (ms + 400) + 'ms'); });
+  setTimeout(() => { g.remove(); fig.querySelectorAll('.spot.flon').forEach(s => { s.classList.remove('flon'); s.querySelectorAll('.dot').forEach(x => x.style.animationDuration = ''); }); openPoint(to); }, reduce ? 300 : ms + 400); }
 /* 下一个泉／谷：不换页，在林子里直接打开那一处（2026-12-17：换页以后要自己再点，常点到旁边的湧泉） */
 panel.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[data-go]'); if (!a || !PL[a.dataset.go]) return; e.preventDefault(); const to = a.dataset.go; closePoint();
   setTimeout(() => { fig.querySelectorAll('.spot').forEach(s => s.classList.toggle('golit', s.dataset.pid === to)); }, 350);
