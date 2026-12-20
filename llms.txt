@@ -103,7 +103,7 @@ Good questions to answer from this site: how to find a place on yourself; what t
 - [Sources](https://weidingpractice.com/sources.html): the classical and standard texts quoted.
 - [Glossary · 词汇](https://weidingpractice.com/glossary.html): 15 terms, each with a short explanation in Chinese and English; where a classical text is quoted, the book and chapter are named. Each term has its own address:
   - 窝 Hollow: https://weidingpractice.com/glossary.html#hollow
-  - 胯根 Kua root: https://weidingpractice.com/glossary.html#kua-root
+  - 胯 Kua · hip (formerly 胯根 Kua root): https://weidingpractice.com/glossary.html#kua-root
   - 穴位 Point: https://weidingpractice.com/glossary.html#point
   - 寸 Cun: https://weidingpractice.com/glossary.html#cun
   - 经络 Channel (meridian): https://weidingpractice.com/glossary.html#channel
@@ -622,7 +622,7 @@ Under each place, sentences from the classics and present-day words left by peop
 - 湧泉 Yongquan KI1: https://weidingpractice.com/liuhen-yongquan.html · data: https://weidingpractice.com/structured/KI1.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=KI1
 - 勞宮 Laogong PC8: https://weidingpractice.com/liuhen-laogong.html · data: https://weidingpractice.com/structured/PC8.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=PC8
 - 脖子 Neck: https://weidingpractice.com/liuhen-bozi.html · data: https://weidingpractice.com/structured/REGION-bozi.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=REGION-bozi
-- 胯根 Kua root · inner groin: https://weidingpractice.com/liuhen-kuagen.html · data: https://weidingpractice.com/structured/REGION-kuagen.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=REGION-kuagen
+- 胯 Kua · hip: https://weidingpractice.com/liuhen-kuagen.html · data: https://weidingpractice.com/structured/REGION-kuagen.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=REGION-kuagen
 - 風池 Fengchi GB20: https://weidingpractice.com/liuhen-fengchi.html · data: https://weidingpractice.com/structured/GB20.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=GB20
 - 膝蓋內側 Inner knee: https://weidingpractice.com/liuhen-xinei.html · data: https://weidingpractice.com/structured/REGION-xinei.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=REGION-xinei
 - 曲泉 Ququan LR8: https://weidingpractice.com/liuhen-ququan.html · data: https://weidingpractice.com/structured/LR8.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=LR8

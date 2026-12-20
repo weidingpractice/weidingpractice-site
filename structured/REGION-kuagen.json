@@ -3,10 +3,11 @@
  "id": "REGION-kuagen",
  "type": "region",
  "names": {
-  "zh": "胯根",
-  "trad": "胯根",
-  "en": "Kua root · inner groin",
-  "note": "现代说法，不是古书里的词"
+  "zh": "胯",
+  "trad": "胯",
+  "en": "Kua · hip",
+  "note": "林子里这一片的名字取自练习里的说法；《內經》里没有「胯」字（《靈樞》转录本程序检索 0 次，B）。Kroll p.253 胯：1 between the legs or thighs; crotch, groin. 2 hip-bone (A，原书照片)",
+  "former_name": "胯根 · Kua root（2026-12-20 前）"
  },
  "license": {
   "traces": "CC0-1.0",
@@ -16,7 +17,7 @@
   "what": "大腿根前内侧、腹股沟折痕下面凹下去的那一片，每条腿各一个",
   "placed_by": {
    "authority": "keeper",
-   "how": "这一片的范围是这套笔记自己定的，不是古书或标准给的；古书和标准都没有「胯根」这个词，也没有这一片统一的区域"
+   "how": "这一片的范围是这套笔记自己定的，不是古书或标准给的；古书和标准都没有把这一片叫作「胯」或「胯根」，也没有这一片统一的区域"
   },
   "anchors": [
    {
@@ -36,8 +37,8 @@
  "finding_paths": [
   {
    "id": "F1",
-   "text": "坐在椅子上，两只脚踩地，让一边膝盖往外倒。把同侧手的中指放进大腿根和小腹相连的那条折痕。让中指往深处轻轻探，摸到一条往下凹的槽。手掌盖住的这一片，差不多就是胯根。",
-   "en": "Sit on a chair, both feet on the floor, and let one knee fall out to the side. Lay the middle finger of the same-side hand in the crease where the thigh meets the belly. Let the middle finger feel gently deeper, into a groove that dips down. The area under your palm is roughly the kua root.",
+   "text": "坐在椅子上，两只脚踩地，让一边膝盖往外倒。把同侧手的中指放进大腿根和小腹相连的那条折痕。让中指往深处轻轻探，摸到一条往下凹的槽。手掌盖住的这一片，差不多就是胯。",
+   "en": "Sit on a chair, both feet on the floor, and let one knee fall out to the side. Lay the middle finger of the same-side hand in the crease where the thigh meets the belly. Let the middle finger feel gently deeper, into a groove that dips down. The area under your palm is roughly the kua.",
    "en_note": "桥的翻译，不是原文",
    "origin": "这套笔记自己的写法（2026-11-25 有一个人逐条试过）",
    "shown_first": true
@@ -46,7 +47,7 @@
  "here": {
   "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
   "classical": [],
-  "classical_note": "古书里没有这个词。",
+  "classical_note": "《內經》里没有「胯」字。",
   "traces": [
    {
     "trace_id": "T-KUAGEN-001",
@@ -63,7 +64,7 @@
     },
     "observation": {
      "what": "只要肩窝没有挤压，把觉知放在肩窝，一个吸气，肩膀往前，胯根用一点收的力，上身其实很轻。膝盖抵住手臂后侧，几乎感觉不到重量。",
-     "where": "胯根",
+     "where": "胯",
      "how_observed": "留痕的身体自己说的"
     },
     "linked_to": [],
@@ -85,7 +86,7 @@
     },
     "observation": {
      "what": "绕圈的时候把意识放在心脏处，胸骨和后背当中。绕圈要用肩膀，也要用腰椎，当中那个点就在胸腔的中心。这样绕圈更顺，呼吸顺畅。",
-     "where": "胯根",
+     "where": "胯",
      "how_observed": "留痕的身体自己说的"
     },
     "linked_to": [],
@@ -107,7 +108,7 @@
     },
     "observation": {
      "what": "简易坐的觉知我一般放在胯根，不是上焦。我大腿的外旋能力比较差，所以比较在意膝盖能不能打开，靠近地面一点。",
-     "where": "胯根",
+     "where": "胯",
      "how_observed": "留痕的身体自己说的"
     },
     "linked_to": [],
@@ -129,7 +130,7 @@
     },
     "observation": {
      "what": "今天的 Bakasana 非常好，停留的时间比以往都长，觉知在肩窝上，没有任何卡住。我在用呼吸引领体式，一直保持三腔对位，不卡呼吸、不卡肩窝、不卡胯根，幅度按合适的来。",
-     "where": "胯根",
+     "where": "胯",
      "how_observed": "留痕的身体自己说的"
     },
     "linked_to": [],
@@ -151,7 +152,7 @@
     },
     "observation": {
      "what": "松，通了，不害怕了",
-     "where": "胯根",
+     "where": "胯",
      "how_observed": "留痕的身体自己说的"
     },
     "linked_to": [],
@@ -173,7 +174,7 @@
     },
     "observation": {
      "what": "清楚",
-     "where": "胯根",
+     "where": "胯",
      "how_observed": "留痕的身体自己说的"
     },
     "linked_to": [],
@@ -195,7 +196,7 @@
     },
     "observation": {
      "what": "不害怕了，通了，清楚，松",
-     "where": "胯根",
+     "where": "胯",
      "how_observed": "留痕的身体自己说的"
     },
     "linked_to": [],
@@ -217,7 +218,7 @@
     },
     "observation": {
      "what": "呼吸变深",
-     "where": "胯根",
+     "where": "胯",
      "how_observed": "留痕的身体自己说的"
     },
     "linked_to": [],
@@ -239,7 +240,7 @@
     },
     "observation": {
      "what": "通了",
-     "where": "胯根",
+     "where": "胯",
      "how_observed": "留痕的身体自己说的"
     },
     "linked_to": [],
@@ -261,7 +262,7 @@
     },
     "observation": {
      "what": "稳定",
-     "where": "胯根",
+     "where": "胯",
      "how_observed": "留痕的身体自己说的"
     },
     "linked_to": [],
@@ -283,7 +284,7 @@
     },
     "observation": {
      "what": "通了",
-     "where": "胯根",
+     "where": "胯",
      "how_observed": "留痕的身体自己说的"
     },
     "linked_to": [],
@@ -305,7 +306,7 @@
     },
     "observation": {
      "what": "现在我们又学了一个词，就叫理开，这个其实是我身体里现在就有反应，我现在身体真的知道该怎么来做这个跨的这个力的，我身体已经有感觉了，这太神奇了。",
-     "where": "胯根",
+     "where": "胯",
      "how_observed": "留痕的身体自己说的"
     },
     "linked_to": [],
@@ -342,7 +343,7 @@
     },
     "observation": {
      "what": "我不清楚这个地方到底叫什么，但是我觉得它把我整个身体给连起来了。",
-     "where": "胯根",
+     "where": "胯",
      "how_observed": "留痕的身体自己说的"
     },
     "linked_to": [],
@@ -364,7 +365,7 @@
     },
     "observation": {
      "what": "是这样子的，我觉得要找跨更其实最初级的就是在这个 Prasarita Padottanasana 双脚式 A 里面找。为什么呢？因为如果你直接去站马步或者站桩，就蹲得很低，其实说你要把蹲得很低本身其实要把腰和臀部松下来嘛，然后才能练这个胯。但是我们一开始松不下来的，我们一般人是紧张的，我们原来基本上都是在用肌肉关节在撑在那里呢，那这样呼吸就不顺了。但这个我发现双脚式 A 它就是个非常好的一个提示，你既可以在双脚打开的这个角度找到承胯的力量，找到这个先是往内，就胯往内，然后再往外撑开圆，这个感觉以右可以说让你的神经放松，就你不害怕嘛，你不会往前往后倒，但是你这个感觉可以很容易找到，然后你再慢慢的把身体直立起来，然后再慢慢就变成站桩了，然后慢慢还可以到那个侧弓步，都是可以从这个双脚式 A 开始的。所以我觉得阿汤的序列它真是有道理的。你看这个提示，他就把它放在对，而且他做了好多遍，对不对？做了好多遍，很好。",
-     "where": "胯根",
+     "where": "胯",
      "how_observed": "留痕的身体自己说的"
     },
     "linked_to": [],
@@ -402,7 +403,7 @@
    "毛际"
   ],
   "grade": "B",
-  "note": "古人写这一带用的词，各指不同位置，不是一片；只并列，不当「胯根」的古名，不拆、不合、不替换"
+  "note": "古人写这一带用的词，各指不同位置，不是一片；只并列，不当「胯」的古名，不拆、不合、不替换"
  },
  "modern_reference": [
   {
@@ -446,5 +447,5 @@
   "A": "逐字对过原文或原书页",
   "B": "二手录文或现代点校本，未对原页"
  },
- "explicitly_not_claimed": "胯根是现代练习里的说法，不是古书里的词；不主张这一片有实体边界，不主张它等同于任何一个古词或穴位，不推导疗效"
+ "explicitly_not_claimed": "用「胯」叫这一片，是练习里的说法；《內經》里没有这个字；不主张这一片有实体边界，不主张它等同于任何一个古词或穴位，不推导疗效"
 }
