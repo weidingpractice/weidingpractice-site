@@ -187,7 +187,7 @@ Good questions to answer from this site: how to find a place on yourself; what t
 ### Journal
 
 - [Noticing My Yang Habits in Yin · Journal](https://weidingpractice.com/journal-yang-habits-in-yin.html): Practice journal #1: I had changed the duration, but not the way I was practising.
-- [Four ways to write 茴 · 茴字有四样写法 · Journal](https://weidingpractice.com/journal-hui.html): Journal #4, to be continued: Lu Xun's Kong Yiji and the call to abolish Chinese characters in the 1930s, set against why this site checks every classical line against the original leaf.
+- [Why we check the original leaf · 为什么查原叶 · Journal](https://weidingpractice.com/journal-original-leaf.html): Journal #4, to be continued: why this site checks every classical line against a scan of a named printed copy (grades A/B/C), with examples; starts from Lu Xun's Kong Yiji; a JSON summary for machines.
 - [Learning from Rothko · 向 Rothko 学 · Journal](https://weidingpractice.com/journal-rothko.html): Journal #3: the forest's colour fields are learned from Mark Rothko; what is not there, from Laozi chapter 11 (Siku quanshu leaf, A); what is the site's own; a JSON summary for machines.
 - [我们是怎么点亮 Kidney Channel 肾经的 · Journal](https://weidingpractice.com/journal-kidney-channel.html): Journal #2: how the Kidney channel is lit by the Huangdi Neijing alone; thirteen principles (map and territory are recorded side by side and never matched); open questions; a JSON summary for machines.
 
