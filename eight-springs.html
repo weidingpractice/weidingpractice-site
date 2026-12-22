@@ -41,7 +41,7 @@ main{width:100%;max-width:560px;padding:0 16px;display:grid;grid-template-column
 body.live .dot.been:not(.on){fill:#5b3a2c}body.live .halo.been:not(.on){opacity:0}
 </style>
 <main>
-<div class="body"><img src="eight-springs-body.jpg" alt="" width="640" height="1940"><svg id="body" viewBox="0 0 320 970" role="img" aria-label="The body from the forest; eight springs on it, from the soles to the throat"><g id="pts"></g></svg></div>
+<div class="body"><img src="eight-springs-body-v2.jpg" alt="" width="640" height="1940"><svg id="body" viewBox="0 0 320 970" role="img" aria-label="The body from the forest; eight springs on it, from the soles to the throat"><g id="pts"></g></svg></div>
 <div class="ctl"><button id="play">Play</button></div>
 
 <style>
@@ -162,14 +162,14 @@ a{color:var(--glow)}
 <script>
 {
 const S=[
- {n:'湧泉',u:'liuhen-yongquan.html#open',p:'Yǒngquán · KI1',at:[[144.6,912.2],[191.5,912.2]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',viaEn:"on the Kidney channel",m:'Lento · pp'},
- {n:'水泉',u:'liuhen-shuiquan.html#open',p:'Shuǐquán · KI5',at:[[153.8,878.6],[181.0,878.6]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',viaEn:"on the Kidney channel",m:''},
- {n:'陰陵泉',u:'liuhen-yinlingquan.html#open',p:'Yīnlíngquán · SP9',at:[[148.2,721.0],[180.3,721.0]],f:[196.0],tone:'宮',via:'足太陰 · 藏脾',viaEn:"on the Spleen channel",m:'dolce'},
- {n:'陽陵泉',u:'liuhen-yanglingquan.html#open',p:'Yánglíngquán · GB34',at:[[119.8,726.3],[208.8,726.3]],f:[246.94],tone:'角',via:'足少陽 · 肝合膽 · 藏肝',viaEn:"on the Gallbladder channel",m:'cresc.'},
- {n:'曲泉',u:'liuhen-ququan.html#open',p:'Qūquán · LR8',at:[[152.7,701.0],[175.0,701.0]],f:[246.94],tone:'角',via:'足厥陰 · 藏肝',viaEn:"on the Liver channel",m:''},
- {n:'天泉',u:'liuhen-tianquan.html#open',p:'Tiānquán · PC2',at:[[75.0,216.1],[233.4,224.7]],f:[293.66],tone:'徵',via:'手厥陰 · 心之包絡 · 藏心',viaEn:"on the Pericardium channel",m:'tenuto'},
- {n:'極泉',u:'liuhen-jiquan.html#open',p:'Jíquán · HT1',at:[[90.5,184.0],[216.7,192.6]],f:[293.66],tone:'徵',via:'手少陰 · 藏心',viaEn:"on the Heart channel",m:'dim.'},
- {n:'廉泉',u:'liuhen-lianquan.html#open',p:'Liánquán · CV23',at:[[152.4,127.1]],f:[],tone:'',via:'任脈 · 古書未給它配音',viaEn:"on the Conception vessel; the books give it no note",m:'tacet 𝄐'}
+ {n:'湧泉',u:'liuhen-yongquan.html#open',p:'Yǒngquán · KI1',at:[[137.0,847.9],[183.0,847.9]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',viaEn:"on the Kidney channel",m:'Lento · pp'},
+ {n:'水泉',u:'liuhen-shuiquan.html#open',p:'Shuǐquán · KI5',at:[[146.7,815.2],[173.3,815.2]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',viaEn:"on the Kidney channel",m:''},
+ {n:'陰陵泉',u:'liuhen-yinlingquan.html#open',p:'Yīnlíngquán · SP9',at:[[144.2,627.3],[175.8,627.3]],f:[196.0],tone:'宮',via:'足太陰 · 藏脾',viaEn:"on the Spleen channel",m:'dolce'},
+ {n:'陽陵泉',u:'liuhen-yanglingquan.html#open',p:'Yánglíngquán · GB34',at:[[123.6,630.9],[196.4,630.9]],f:[246.94],tone:'角',via:'足少陽 · 肝合膽 · 藏肝',viaEn:"on the Gallbladder channel",m:'cresc.'},
+ {n:'曲泉',u:'liuhen-ququan.html#open',p:'Qūquán · LR8',at:[[149.1,604.2],[170.9,604.2]],f:[246.94],tone:'角',via:'足厥陰 · 藏肝',viaEn:"on the Liver channel",m:''},
+ {n:'天泉',u:'liuhen-tianquan.html#open',p:'Tiānquán · PC2',at:[[63.6,256.4],[254.5,260.6]],f:[293.66],tone:'徵',via:'手厥陰 · 心之包絡 · 藏心',viaEn:"on the Pericardium channel",m:'tenuto'},
+ {n:'極泉',u:'liuhen-jiquan.html#open',p:'Jíquán · HT1',at:[[74.5,240.0],[244.2,244.8]],f:[293.66],tone:'徵',via:'手少陰 · 藏心',viaEn:"on the Heart channel",m:'dim.'},
+ {n:'廉泉',u:'liuhen-lianquan.html#open',p:'Liánquán · CV23',at:[[160.0,106.7]],f:[],tone:'',via:'任脈 · 古書未給它配音',viaEn:"on the Conception vessel; the books give it no note",m:'tacet 𝄐'}
 ];
 const g=document.getElementById('pts'),card=document.getElementById('card');
 g.innerHTML=S.map((s,i)=>s.at.map(([x,y])=>`<circle class="halo" data-i="${i}" cx="${x}" cy="${y}" r="13"/><circle class="dot" data-i="${i}" cx="${x}" cy="${y}" r="3.6"/>`).join('')).join('');
