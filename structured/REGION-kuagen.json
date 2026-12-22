@@ -6,7 +6,7 @@
   "zh": "胯",
   "trad": "胯",
   "en": "Kua · hip",
-  "note": "林子里这一片的名字取自练习里的说法；《內經》里没有「胯」字（《靈樞》转录本程序检索 0 次，B）。Kroll p.253 胯：1 between the legs or thighs; crotch, groin. 2 hip-bone (A，原书照片)",
+  "note": "林子里这一片的名字取自练习里的说法；我们检索过的《靈樞》转录本里没有「胯」字（程序检索 0 次，B）。Kroll p.253 胯：1 between the legs or thighs; crotch, groin. 2 hip-bone (A，原书照片)",
   "former_name": "胯根 · Kua root（2026-12-20 前）"
  },
  "license": {
@@ -47,7 +47,7 @@
  "here": {
   "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
   "classical": [],
-  "classical_note": "《內經》里没有「胯」字。",
+  "classical_note": "我们检索过的《靈樞》转录本里没有「胯」字。",
   "traces": [
    {
     "trace_id": "T-KUAGEN-001",
