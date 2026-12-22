@@ -41,7 +41,7 @@ main{width:100%;max-width:560px;padding:0 16px;display:grid;grid-template-column
 body.live .dot.been:not(.on){fill:#5b3a2c}body.live .halo.been:not(.on){opacity:0}
 </style>
 <main>
-<div class="body"><img src="eight-springs-body.jpg" alt="" width="640" height="1940"><svg id="body" viewBox="0 0 320 970" role="img" aria-label="The body from the forest; ten valleys on it, from the feet to the head"><g id="pts"></g></svg></div>
+<div class="body"><img src="eight-springs-body-v2.jpg" alt="" width="640" height="1940"><svg id="body" viewBox="0 0 320 970" role="img" aria-label="The body from the forest; ten valleys on it, from the feet to the head"><g id="pts"></g></svg></div>
 <div class="ctl"><button id="play">Play</button></div>
 
 <style>
@@ -121,16 +121,16 @@ a{color:var(--glow)}
 <script>
 {
 const S=[
- {n:'足通谷',u:null,p:'Zútōnggǔ · BL66',at:[[126.0,922.0],[210.0,922.0]],f:[164.81],tone:'羽',via:'足太陽 · 腎合膀胱 · 藏腎',viaEn:"on the Bladder channel",m:'Adagio'},
- {n:'然谷',u:'liuhen-rangu.html',p:'Rángǔ · KI2',at:[[160.0,892.0],[176.0,892.0]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',viaEn:"on the Kidney channel",m:'Sotto voce'},
- {n:'陷谷',u:'liuhen-xiangu.html',p:'Xiàngǔ · ST43',at:[[138.0,934.0],[198.0,934.0]],f:[196.0],tone:'宮',via:'足陽明 · 脾合胃 · 藏脾',viaEn:"on the Stomach channel",m:'Cantabile'},
- {n:'漏谷',u:null,p:'Lòugǔ · SP7',at:[[150.0,792.0],[178.0,792.0]],f:[196.0],tone:'宮',via:'足太陰 · 藏脾',viaEn:"on the Spleen channel",m:'Leggero'},
- {n:'陰谷',u:'liuhen-yingu.html',p:'Yīngǔ · KI10',at:[[142.0,712.0],[186.0,712.0]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',viaEn:"on the Kidney channel",m:'Sostenuto'},
- {n:'前谷',u:null,p:'Qiángǔ · SI2',at:[[34.0,500.0],[276.0,500.0]],f:[293.66],tone:'徵',via:'手太陽 · 心合小腸 · 藏心',viaEn:"on the Small Intestine channel",m:'Animato'},
- {n:'合谷',u:null,p:'Hégǔ · LI4',at:[[46.0,480.0],[264.0,480.0]],f:[220.0],tone:'商',via:'手陽明 · 肺合大腸 · 藏肺',viaEn:"on the Large Intestine channel",m:'Forte'},
- {n:'陽谷',u:null,p:'Yánggǔ · SI5',at:[[36.0,456.0],[274.0,456.0]],f:[293.66],tone:'徵',via:'手太陽 · 心合小腸 · 藏心',viaEn:"on the Small Intestine channel",m:'Espressivo'},
- {n:'腹通谷',u:'liuhen-futonggu.html',p:'Fùtōnggǔ · KI20',at:[[148.0,395.0],[160.0,395.0]],f:[164.81],tone:'羽',via:'衝脈、足少陰之會 · 藏腎',viaEn:"where the Penetrating vessel meets the Kidney channel",m:'Calando'},
- {n:'率谷',u:'liuhen-shuaigu.html',p:'Shuàigǔ · GB8',at:[[124.0,58.0],[186.0,58.0]],f:[164.81,246.94],tone:'羽 角',via:'足太陽、少陽之會 · 藏腎 · 藏肝',viaEn:"where the Bladder and Gallbladder channels meet",m:'Fermata'}
+ {n:'足通谷',u:null,p:'Zútōnggǔ · BL66',at:[[125.5,852.7],[194.5,852.7]],f:[164.81],tone:'羽',via:'足太陽 · 腎合膀胱 · 藏腎',viaEn:"on the Bladder channel",m:'Adagio'},
+ {n:'然谷',u:'liuhen-rangu.html',p:'Rángǔ · KI2',at:[[152.7,831.5],[167.3,831.5]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',viaEn:"on the Kidney channel",m:'Sotto voce'},
+ {n:'陷谷',u:'liuhen-xiangu.html',p:'Xiàngǔ · ST43',at:[[133.3,841.8],[186.7,841.8]],f:[196.0],tone:'宮',via:'足陽明 · 脾合胃 · 藏脾',viaEn:"on the Stomach channel",m:'Cantabile'},
+ {n:'漏谷',u:null,p:'Lòugǔ · SP7',at:[[147.3,706.7],[170.3,706.7]],f:[196.0],tone:'宮',via:'足太陰 · 藏脾',viaEn:"on the Spleen channel",m:'Leggero'},
+ {n:'陰谷',u:'liuhen-yingu.html',p:'Yīngǔ · KI10',at:[[153.9,611.5],[166.1,611.5]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',viaEn:"on the Kidney channel",m:'Sostenuto'},
+ {n:'前谷',u:null,p:'Qiángǔ · SI2',at:[[34.6,437.3],[287.2,437.2]],f:[293.66],tone:'徵',via:'手太陽 · 心合小腸 · 藏心',viaEn:"on the Small Intestine channel",m:'Animato'},
+ {n:'合谷',u:null,p:'Hégǔ · LI4',at:[[12.1,393.1],[309.7,393.0]],f:[220.0],tone:'商',via:'手陽明 · 肺合大腸 · 藏肺',viaEn:"on the Large Intestine channel",m:'Forte'},
+ {n:'陽谷',u:null,p:'Yánggǔ · SI5',at:[[26.6,359.6],[294.6,361.7]],f:[293.66],tone:'徵',via:'手太陽 · 心合小腸 · 藏心',viaEn:"on the Small Intestine channel",m:'Espressivo'},
+ {n:'腹通谷',u:'liuhen-futonggu.html',p:'Fùtōnggǔ · KI20',at:[[153.9,252.7],[166.1,252.7]],f:[164.81],tone:'羽',via:'衝脈、足少陰之會 · 藏腎',viaEn:"where the Penetrating vessel meets the Kidney channel",m:'Calando'},
+ {n:'率谷',u:'liuhen-shuaigu.html',p:'Shuàigǔ · GB8',at:[[130.9,76.4],[189.1,76.4]],f:[164.81,246.94],tone:'羽 角',via:'足太陽、少陽之會 · 藏腎 · 藏肝',viaEn:"where the Bladder and Gallbladder channels meet",m:'Fermata'}
 ];
 
 const g=document.getElementById('pts'),card=document.getElementById('card');
