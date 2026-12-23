@@ -245,7 +245,7 @@ function follow(){const t=piece.currentTime;let i=-1;STEP.forEach((x,k)=>{if(t>=
   if(i!==last&&i>=0){last=i;show(i,1)} if((piece.ended||t>STEP[STEP.length-1]+4)&&last!==99){last=99;if(round===0)document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.add('on'));roundDone()}
   if(!piece.paused)raf=requestAnimationFrame(follow)}
 const WIDE=matchMedia('(min-aspect-ratio: 11/20)');
-/* 宽窗口：身体自己匀速往上升，泉在身体经过时亮起来（owner 12-23 07:16）。一条直线从 y=966 到 y=-20（坐标 0–970），用时 20.6 秒；这条直线是让八个泉亮起时离画面中心最远也只有 118 个单位的最佳直线。 */
+/* 宽窗口：身体自己匀速往上升，泉在身体经过时亮起来。一条直线从 y=966 到 y=-20（坐标 0–970），用时 20.6 秒；这条直线是让八个泉亮起时离画面中心最远也只有 118 个单位的最佳直线。 */
 const DR={a:966,b:-47.9,T:20.6};
 function pyOf(y){const H=innerWidth*.6*970/320;return innerHeight/2-y/970*H}
 function setPy(y,tt){const B=document.querySelector('.body');if(!WIDE.matches){B.style.removeProperty('--py');B.style.removeProperty('--tt');return}B.style.setProperty('--tt',tt+'s');B.style.setProperty('--py',pyOf(y)+'px')}
