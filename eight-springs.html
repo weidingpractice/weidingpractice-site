@@ -38,7 +38,6 @@ main{width:100%;max-width:560px;padding:0 16px;display:grid;grid-template-column
 .halo.been,body.doors .halo.been{opacity:.3;animation:none}
 body.immerse .body{position:fixed;inset:0;z-index:50;width:min(100vw,calc(100dvh*320/970));height:100dvh;margin:0 auto;background:transparent;transition:opacity 3s ease}body.immerse .body img{height:100%;width:100%;object-fit:contain}body.immerse::before{content:'';position:fixed;inset:0;z-index:49;background:var(--bg) url(eight-springs-canvas.jpg) center/cover no-repeat}body::after{content:'';position:absolute;left:0;right:0;top:0;height:100dvh;z-index:-1;background:var(--bg) url(eight-springs-canvas.jpg) center/cover no-repeat}.dao-sec[hidden]{display:none}body{background:transparent}
 body:not(.immerse) .ctl{margin-top:-76px;position:relative;z-index:3}body.immerse .body svg{pointer-events:none}body.immerse.r1 .body img.fg{opacity:1}body.immerse.r1 .body svg{opacity:0}body.immerse.r2 main{opacity:1;pointer-events:auto}body.immerse.r2 .body{opacity:0}.fin-txt{position:fixed;left:0;right:0;top:40%;z-index:52;text-align:center;padding:0 22px;opacity:0;pointer-events:none;transition:opacity 2.5s ease}.fin-txt .cue{font-size:21px;line-height:1.5;color:var(--ink)}.fin-txt .py{margin-top:10px;opacity:0;transition:opacity 2s ease 1.8s}body.fin .fin-txt .py{opacity:1}body.fin-out .fin-txt .py{transition-delay:0s}body.fin .fin-txt{opacity:1}body.fin-out .fin-txt{opacity:0}body:not(.immerse) .fin-txt{display:none}
-@media (min-aspect-ratio:11/20){.body{width:60vw!important;height:100dvh!important;overflow:hidden;margin-left:calc(50% - 30vw)!important}body.rewind .body{opacity:0!important;transition:opacity .6s ease!important}body.immerse .body{margin:0 auto!important}.body img.fg,.body img.cv,.body img.litc,.body svg,body.immerse .body img{position:absolute!important;left:0;top:0;width:100%!important;height:calc(60vw*970/320)!important;object-fit:fill;transform:translateY(var(--py,0px));transition:transform var(--tt,0s) linear,opacity 3s ease!important}body:not(.immerse) .ctl{margin-top:-76px}}
 .body img.litc{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;transition:opacity 1.8s ease;filter:brightness(2) saturate(1.18) sepia(.15);pointer-events:none}.body img.litc.on{opacity:.95}body.r1 .body img.litc,body.r2 .body img.litc{opacity:0}#pts{opacity:0}
 body.live .dot.been:not(.on){fill:#5b3a2c}body.live .halo.been:not(.on){opacity:0}
 </style>
@@ -247,7 +246,7 @@ let raf=0,last=-1;
 function follow(){const t=piece.currentTime;let i=-1;STEP.forEach((x,k)=>{if(t>=x)i=k});
   if(i!==last&&i>=0){last=i;show(i,1)} if((piece.ended||t>STEP[STEP.length-1]+4)&&last!==99){last=99;if(round===0)document.querySelectorAll('.dot,.halo,.litc').forEach(e=>e.classList.add('on'));roundDone()}
   if(!piece.paused)raf=requestAnimationFrame(follow)}
-const WIDE=matchMedia('(min-aspect-ratio: 11/20)');
+const WIDE={matches:false};/* 横屏、竖屏都不动（2026-12-23） */
 /* 宽窗口：身体自己匀速往上升，泉在身体经过时亮起来。一条直线从 y=966 到 y=-20（坐标 0–970），用时 20.6 秒；这条直线是让八个泉亮起时离画面中心最远也只有 118 个单位的最佳直线。 */
 const DR={a:966,b:-47.9,T:20.6};
 function pyOf(y){const H=innerWidth*.6*970/320;return innerHeight/2-y/970*H}
