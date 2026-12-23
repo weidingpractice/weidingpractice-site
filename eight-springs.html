@@ -38,6 +38,7 @@ main{width:100%;max-width:560px;padding:0 16px;display:grid;grid-template-column
 .halo.on{opacity:.22}
 .dot.been{fill:var(--glow)}
 .halo.been,body.doors .halo.been{opacity:.3;animation:none}
+body.immerse .body{position:fixed;inset:0;z-index:50;width:min(100vw,calc(100dvh*320/970));height:100dvh;margin:0 auto;background:var(--bg,#160f0f)}body.immerse .body img{height:100%;width:100%;object-fit:contain}body.immerse::before{content:'';position:fixed;inset:0;z-index:49;background:var(--bg,#160f0f)}
 body.live .dot.been:not(.on){fill:#5b3a2c}body.live .halo.been:not(.on){opacity:0}
 </style>
 <main>
@@ -224,7 +225,7 @@ const whole=new Float32Array(Math.ceil((END+TAIL)*SR));
 bow(whole,S.map((x,i)=>({at:STEP[i],dur:AR[i].d,f:x.f[0],a:AR[i]})).filter(n=>n.f),.07);
 mist(whole,S.map((x,i)=>({at:STEP[i],f:x.f[0]||0})));
 const FR=far(whole);pieces=[1,.4,.1].map((k,r)=>{const n=FR[0].length,L=new Float32Array(n),R=new Float32Array(n);for(let i=0;i<n;i++){const e=r===2?k*Math.max(0,1-i/n)*Math.max(0,1-i/n):k;L[i]=FR[0][i]*e;R[i]=FR[1][i]*e}return new Audio(wav([L,R]))});piece=pieces[0];single=S.map(x=>{if(!x.f.length)return null;const b=new Float32Array(Math.ceil(6*SR));x.f.forEach(f=>bow(b,[{at:0,dur:2.9,f,solo:1,a:AR[S.indexOf(x)]}],.07/Math.sqrt(x.f.length)));return new Audio(wav(far(b)))});
-piece.preload='auto';const C=document.querySelector('.ctl');pieces.forEach(pc=>{pc.addEventListener('playing',()=>C.classList.add('quiet'));pc.addEventListener('ended',()=>document.body.classList.remove('live'))});single.forEach(a=>a&&(a.preload='auto',a.addEventListener('ended',()=>document.body.classList.remove('live'))))}
+piece.preload='auto';const C=document.querySelector('.ctl');pieces.forEach(pc=>{pc.addEventListener('playing',()=>C.classList.add('quiet'));pc.addEventListener('ended',()=>document.body.classList.remove('live','immerse'))});single.forEach(a=>a&&(a.preload='auto',a.addEventListener('ended',()=>document.body.classList.remove('live'))))}
 setTimeout(build,60);
 /* 曲子在走的时候也点得到「In the forest」：链接只建一次，换卡片时不重建；它落到手机底栏下面就把页面往上推一点，但不推到最上面那个光点看不见 */
 const L=document.createElement('a');L.className='in';L.textContent='In the forest \u2192';L.hidden=true;
@@ -240,7 +241,7 @@ function follow(){const t=piece.currentTime;let i=-1;STEP.forEach((x,k)=>{if(t>=
   if(last!==99){last=99;done=1;document.getElementById('play').textContent='da capo';setTimeout(()=>{if(last===99&&!card.querySelector('.nb'))(card.classList.add('fade'),setTimeout(()=>{if(last!==99)return;card.classList.remove('fade');setCard('<div class="cue last nb">\u201cYou can always start from the next breath.\u201d</div><div class="py nb nb2">Austin Ince</div>',null);setTimeout(()=>{if(last===99){heard=true;document.body.classList.add('doors');document.querySelector('.ctl').classList.remove('quiet')}},7000)},0))},Math.max(0,((piece.duration||28)-piece.currentTime))*1000+600)}}
   if(!piece.paused)raf=requestAnimationFrame(follow)}
 function stop(){if(!piece)return;piece.pause();single.forEach(a=>a&&a.pause());cancelAnimationFrame(raf)}
-function play(){clearTimeout(resetT);build();try{window.scrollTo({top:0,behavior:'smooth'})}catch(e){}stop();if(done){round=done===2?0:round+1;done=false}document.body.classList.remove('r1','r2','end','doors');if(round)document.body.classList.add('r'+round);piece=pieces[round];if(round)setCard('',null);document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});last=-1;piece.currentTime=0;
+function play(){clearTimeout(resetT);document.body.classList.add('immerse');build();try{window.scrollTo({top:0,behavior:'smooth'})}catch(e){}stop();if(done){round=done===2?0:round+1;done=false}document.body.classList.remove('r1','r2','end','doors');if(round)document.body.classList.add('r'+round);piece=pieces[round];if(round)setCard('',null);document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});last=-1;piece.currentTime=0;
   piece.play().then(()=>{raf=requestAnimationFrame(follow)}).catch(()=>{card.querySelector('.note')&&(card.querySelector('.note').textContent='Sound could not start. Tap Play again.')})}
 document.getElementById('play').addEventListener('click',play);
 
