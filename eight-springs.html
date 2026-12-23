@@ -25,13 +25,11 @@ h1{font-weight:300;font-size:clamp(30px,8vw,46px);line-height:1.05;margin:0;lett
 h1 .zh{display:block;font-size:.8em;margin-top:6px;color:var(--glow)}
 .sub{color:var(--dim);font-size:15px;margin:10px 0 0}
 </style>
-<header>
-<h1>Eight Springs<span class="zh">八泉</span></h1>
-</header>
+
 
 <style>
 main{width:100%;max-width:560px;padding:0 16px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
-.body{position:relative;width:min(100%,calc(46dvh*320/970));margin:0 auto}.body img{width:100%;height:auto;display:block;-webkit-mask-image:radial-gradient(ellipse 70% 55% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 70% 55% at 50% 50%,#000 55%,transparent 100%)}.body svg{position:absolute;inset:0;width:100%;height:100%;touch-action:manipulation}
+.body{position:relative;width:min(100%,calc(100dvh*320/970));margin:0 auto}.body img.cv{position:absolute;inset:0;width:100%;height:100%;opacity:1!important}.body img.fg{position:relative;transition:opacity 3s ease}.body svg{transition:opacity 3s ease}.body img{width:100%;height:auto;display:block;-webkit-mask-image:radial-gradient(ellipse 70% 55% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 70% 55% at 50% 50%,#000 55%,transparent 100%)}.body svg{position:absolute;inset:0;width:100%;height:100%;touch-action:manipulation}
 .dot{fill:#5b3a2c;transition:fill .5s,r .5s;cursor:pointer}
 .dot.on{fill:var(--glow)}
 .halo{fill:var(--glow);opacity:0;transition:opacity 1.6s}
@@ -39,11 +37,16 @@ main{width:100%;max-width:560px;padding:0 16px;display:grid;grid-template-column
 .dot.been{fill:var(--glow)}
 .halo.been,body.doors .halo.been{opacity:.3;animation:none}
 body.immerse .body{position:fixed;inset:0;z-index:50;width:min(100vw,calc(100dvh*320/970));height:100dvh;margin:0 auto;background:var(--bg,#160f0f)}body.immerse .body img{height:100%;width:100%;object-fit:contain}body.immerse::before{content:'';position:fixed;inset:0;z-index:49;background:var(--bg,#160f0f)}
+body:not(.immerse) .ctl{margin-top:-76px;position:relative;z-index:3}body.immerse .body svg{pointer-events:none}body.immerse.r1 .body img.fg{opacity:1}body.immerse.r1 .body svg{opacity:0}body.immerse.r2 main{opacity:1;pointer-events:auto}body.immerse.r2 .body img.fg{opacity:0}body.immerse.r2 .body svg{opacity:0}.fin-txt{position:fixed;left:0;right:0;top:40%;z-index:52;text-align:center;padding:0 22px;opacity:0;pointer-events:none;transition:opacity 2.5s ease}.fin-txt .cue{font-size:21px;line-height:1.5;color:var(--ink)}.fin-txt .py{margin-top:10px}body.fin .fin-txt{opacity:1}body.fin-out .fin-txt{opacity:0}body:not(.immerse) .fin-txt{display:none}
 body.live .dot.been:not(.on){fill:#5b3a2c}body.live .halo.been:not(.on){opacity:0}
 </style>
 <main>
-<div class="body"><img src="eight-springs-body-v2.jpg" alt="" width="640" height="1940"><svg id="body" viewBox="0 0 320 970" role="img" aria-label="The body from the forest; eight springs on it, from the soles to the throat"><g id="pts"></g></svg></div>
+<div class="body"><img class="cv" src="eight-springs-canvas.jpg" alt="" width="640" height="1940"><img class="fg" src="eight-springs-body-v2.jpg" alt="" width="640" height="1940"><svg id="body" viewBox="0 0 320 970" role="img" aria-label="The body from the forest; eight springs on it, from the soles to the throat"><g id="pts"></g></svg></div>
 <div class="ctl"><button id="play">Play</button></div>
+<header>
+<h1>Eight Springs<span class="zh">八泉</span></h1>
+</header>
+<div class="fin-txt" aria-live="polite"><div class="cue last">“You can always start from the next breath.”</div><div class="py">Austin Ince</div></div>
 
 <style>
 .card{min-height:240px;border-top:1px solid var(--line);padding:10px 4px 8px;text-align:center}
@@ -69,13 +72,14 @@ header,main,footer{transition:opacity 3s ease}body.r2 header,body.r2 main,body.r
 body.r2 .body img,body.end .body img{opacity:0}body.r2 .body svg,body.end .body svg{opacity:0}
 body.end .ctl{visibility:hidden;pointer-events:none}
 body.end .body,body.end .ctl{display:none}body.end .dao-leaf{max-height:38dvh;width:auto;max-width:100%;margin-left:auto;margin-right:auto}
-.dao-leaf{width:100%;height:auto;display:block;margin:4px 0 6px}.dao{font-size:19px;line-height:2;letter-spacing:.06em;color:var(--ink);margin:4px 0 6px}.dao-src{color:var(--dim);font-size:12.5px;text-align:right;margin:0 0 14px}.dao-en{font-size:16px;line-height:1.8;color:var(--ink);text-align:left;margin:0 0 8px}.dao-en p{margin:0 0 10px}.dao-ours{color:var(--dim);font-size:10.5px;opacity:.45;text-align:right}
+.dao-sec{border-top:1px solid var(--line);padding:14px 4px 8px}.dao-leaf{width:100%;height:auto;display:block;margin:4px 0 6px}.dao{font-size:19px;line-height:2;letter-spacing:.06em;color:var(--ink);margin:4px 0 6px}.dao-src{color:var(--dim);font-size:12.5px;text-align:right;margin:0 0 14px}.dao-en{font-size:16px;line-height:1.8;color:var(--ink);text-align:left;margin:0 0 8px}.dao-en p{margin:0 0 10px}.dao-ours{color:var(--dim);font-size:10.5px;opacity:.45;text-align:right}
 </style>
 <template id="ddj"><div class="nb"><img class="dao-leaf" src="yuanye/laozi-siku-xia-029-030.jpg" alt="《老子道德經》王弼注，四库全书本下篇，扫描件第 29–30 页原叶：第四十八章" width="1196" height="805"><div class="dao-src zh">《老子》第四十八章</div><div class="dao-en" lang="en"><p>Pursuing learning, and day by day something is added.<br>Pursuing the Tao, and day by day something is dropped.<br>Dropped, and dropped again, coming to not-doing.<br>Not-doing, and nothing is left undone.</p></div><div class="dao-ours" lang="en">(Ours)</div></div></template>
 <section class="card" id="card" aria-live="polite">
 <div class="name zh">泉</div>
 <div class="py">quán · spring</div>
 </section>
+<section class="dao-sec"><div class="nb"><img class="dao-leaf" src="yuanye/laozi-siku-xia-029-030.jpg" alt="《老子道德經》王弼注，四库全书本下篇，扫描件第 29–30 页原叶：第四十八章" width="1196" height="805"><div class="dao-src zh">《老子》第四十八章</div><div class="dao-en" lang="en"><p>Pursuing learning, and day by day something is added.<br>Pursuing the Tao, and day by day something is dropped.<br>Dropped, and dropped again, coming to not-doing.<br>Not-doing, and nothing is left undone.</p></div><div class="dao-ours" lang="en">(Ours)</div></div></section>
 
 
 <style>
@@ -225,7 +229,7 @@ const whole=new Float32Array(Math.ceil((END+TAIL)*SR));
 bow(whole,S.map((x,i)=>({at:STEP[i],dur:AR[i].d,f:x.f[0],a:AR[i]})).filter(n=>n.f),.07);
 mist(whole,S.map((x,i)=>({at:STEP[i],f:x.f[0]||0})));
 const FR=far(whole);pieces=[1,.4,.1].map((k,r)=>{const n=FR[0].length,L=new Float32Array(n),R=new Float32Array(n);for(let i=0;i<n;i++){const e=r===2?k*Math.max(0,1-i/n)*Math.max(0,1-i/n):k;L[i]=FR[0][i]*e;R[i]=FR[1][i]*e}return new Audio(wav([L,R]))});piece=pieces[0];single=S.map(x=>{if(!x.f.length)return null;const b=new Float32Array(Math.ceil(6*SR));x.f.forEach(f=>bow(b,[{at:0,dur:2.9,f,solo:1,a:AR[S.indexOf(x)]}],.07/Math.sqrt(x.f.length)));return new Audio(wav(far(b)))});
-piece.preload='auto';const C=document.querySelector('.ctl');pieces.forEach(pc=>{pc.addEventListener('playing',()=>C.classList.add('quiet'));pc.addEventListener('ended',()=>document.body.classList.remove('live','immerse'))});single.forEach(a=>a&&(a.preload='auto',a.addEventListener('ended',()=>document.body.classList.remove('live'))))}
+piece.preload='auto';const C=document.querySelector('.ctl');pieces.forEach(pc=>{pc.addEventListener('playing',()=>C.classList.add('quiet'));pc.addEventListener('ended',()=>{document.body.classList.remove('live');onEnded()})});single.forEach(a=>a&&(a.preload='auto',a.addEventListener('ended',()=>document.body.classList.remove('live'))))}
 setTimeout(build,60);
 /* 曲子在走的时候也点得到「In the forest」：链接只建一次，换卡片时不重建；它落到手机底栏下面就把页面往上推一点，但不推到最上面那个光点看不见 */
 const L=document.createElement('a');L.className='in';L.textContent='In the forest \u2192';L.hidden=true;
@@ -237,9 +241,13 @@ function show(i,q){const s=S[i];document.body.classList.add('live');document.que
 let heard=false;
 let raf=0,last=-1;
 function follow(){const t=piece.currentTime;let i=-1;STEP.forEach((x,k)=>{if(t>=x)i=k});
-  if(i!==last&&i>=0){last=i;show(i,1)} if(piece.ended||t>STEP[STEP.length-1]+4){document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.add('on'));if(last!==99&&round>0){last=99;document.body.classList.add('doors');done=round===2?2:1;document.getElementById('play').textContent='al niente';if(round===1)setTimeout(()=>{if(round===1&&done)document.querySelector('.ctl').classList.remove('quiet')},2500);if(round===2){document.body.classList.remove('r2');document.body.classList.add('end');document.getElementById('play').textContent='play';setCard(document.getElementById('ddj').innerHTML,null);try{window.scrollTo(0,0)}catch(e){}clearTimeout(resetT);resetT=setTimeout(()=>{if(!document.body.classList.contains('end'))return;card.classList.add('fade');setTimeout(()=>{if(!document.body.classList.contains('end'))return;document.body.classList.remove('end','doors','live');document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});setCard(CARD0,null);card.classList.remove('fade');round=0;done=false;last=-1;document.querySelector('.ctl').classList.remove('quiet')},2000)},HOLD)}}
-  if(last!==99){last=99;done=1;document.getElementById('play').textContent='da capo';setTimeout(()=>{if(last===99&&!card.querySelector('.nb'))(card.classList.add('fade'),setTimeout(()=>{if(last!==99)return;card.classList.remove('fade');setCard('<div class="cue last nb">\u201cYou can always start from the next breath.\u201d</div><div class="py nb nb2">Austin Ince</div>',null);setTimeout(()=>{if(last===99){heard=true;document.body.classList.add('doors');document.querySelector('.ctl').classList.remove('quiet')}},7000)},0))},Math.max(0,((piece.duration||28)-piece.currentTime))*1000+600)}}
+  if(i!==last&&i>=0){last=i;show(i,1)} if((piece.ended||t>STEP[STEP.length-1]+4)&&last!==99){last=99;if(round===0)document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.add('on'))}
   if(!piece.paused)raf=requestAnimationFrame(follow)}
+let waiting=false;
+function onEnded(){if(!document.body.classList.contains('immerse'))return;if(round<2){done=1;waiting=true}else finale()}
+function finale(){document.body.classList.add('fin');clearTimeout(resetT);resetT=setTimeout(()=>{document.body.classList.add('fin-out');resetT=setTimeout(reset3,2600)},9000)}
+function reset3(){document.body.classList.remove('immerse','r1','r2','fin','fin-out','doors','live','end');document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});setCard(CARD0,null);round=0;done=false;last=-1;waiting=false;piece=pieces[0];document.querySelector('.ctl').classList.remove('quiet');try{window.scrollTo(0,0)}catch(e){}}
+document.addEventListener('click',()=>{if(waiting&&document.body.classList.contains('immerse')){waiting=false;play()}});
 function stop(){if(!piece)return;piece.pause();single.forEach(a=>a&&a.pause());cancelAnimationFrame(raf)}
 function play(){clearTimeout(resetT);document.body.classList.add('immerse');build();try{window.scrollTo({top:0,behavior:'smooth'})}catch(e){}stop();if(done){round=done===2?0:round+1;done=false}document.body.classList.remove('r1','r2','end','doors');if(round)document.body.classList.add('r'+round);piece=pieces[round];if(round)setCard('',null);document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});last=-1;piece.currentTime=0;
   piece.play().then(()=>{raf=requestAnimationFrame(follow)}).catch(()=>{card.querySelector('.note')&&(card.querySelector('.note').textContent='Sound could not start. Tap Play again.')})}
