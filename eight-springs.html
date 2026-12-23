@@ -36,8 +36,9 @@ main{width:100%;max-width:560px;padding:0 16px;display:grid;grid-template-column
 .halo.on{opacity:.22}
 .dot.been{fill:var(--glow)}
 .halo.been,body.doors .halo.been{opacity:.3;animation:none}
-body.immerse .body{position:fixed;inset:0;z-index:50;width:min(100vw,calc(100dvh*320/970));height:100dvh;margin:0 auto;background:var(--bg,#160f0f)}body.immerse .body img{height:100%;width:100%;object-fit:contain}body.immerse::before{content:'';position:fixed;inset:0;z-index:49;background:var(--bg,#160f0f)}
-body:not(.immerse) .ctl{margin-top:-76px;position:relative;z-index:3}body.immerse .body svg{pointer-events:none}body.immerse.r1 .body img.fg{opacity:1}body.immerse.r1 .body svg{opacity:0}body.immerse.r2 main{opacity:1;pointer-events:auto}body.immerse.r2 .body img.fg{opacity:0}body.immerse.r2 .body svg{opacity:0}.fin-txt{position:fixed;left:0;right:0;top:40%;z-index:52;text-align:center;padding:0 22px;opacity:0;pointer-events:none;transition:opacity 2.5s ease}.fin-txt .cue{font-size:21px;line-height:1.5;color:var(--ink)}.fin-txt .py{margin-top:10px}body.fin .fin-txt{opacity:1}body.fin-out .fin-txt{opacity:0}body:not(.immerse) .fin-txt{display:none}
+body.immerse .body{position:fixed;inset:0;z-index:50;width:min(100vw,calc(100dvh*320/970));height:100dvh;margin:0 auto;background:transparent;transition:opacity 3s ease}body.immerse .body img{height:100%;width:100%;object-fit:contain}body.immerse::before{content:'';position:fixed;inset:0;z-index:49;background:var(--bg) url(eight-springs-canvas.jpg) center/cover no-repeat}body::after{content:'';position:absolute;left:0;right:0;top:0;height:100dvh;z-index:-1;background:var(--bg) url(eight-springs-canvas.jpg) center/cover no-repeat}.dao-sec[hidden]{display:none}body{background:transparent}
+body:not(.immerse) .ctl{margin-top:-76px;position:relative;z-index:3}body.immerse .body svg{pointer-events:none}body.immerse.r1 .body img.fg{opacity:1}body.immerse.r1 .body svg{opacity:0}body.immerse.r2 main{opacity:1;pointer-events:auto}body.immerse.r2 .body{opacity:0}.fin-txt{position:fixed;left:0;right:0;top:40%;z-index:52;text-align:center;padding:0 22px;opacity:0;pointer-events:none;transition:opacity 2.5s ease}.fin-txt .cue{font-size:21px;line-height:1.5;color:var(--ink)}.fin-txt .py{margin-top:10px}body.fin .fin-txt{opacity:1}body.fin-out .fin-txt{opacity:0}body:not(.immerse) .fin-txt{display:none}
+@media (min-aspect-ratio:11/20){.body{width:71vw!important;height:100dvh!important;overflow:hidden;margin-left:calc(50% - 35.5vw)!important}body.immerse .body{margin:0 auto!important}.body img.fg,.body img.cv,.body svg,body.immerse .body img{position:absolute!important;left:0;top:0;width:100%!important;height:calc(71vw*970/320)!important;object-fit:fill;transform:translateY(var(--py,0px));transition:transform 2.6s ease,opacity 3s ease}body:not(.immerse) .ctl{margin-top:-76px}}
 body.live .dot.been:not(.on){fill:#5b3a2c}body.live .halo.been:not(.on){opacity:0}
 </style>
 <main>
@@ -79,7 +80,7 @@ body.end .body,body.end .ctl{display:none}body.end .dao-leaf{max-height:38dvh;wi
 <div class="name zh">泉</div>
 <div class="py">quán · spring</div>
 </section>
-<section class="dao-sec"><div class="nb"><img class="dao-leaf" src="yuanye/laozi-siku-xia-029-030.jpg" alt="《老子道德經》王弼注，四库全书本下篇，扫描件第 29–30 页原叶：第四十八章" width="1196" height="805"><div class="dao-src zh">《老子》第四十八章</div><div class="dao-en" lang="en"><p>Pursuing learning, and day by day something is added.<br>Pursuing the Tao, and day by day something is dropped.<br>Dropped, and dropped again, coming to not-doing.<br>Not-doing, and nothing is left undone.</p></div><div class="dao-ours" lang="en">(Ours)</div></div></section>
+<section class="dao-sec" id="daosec" hidden><div class="nb"><img class="dao-leaf" src="yuanye/laozi-siku-xia-029-030.jpg" alt="《老子道德經》王弼注，四库全书本下篇，扫描件第 29–30 页原叶：第四十八章" width="1196" height="805"><div class="dao-src zh">《老子》第四十八章</div><div class="dao-en" lang="en"><p>Pursuing learning, and day by day something is added.<br>Pursuing the Tao, and day by day something is dropped.<br>Dropped, and dropped again, coming to not-doing.<br>Not-doing, and nothing is left undone.</p></div><div class="dao-ours" lang="en">(Ours)</div></div></section>
 
 
 <style>
@@ -235,18 +236,22 @@ setTimeout(build,60);
 const L=document.createElement('a');L.className='in';L.textContent='In the forest \u2192';L.hidden=true;
 function setCard(h,u){[...card.childNodes].forEach(n=>{if(n!==L)n.remove()});card.insertAdjacentHTML('afterbegin',h);if(u){L.href=u;L.hidden=false;if(L.parentNode!==card)card.appendChild(L)}else L.hidden=true}
 function reveal(){requestAnimationFrame(()=>{if(L.hidden||L.parentNode!==card)return;const b=L.getBoundingClientRect(),room=(window.visualViewport?visualViewport.height:innerHeight)-96;if(b.bottom>room){const top=Math.min(...[...g.querySelectorAll('.halo')].map(e=>e.getBoundingClientRect().top)),y=scrollY+Math.min(b.bottom-room,Math.max(0,top-12));try{window.scrollTo({top:y,behavior:'smooth'})}catch(e){window.scrollTo(0,y)}}})}
-function show(i,q){const s=S[i];document.body.classList.add('live');document.querySelectorAll(`[data-i="${i}"]`).forEach(e=>e.dataset.lit='1');
+function show(i,q){const s=S[i];aim(i);document.body.classList.add('live');document.querySelectorAll(`[data-i="${i}"]`).forEach(e=>e.dataset.lit='1');
   document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.toggle('on',e.dataset.lit==='1'));
   if(round===0)setCard(`<div class="name zh">${s.n}</div><div class="py">${s.p}</div><div class="mark">${s.m||'&nbsp;'}</div><div class="note zh">${s.tone}</div><div class="via zh">${s.via}</div><div class="via" lang="en">${s.viaEn}</div>`,q?null:s.u);if(!q&&(!piece||piece.paused))reveal()}
 let heard=false;
 let raf=0,last=-1;
 function follow(){const t=piece.currentTime;let i=-1;STEP.forEach((x,k)=>{if(t>=x)i=k});
-  if(i!==last&&i>=0){last=i;show(i,1)} if((piece.ended||t>STEP[STEP.length-1]+4)&&last!==99){last=99;if(round===0)document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.add('on'))}
+  if(i!==last&&i>=0){last=i;show(i,1)} if((piece.ended||t>STEP[STEP.length-1]+4)&&last!==99){last=99;if(round===0)document.querySelectorAll('.dot,.halo').forEach(e=>e.classList.add('on'));roundDone()}
   if(!piece.paused)raf=requestAnimationFrame(follow)}
+const WIDE=matchMedia('(min-aspect-ratio: 11/20)');let aimAt=0;
+function aim(i){aimAt=i;const B=document.querySelector('.body');if(!WIDE.matches){B.style.removeProperty('--py');return}const ys=S[i].at.map(a=>a[1]),y=ys.reduce((a,b)=>a+b,0)/ys.length,H=innerWidth*.71*970/320,vh=innerHeight;let py=vh/2-y/970*H;py=Math.min(0,Math.max(vh-H,py));B.style.setProperty('--py',py+'px')}
+aim(0);addEventListener('resize',()=>aim(aimAt));
 let waiting=false;
-function onEnded(){if(!document.body.classList.contains('immerse'))return;if(round<2){done=1;waiting=true}else finale()}
+let cyc=0;function onEnded(){}
+function roundDone(){if(!document.body.classList.contains('immerse'))return;if(round<2){done=1;waiting=true}else finale()}
 function finale(){document.body.classList.add('fin');clearTimeout(resetT);resetT=setTimeout(()=>{document.body.classList.add('fin-out');resetT=setTimeout(reset3,2600)},9000)}
-function reset3(){document.body.classList.remove('immerse','r1','r2','fin','fin-out','doors','live','end');document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});setCard(CARD0,null);round=0;done=false;last=-1;waiting=false;piece=pieces[0];document.querySelector('.ctl').classList.remove('quiet');try{window.scrollTo(0,0)}catch(e){}}
+function reset3(){document.body.classList.remove('immerse','r1','r2','fin','fin-out','doors','live','end');document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});setCard(CARD0,null);round=0;done=false;last=-1;waiting=false;piece=pieces[0];aim(0);document.querySelector('.ctl').classList.remove('quiet');const second=cyc%2===1;cyc++;const D=document.getElementById('daosec');let to=document.querySelector('.ctl');if(second){D.hidden=false;to=D}requestAnimationFrame(()=>{const y=to.getBoundingClientRect().top+scrollY-12;try{window.scrollTo({top:y,behavior:'smooth'})}catch(e){window.scrollTo(0,y)}})}
 document.addEventListener('click',()=>{if(waiting&&document.body.classList.contains('immerse')){waiting=false;play()}});
 function stop(){if(!piece)return;piece.pause();single.forEach(a=>a&&a.pause());cancelAnimationFrame(raf)}
 function play(){clearTimeout(resetT);document.body.classList.add('immerse');build();try{window.scrollTo({top:0,behavior:'smooth'})}catch(e){}stop();if(done){round=done===2?0:round+1;done=false}document.body.classList.remove('r1','r2','end','doors');if(round)document.body.classList.add('r'+round);piece=pieces[round];if(round)setCard('',null);document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});last=-1;piece.currentTime=0;
