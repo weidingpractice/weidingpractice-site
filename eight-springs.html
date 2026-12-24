@@ -204,7 +204,7 @@ const ART={'Lento':{d:3.1,sw:.9},'Piano':{g:.45,br:.8},'Dolce':{g:.7,br:.6,vib:1
   'Legato':{gl:.8,d:2.6},'Tenuto':{d:3.0,g:1.15,acc:.25},'A tempo':{},'Fermata':{d:7.0,g:.95}};
 const PROF=[{d:3.1,sw:.9,g:.5,br:.8},{g:.5,br:.8},{g:.6,br:.6,vib:1.8,gl:.45},{g:.8,br:1},{g:1,br:1.1},{d:3.0,g:.95,acc:.25},{g:.6,br:.8},{d:7.0,g:0}];
 const AR=S.map((x,i)=>Object.assign({d:2.3,g:1,br:1,vib:1,gl:.24,acc:0,sw:0},PROF[i]||{}));
-/* 开幕前先静一会儿（owner 12-24）：按 Play 后 LEAD 秒才响第一个音、亮第一个泉 */const LEAD=3;const STEP=[];AR.reduce((t,a)=>(STEP.push(+t.toFixed(2)),t+a.d),LEAD);
+/* 开幕前先静一会儿：按 Play 后 LEAD 秒才响第一个音、亮第一个泉 */const LEAD=3;const STEP=[];AR.reduce((t,a)=>(STEP.push(+t.toFixed(2)),t+a.d),LEAD);
 const END=STEP[STEP.length-1]+AR[AR.length-1].d;
 /* 像二胡：弓拉出来的音慢慢长出来，音和音之间滑过去，音尾揉弦。旋律是这一页自己的八个音。 */
 function bow(buf,notes,gain){let ph=0;const n=buf.length,H=[1,.42,.22,.12,.06,.03],ease=u=>u<=0?0:u>=1?1:.5-.5*Math.cos(Math.PI*u);
