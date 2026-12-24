@@ -212,8 +212,8 @@ function touchFeel(p){ const r = el('circle', {cx:p[0], cy:p[1], r:6, class:'rip
 function notYet(p){ const t = el('text', {x:Math.min(Math.max(p[0], 330), 670), y:p[1] - 40, 'text-anchor':'middle', class:'note'}, fig); t.textContent = '这里 attention 还没落过'; setTimeout(() => t.remove(), 2700); }
 
 function tapAt(ev){ const p = at(ev); touchFeel(p);
-  if (document.body.classList.contains('walk')) return;
-  let hit = null, hd = Infinity; Object.values(PL).forEach(P => P.spots.forEach(q => { const s = ST(q), d = Math.hypot(s[0]-p[0], s[1]-p[1]); if (near(p, s, SPOT_R) && d < hd) { hd = d; hit = P; } })); if (hit) { openPoint(hit.id); return; }  /* 几处挨得近时，点离手指最近的那一处 */
+  const inWalk = document.body.classList.contains('walk');  /* 卡片开着时：只认亮着的地方，点到就换过去 */
+  let hit = null, hd = Infinity; Object.values(PL).forEach(P => P.spots.forEach(q => { const s = ST(q), d = Math.hypot(s[0]-p[0], s[1]-p[1]); if (near(p, s, SPOT_R) && d < hd) { hd = d; hit = P; } })); if (hit) { openPoint(hit.id); return; } if (inWalk) return;  /* 几处挨得近时，点离手指最近的那一处 */
   if (DARK.length) { let best = null, bd = 34; DARK.forEach(d => { const S = ST(d), r = Math.hypot(S[0]-p[0], S[1]-p[1]); if (r < bd) { bd = r; best = d; } }); if (best) { darkName(best[2]); return; } }
   notYet(p); }
 /* 走进去：岛先烘成两张图（亮底一张、暗纱一张），和点、名字一起放进一块「地」里；走动只挪这块地，不重画。
@@ -350,7 +350,7 @@ let layer = 1, first = null, posture = null, entered = null, sent = null;
 const SEEN = (() => { try { return JSON.parse(localStorage.getItem('wdseen') || '[]'); } catch (e) { return []; } })();
 function markSeen(){ fig.querySelectorAll('.spot').forEach(g => g.classList.toggle('seen', SEEN.indexOf(g.dataset.pid) >= 0)); document.body.classList.toggle('hasseen', SEEN.length > 0); }
 setTimeout(markSeen, 0); setTimeout(markSeen, 1500);
-function openPoint(pid){ if (document.body.classList.contains('walk')) return; supDone = false; if (NEXT) { nextLit(false); NEXT = ''; }
+function openPoint(pid){ if (document.body.classList.contains('walk')) { /* 2026-12-24：卡片开着时点另一处，直接换过去，不用先关 */ if (pid && PL[pid] && D && pid !== D.id && !openPoint.sw) { openPoint.sw = 1; closePoint(); setTimeout(() => { openPoint.sw = 0; openPoint(pid); }, 420); } return; } supDone = false; if (NEXT) { nextLit(false); NEXT = ''; }
   if ($('dark')) { $('dark').classList.remove('on'); if ($('dk')) $('dk').innerHTML = ''; }
   if (pid && PL[pid]) { D = PL[pid]; POINT = D.id; live = null; }
   if (SEEN.indexOf(D.id) < 0) { SEEN.push(D.id); try { localStorage.setItem('wdseen', JSON.stringify(SEEN)); } catch (e) {} } markSeen();
