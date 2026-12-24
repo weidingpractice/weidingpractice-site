@@ -204,7 +204,7 @@ const ART={'Lento':{d:3.1,sw:.9},'Piano':{g:.45,br:.8},'Dolce':{g:.7,br:.6,vib:1
   'Legato':{gl:.8,d:2.6},'Tenuto':{d:3.0,g:1.15,acc:.25},'A tempo':{},'Fermata':{d:7.0,g:.95}};
 const PROF=[{d:3.1,sw:.9,g:.5,br:.8},{g:.5,br:.8},{g:.6,br:.6,vib:1.8,gl:.45},{g:.8,br:1},{g:1,br:1.1},{d:3.0,g:.95,acc:.25},{g:.6,br:.8},{d:7.0,g:0}];
 const AR=S.map((x,i)=>Object.assign({d:2.3,g:1,br:1,vib:1,gl:.24,acc:0,sw:0},PROF[i]||{}));
-const STEP=[];AR.reduce((t,a)=>(STEP.push(+t.toFixed(2)),t+a.d),0);
+/* 开幕前先静一会儿：按 Play 后 LEAD 秒才响第一个音、亮第一个泉 */const LEAD=3;const STEP=[];AR.reduce((t,a)=>(STEP.push(+t.toFixed(2)),t+a.d),LEAD);
 const END=STEP[STEP.length-1]+AR[AR.length-1].d;
 /* 像二胡：弓拉出来的音慢慢长出来，音和音之间滑过去，音尾揉弦。旋律是这一页自己的八个音。 */
 function bow(buf,notes,gain){let ph=0;const n=buf.length,H=[1,.42,.22,.12,.06,.03],ease=u=>u<=0?0:u>=1?1:.5-.5*Math.cos(Math.PI*u);
@@ -274,7 +274,7 @@ function reset3(){const wasFree=document.body.classList.contains('free');documen
 document.addEventListener('click',()=>{if(waiting&&document.body.classList.contains('immerse')){waiting=false;play()}});
 function stop(){if(!piece)return;piece.pause();single.forEach(a=>a&&a.pause());cancelAnimationFrame(raf)}
 let rw=false;function play(){clearTimeout(resetT);rw=false;if(WIDE.matches&&document.body.classList.contains('immerse')&&round<1){rw=true;document.body.classList.add('rewind');setTimeout(()=>document.body.classList.remove('rewind'),720)}document.body.classList.add('immerse');build();if(!document.body.classList.contains('free')){try{window.scrollTo({top:0,behavior:'smooth'})}catch(e){}}stop();if(done){round=done===2?0:round+1;done=false}document.body.classList.remove('r1','r2','end','doors');if(round)document.body.classList.add('r'+round);piece=pieces[round];if(round)setCard('',null);document.querySelectorAll('[data-i]').forEach(e=>{e.dataset.lit='';e.classList.remove('on')});last=-1;piece.currentTime=0;
-  piece.play().then(()=>{raf=requestAnimationFrame(follow);if(round<2){if(rw)setTimeout(drift,650);else drift()}}).catch(()=>{card.querySelector('.note')&&(card.querySelector('.note').textContent='Sound could not start. Tap Play again.')})}
+  piece.play().then(()=>{raf=requestAnimationFrame(follow);if(round<2){setTimeout(drift,LEAD*1000+(rw?650:0))}}).catch(()=>{card.querySelector('.note')&&(card.querySelector('.note').textContent='Sound could not start. Tap Play again.')})}
 document.getElementById('play').addEventListener('click',play);
 
 g.addEventListener('click',e=>{const i=e.target.dataset&&e.target.dataset.i;if(i===undefined)return;stop();document.querySelectorAll(`[data-i="${i}"]`).forEach(x=>x.dataset.lit='1');show(+i);build();const a=single[+i];if(a){a.currentTime=0;a.play().catch(()=>{})};});
