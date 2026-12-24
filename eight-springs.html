@@ -186,7 +186,7 @@ const S=[
  {n:'曲泉',u:'liuhen-ququan.html#open',p:'Qūquán · LR8',at:[[149.1,604.2],[170.9,604.2]],f:[246.94],tone:'角',via:'足厥陰 · 藏肝',viaEn:"on the Liver channel",m:''},
  {n:'天泉',u:'liuhen-tianquan.html#open',p:'Tiānquán · PC2',at:[[63.6,256.4],[254.5,260.6]],f:[293.66],tone:'徵',via:'手厥陰 · 心之包絡 · 藏心',viaEn:"on the Pericardium channel",m:'tenuto'},
  {n:'極泉',u:'liuhen-jiquan.html#open',p:'Jíquán · HT1',at:[[74.5,240.0],[244.2,244.8]],f:[293.66],tone:'徵',via:'手少陰 · 藏心',viaEn:"on the Heart channel",m:'dim.'},
- {n:'廉泉',u:'liuhen-lianquan.html#open',p:'Liánquán · CV23',at:[[160.0,106.7]],f:[],tone:'',via:'任脈 · 古書未給它配音',viaEn:"on the Conception vessel; the books give it no note",m:'tacet 𝄐'}
+ {n:'廉泉',u:'liuhen-lianquan.html#open',p:'Liánquán · CV23',at:[[160.0,106.7]],f:[],tone:'',via:'任脈 · 少陰 · 兩讀並存，不配音',viaEn:"on the Conception vessel, or shaoyin; two readings, no note assigned",m:'tacet 𝄐'}
 ];
 const g=document.getElementById('pts'),card=document.getElementById('card');
 g.innerHTML=S.map((s,i)=>s.at.map(([x,y])=>`<circle class="halo" data-i="${i}" cx="${x}" cy="${y}" r="13"/><circle class="dot" data-i="${i}" cx="${x}" cy="${y}" r="3.6"/>`).join('')).join('');
