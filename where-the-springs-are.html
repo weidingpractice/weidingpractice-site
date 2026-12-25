@@ -49,7 +49,7 @@ body.done .end{opacity:1}
 .foot a{color:inherit}
 body:not(.idle):not(.done) .foot{display:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
-.find{position:fixed;left:0;right:0;top:73svh;bottom:calc(3svh + env(safe-area-inset-bottom,0px));padding:0 26px;overflow:auto;opacity:0;transition:opacity 2.4s ease;pointer-events:none;text-align:left}.find .h{font-size:12px;color:var(--dim);letter-spacing:.04em;margin-bottom:4px}.find p{margin:0;font-size:14px;line-height:1.65}body.a3 .body{height:44svh!important}body.a3 .find{opacity:1;pointer-events:auto}@media (max-height:720px){.find{top:72svh}.find p{font-size:13px;line-height:1.55}body.a3 .body{height:41svh!important}}</style>
+.find{position:fixed;left:0;right:0;top:62svh;bottom:calc(3svh + env(safe-area-inset-bottom,0px));padding:0 26px;overflow:auto;opacity:0;transition:opacity 2.4s ease;pointer-events:none;text-align:left}.find .h{font-size:12px;color:var(--dim);letter-spacing:.04em;margin-bottom:4px}.find p{margin:0;font-size:14px;line-height:1.65}body.a3 .body{height:34svh!important}body.a3 .find{opacity:1;pointer-events:auto}@media (max-height:720px){.find{top:61svh}.find p{font-size:13px;line-height:1.55}body.a3 .body{height:31svh!important}}.name .g{display:block;font-size:13px;color:var(--dim);letter-spacing:.04em;margin-top:2px}.find .im{font-size:15px;line-height:1.55;color:var(--ink);margin:0 0 4px}.find .im sup{font-size:.6em;color:var(--dim);margin-left:2px}.find .imb{font-size:11px;line-height:1.5;color:var(--dim);margin:0 0 12px}@media (max-height:720px){.name .g{font-size:12px}.find .im{font-size:14px}}</style>
 </head>
 <body class="idle">
 <div class="stage">
@@ -67,7 +67,7 @@ body:not(.idle):not(.done) .foot{display:none}
     <div class="l2" data-i="4"></div><div class="l2" data-i="5"></div><div class="l2" data-i="6"></div><div class="l2" data-i="7"></div>
   </div>
 </div>
-<div class="find" id="fd"><div class="h" id="fh"></div><p id="fp"></p></div>
+<div class="find" id="fd"><p class="im" lang="en"><span id="im"></span><sup>*</sup></p><p class="imb" lang="en">* The classical texts do not say this. It is our reading of the characters, not the reason for the name.</p><div class="h" id="fh"></div><p id="fp"></p></div>
 <div class="start">
   <div class="t zh">泉在哪里<small lang="en">Where the springs are</small></div>
   
@@ -86,6 +86,10 @@ const S=[['湧泉','Yongquan','足心','sole centre','KI1','Kidney channel · �
  ['天泉','Tianquan','腋窝边','armpit edge','PC2','Pericardium channel · 手厥陰',"把手臂举起来，放松，让腋窝空出来。另一只手的手指从腋窝往手肘的方向摸，大约三根手指那么宽的地方，有一个凹陷，按进去挺酸，差不多就是天泉。","Raise your arm and let it relax, so the armpit opens. Move the fingers of your other hand from the armpit towards the elbow. Stop about three fingers' width down. Feel for a hollow. Press in and notice the ache. That is roughly Tianquan."],
  ['極泉','Jiquan','腋窝正中','armpit centre','HT1','Heart channel · 手少陰',"腋窝正中。","The centre of the armpit."],
  ['廉泉','Lianquan','喉结上窝',"above Adam's apple",'CV23','Yin linking vessel · 陰維 and Conception vessel · 任脈',"下巴正中往下滑，大约一横指，会碰到一块横着的硬骨。手指按住它，咽一口口水，它会往上顶你的手指。在这块骨头上面、正中间，有一个软窝，差不多就是廉泉。","Slide a finger down from the middle of your chin, about one finger's width. Feel for a hard bone lying across. Press on it and swallow. Notice it push up against your finger. Find the soft hollow just above that bone, in the middle. That is roughly Lianquan."]];
+/* 逐字和意象句，照林子卡片（PL 的 gloss、image；边界句同 IMG_BOUNDARY） */
+const G=["湧 surge · 泉 spring", "水 water · 泉 spring", "陰 shade · 陵 mound · 泉 spring", "陽 sunlit · 陵 mound · 泉 spring", "曲 bend · 泉 spring", "天 top · 泉 spring", "極 utmost · 泉 spring", "廉 edge · 泉 spring"];
+const IM=["Where your sole meets the ground, water from deep in the earth comes up by itself.", "Below the inner anklebone, near the heel, a spring of water.", "A spring comes out at the shaded foot of the mound.", "A spring comes out at the sunlit foot of the mound.", "The spring enters at the bend of the knee.", "A spring at the top of the arm.", "In the hollow of the arm, at its utmost depth, a spring flows out.", "A spring that rises like a tide, where the throat's edge holds the tongue's root."];
+const IMB='The classical texts do not say this. It is our reading of the characters, not the reason for the name.';
 const EN=/[?&]lang=en\b/.test(location.search)||(!/[?&]lang=zh\b/.test(location.search)&&!/^zh/i.test(navigator.language||''));
 const FH=EN?'One person found it this way:':'有一个人是这样找到的：';
 const B=document.body,$=id=>document.getElementById(id),L=[...document.querySelectorAll('.l2')];
@@ -95,7 +99,7 @@ function ask(){clearT();const s=S[order[k]];L.forEach(l=>l.classList.remove('on'
   setTimeout(()=>{$('w').textContent=s[2];$('we').textContent=s[3];$('nm').innerHTML='';B.classList.add('q');phase='q'},k?700:200)}
 let T=[];function clearT(){T.forEach(clearTimeout);T=[]}
 function full(){clearT();B.classList.add('a2','a3');phase='a'}
-function answer(){const i=order[k],s=S[i];B.classList.remove('q');$('nm').innerHTML=s[0]+'<span class="l" lang="en">'+s[1]+' · '+s[4]+'</span><span class="c" lang="en">'+s[5]+'</span>';$('fh').textContent=FH;$('fp').textContent=EN?s[7]:s[6];$('fp').lang=EN?'en':'zh-Hans';L[i].classList.add('on');B.classList.add('a');phase='a1';T.push(setTimeout(()=>B.classList.add('a2'),3000));T.push(setTimeout(full,6500))}
+function answer(){const i=order[k],s=S[i];B.classList.remove('q');$('nm').innerHTML=s[0]+'<span class="l" lang="en">'+s[1]+' · '+s[4]+'</span><span class="g" lang="en">'+G[i]+'</span><span class="c" lang="en">'+s[5]+'</span>';$('im').textContent=IM[i];$('fh').textContent=FH;$('fp').textContent=EN?s[7]:s[6];$('fp').lang=EN?'en':'zh-Hans';L[i].classList.add('on');B.classList.add('a');phase='a1';T.push(setTimeout(()=>B.classList.add('a2'),3000));T.push(setTimeout(full,6500))}
 function finish(){clearT();B.classList.remove('q','a','a2','a3');$('w').textContent='';$('we').textContent='';setTimeout(()=>{L.forEach(l=>l.classList.add('on'));B.classList.add('done');phase='done'},700)}
 function begin(){B.classList.remove('idle','done');order=shuffle([0,1,2,3,4,5,6,7]);k=0;ask()}
 document.addEventListener('click',e=>{if(e.target.closest('a,button'))return;if(phase==='q')answer();else if(phase==='a1')full();else if(phase==='a'){k++;if(k<8)ask();else finish()}});
