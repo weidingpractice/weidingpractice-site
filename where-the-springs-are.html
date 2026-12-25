@@ -11,13 +11,13 @@
 html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:17px/1.55 var(--display);overflow:hidden;-webkit-tap-highlight-color:transparent}
 .zh{font-family:var(--body)}
 .stage{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center}
-.top{position:relative;height:25svh;width:100%;text-align:center;padding:0 24px}.wbox{position:absolute;left:0;right:0;top:calc(5svh + env(safe-area-inset-top,0px))}.slot{position:absolute;left:0;right:0;top:calc(15.5svh + env(safe-area-inset-top,0px));padding:0 24px}.slot>div{position:absolute;left:0;right:0;padding:0 24px}
+.top{position:relative;height:27svh;width:100%;text-align:center;padding:calc(4svh + env(safe-area-inset-top,0px)) 24px 0}.slot{position:relative;margin-top:10px}.slot>div{position:absolute;left:0;right:0;top:0}@media (max-height:720px){.word{font-size:24px}.word-en{margin-top:2px}.name{font-size:18px}.name .l,.name .c{font-size:12px}.top{height:29svh}.body{height:62svh!important}}
 .word{font-size:30px;letter-spacing:.14em;margin-right:-.14em;line-height:1.2;color:var(--glow);opacity:0;transition:opacity 1.4s ease}
 .word-en{font-size:14px;color:var(--dim);letter-spacing:.04em;margin-top:6px;opacity:0;transition:opacity 1.4s ease .2s}
 .ask{font-size:13px;color:var(--dim);letter-spacing:.06em;opacity:0;transition:opacity 1.4s ease .6s}
-.name{font-size:17px;color:var(--ink);letter-spacing:.06em;opacity:0;transition:opacity 1.6s ease}
-.name small{color:var(--dim);margin-left:.5em}
-body.q .word,body.q .word-en,body.q .ask{opacity:1}
+.name{font-size:22px;color:var(--ink);line-height:1.3;letter-spacing:.06em;opacity:0;transition:opacity 1.6s ease}
+.name .l{display:block;font-size:13px;color:var(--dim);letter-spacing:.04em;margin-top:4px}.name .c{display:block;font-size:13px;color:var(--dim);letter-spacing:.04em;margin-top:2px}
+body.q .word,body.q .word-en{opacity:1}
 body.a .word,body.a .word-en{opacity:1}
 body.a .name{opacity:1}
 .body{position:relative;height:65svh;aspect-ratio:900/1950;max-width:100vw;-webkit-mask-image:radial-gradient(ellipse 60% 52% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 60% 52% at 50% 50%,#000 62%,transparent 100%)}
@@ -56,7 +56,7 @@ body:not(.idle):not(.done) .foot{display:none}
   <div class="top">
     <div class="wbox"><div class="word zh" id="w"></div><div class="word-en" id="we" lang="en"></div></div>
     <div class="slot">
-      <div class="ask" id="ask">用手摸到它，感受一下，再点一下。<span lang="en" style="display:block">Touch it on yourself, feel it, then tap.</span></div>
+      
       <div class="name" id="nm"></div>
       <div class="end" id="end">八个泉都在这里。<span lang="en" style="display:block">All eight are here.</span></div>
     </div>
@@ -69,22 +69,22 @@ body:not(.idle):not(.done) .foot{display:none}
 </div>
 <div class="start">
   <div class="t zh">泉在哪里<small lang="en">Where the springs are</small></div>
-  <div class="how"><span>出现一个词，用手摸到自己身上那一块，感受一下；然后点一下，看是哪一泉。</span><span lang="en">A word appears. Find that place on yourself with your hand, and feel it. Then tap to see which spring it is.</span></div>
+  
 </div>
 <div class="go"><button id="go">begin</button></div>
 <div class="again"><button id="ag">again</button></div>
 <div class="foot"><a href="eight-springs.html">八泉 · Eight Springs</a> · 位置是示意，准的位置看林子里的找法 · positions are drawn for the eye; the way to find each is in the forest</div>
 <script>
 {
-/* 八泉，顺序同八泉页（遮罩 m0–m7）；词是 2026-12-25 定的，林子卡片上同一套 */
-const S=[['湧泉','Yongquan','足心','sole centre'],['水泉','Shuiquan','脚后跟内侧','inner heel'],['陰陵泉','Yinlingquan','膝下内侧','below inner knee'],['陽陵泉','Yanglingquan','膝外','outer knee'],
- ['曲泉','Ququan','膝内侧窝','inner knee'],['天泉','Tianquan','腋窝边','armpit edge'],['極泉','Jiquan','腋窝正中','armpit centre'],['廉泉','Lianquan','喉结上窝',"above Adam's apple"]];
+/* 八泉，顺序同八泉页（遮罩 m0–m7）；词、编号、经名和林子卡片上同一套（2026-12-25） */
+const S=[['湧泉','Yongquan','足心','sole centre','KI1','Kidney channel · 足少陰'],['水泉','Shuiquan','脚后跟内侧','inner heel','KI5','Kidney channel · 足少陰'],['陰陵泉','Yinlingquan','膝下内侧','below inner knee','SP9','Spleen channel · 足太陰'],['陽陵泉','Yanglingquan','膝外','outer knee','GB34','Gallbladder channel · 足少陽'],
+ ['曲泉','Ququan','膝内侧窝','inner knee','LR8','Liver channel · 足厥陰'],['天泉','Tianquan','腋窝边','armpit edge','PC2','Pericardium channel · 手厥陰'],['極泉','Jiquan','腋窝正中','armpit centre','HT1','Heart channel · 手少陰'],['廉泉','Lianquan','喉结上窝',"above Adam's apple",'CV23','Yin linking vessel · 陰維 and Conception vessel · 任脈']];
 const B=document.body,$=id=>document.getElementById(id),L=[...document.querySelectorAll('.l2')];
 let order=[],k=-1,phase='';
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function ask(){const s=S[order[k]];L.forEach(l=>l.classList.remove('on'));B.classList.remove('a');
   setTimeout(()=>{$('w').textContent=s[2];$('we').textContent=s[3];$('nm').innerHTML='';B.classList.add('q');phase='q'},k?700:200)}
-function answer(){const i=order[k],s=S[i];B.classList.remove('q');$('nm').innerHTML=s[0]+'<small lang="en">'+s[1]+'</small>';L[i].classList.add('on');B.classList.add('a');phase='a'}
+function answer(){const i=order[k],s=S[i];B.classList.remove('q');$('nm').innerHTML=s[0]+'<span class="l" lang="en">'+s[1]+' · '+s[4]+'</span><span class="c" lang="en">'+s[5]+'</span>';L[i].classList.add('on');B.classList.add('a');phase='a'}
 function finish(){B.classList.remove('q','a');$('w').textContent='';$('we').textContent='';setTimeout(()=>{L.forEach(l=>l.classList.add('on'));B.classList.add('done');phase='done'},700)}
 function begin(){B.classList.remove('idle','done');order=shuffle([0,1,2,3,4,5,6,7]);k=0;ask()}
 document.addEventListener('click',e=>{if(e.target.closest('a,button'))return;if(phase==='q')answer();else if(phase==='a'){k++;if(k<8)ask();else finish()}});
