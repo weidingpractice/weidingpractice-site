@@ -23,18 +23,19 @@ body.a .word,body.a .word-en{opacity:1}
 body.a .name{opacity:1}
 .body{position:relative;transition:height 2.4s ease;height:65svh;aspect-ratio:900/1950;max-width:100vw;-webkit-mask-image:radial-gradient(ellipse 60% 52% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 60% 52% at 50% 50%,#000 62%,transparent 100%)}
 .body img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.l2{position:absolute;inset:0;background:url(ten-valleys-portrait-lit.jpg?v=1) center/cover no-repeat;-webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;opacity:0;transition:opacity 1.8s ease;pointer-events:none}
+.l2{position:absolute;inset:0;background:url(ten-valleys-portrait-lit.jpg?v=2) center/cover no-repeat;-webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;opacity:0;transition:opacity 1.8s ease;pointer-events:none}
 .l2.on{opacity:.95}
-.l2[data-i="0"]{-webkit-mask-image:url(ten-valleys-portrait-m0.png?v=1);mask-image:url(ten-valleys-portrait-m0.png?v=1)}
-.l2[data-i="1"]{-webkit-mask-image:url(ten-valleys-portrait-m1.png?v=1);mask-image:url(ten-valleys-portrait-m1.png?v=1)}
-.l2[data-i="2"]{-webkit-mask-image:url(ten-valleys-portrait-m2.png?v=1);mask-image:url(ten-valleys-portrait-m2.png?v=1)}
-.l2[data-i="3"]{-webkit-mask-image:url(ten-valleys-portrait-m3.png?v=1);mask-image:url(ten-valleys-portrait-m3.png?v=1)}
-.l2[data-i="4"]{-webkit-mask-image:url(ten-valleys-portrait-m4.png?v=1);mask-image:url(ten-valleys-portrait-m4.png?v=1)}
-.l2[data-i="5"]{-webkit-mask-image:url(ten-valleys-portrait-m5.png?v=1);mask-image:url(ten-valleys-portrait-m5.png?v=1)}
-.l2[data-i="6"]{-webkit-mask-image:url(ten-valleys-portrait-m6.png?v=1);mask-image:url(ten-valleys-portrait-m6.png?v=1)}
-.l2[data-i="7"]{-webkit-mask-image:url(ten-valleys-portrait-m7.png?v=1);mask-image:url(ten-valleys-portrait-m7.png?v=1)}
-.l2[data-i="8"]{-webkit-mask-image:url(ten-valleys-portrait-m8.png?v=1);mask-image:url(ten-valleys-portrait-m8.png?v=1)}
-.l2[data-i="9"]{-webkit-mask-image:url(ten-valleys-portrait-m9.png?v=1);mask-image:url(ten-valleys-portrait-m9.png?v=1)}
+.body{transition:height 2.4s ease,filter 3.2s ease}body.all .body{filter:brightness(1.18)}
+.l2[data-i="0"]{-webkit-mask-image:url(ten-valleys-portrait-m0.png?v=2);mask-image:url(ten-valleys-portrait-m0.png?v=2)}
+.l2[data-i="1"]{-webkit-mask-image:url(ten-valleys-portrait-m1.png?v=2);mask-image:url(ten-valleys-portrait-m1.png?v=2)}
+.l2[data-i="2"]{-webkit-mask-image:url(ten-valleys-portrait-m2.png?v=2);mask-image:url(ten-valleys-portrait-m2.png?v=2)}
+.l2[data-i="3"]{-webkit-mask-image:url(ten-valleys-portrait-m3.png?v=2);mask-image:url(ten-valleys-portrait-m3.png?v=2)}
+.l2[data-i="4"]{-webkit-mask-image:url(ten-valleys-portrait-m4.png?v=2);mask-image:url(ten-valleys-portrait-m4.png?v=2)}
+.l2[data-i="5"]{-webkit-mask-image:url(ten-valleys-portrait-m5.png?v=2);mask-image:url(ten-valleys-portrait-m5.png?v=2)}
+.l2[data-i="6"]{-webkit-mask-image:url(ten-valleys-portrait-m6.png?v=2);mask-image:url(ten-valleys-portrait-m6.png?v=2)}
+.l2[data-i="7"]{-webkit-mask-image:url(ten-valleys-portrait-m7.png?v=2);mask-image:url(ten-valleys-portrait-m7.png?v=2)}
+.l2[data-i="8"]{-webkit-mask-image:url(ten-valleys-portrait-m8.png?v=2);mask-image:url(ten-valleys-portrait-m8.png?v=2)}
+.l2[data-i="9"]{-webkit-mask-image:url(ten-valleys-portrait-m9.png?v=2);mask-image:url(ten-valleys-portrait-m9.png?v=2)}
 .start,.again{position:fixed;left:0;right:0;text-align:center;z-index:5}
 .start{top:calc(4svh + env(safe-area-inset-top,0px));padding:0 28px}
 .start .t{font-size:22px;letter-spacing:.18em;margin-right:-.18em}
@@ -97,8 +98,9 @@ function ask(){clearT();const s=S[order[k]];L.forEach(l=>l.classList.remove('on'
 let T=[];function clearT(){T.forEach(clearTimeout);T=[]}
 function full(){clearT();B.classList.add('a2','a3');phase='a'}
 function answer(){const i=order[k],s=S[i];B.classList.remove('q');$('nm').innerHTML=s[0]+'<span class="l" lang="en">'+s[1]+' · '+s[4]+'</span><span class="g" lang="en">'+G[i]+'</span><span class="c" lang="en">'+s[5]+'</span>';$('im').textContent=IM[i];$('im').parentNode.style.display=$('imb').style.display=IM[i]?'':'none';$('fh').textContent=S[i][4]==='KI20'?FH2:FH;$('fp').textContent=EN?s[7]:s[6];$('fp').lang=EN?'en':'zh-Hans';L[i].classList.add('on');B.classList.add('a');phase='a1';T.push(setTimeout(()=>B.classList.add('a2'),3000));T.push(setTimeout(full,6500))}
-function finish(){clearT();B.classList.remove('q','a','a2','a3');$('w').textContent='';$('we').textContent='';setTimeout(()=>{L.forEach(l=>l.classList.add('on'));B.classList.add('done');phase='done'},700)}
-function begin(){B.classList.remove('idle','done');order=shuffle([0,1,2,3,4,5,6,7,8,9]);k=0;ask()}
+/* 一轮做完：十个谷从脚往头一个一个亮（顺序同十谷页的乐音顺序），全亮后身体再亮一点，然后出字 */
+function finish(){clearT();B.classList.remove('q','a','a2','a3');$('w').textContent='';$('we').textContent='';phase='reveal';L.forEach((l,i)=>T.push(setTimeout(()=>l.classList.add('on'),900+i*650)));T.push(setTimeout(()=>B.classList.add('all'),900+10*650+400));T.push(setTimeout(()=>{B.classList.add('done');phase='done'},900+10*650+2600))}
+function begin(){B.classList.remove('idle','done','all');order=shuffle([0,1,2,3,4,5,6,7,8,9]);k=0;ask()}
 document.addEventListener('click',e=>{if(e.target.closest('a,button'))return;if(phase==='q')answer();else if(phase==='a1')full();else if(phase==='a'){k++;if(k<10)ask();else finish()}});
 $('go').onclick=begin;$('ag').onclick=()=>{L.forEach(l=>l.classList.remove('on'));begin()};
 }
