@@ -643,6 +643,7 @@ Under each place, sentences from the classics and present-day words left by peop
 - 太谿 Taixi KI3: https://weidingpractice.com/liuhen-taixi.html · data: https://weidingpractice.com/structured/KI3.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=KI3
 - 復溜 Fuliu KI7: https://weidingpractice.com/liuhen-fuliu.html · data: https://weidingpractice.com/structured/KI7.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=KI7
 - 足通谷 Zutonggu BL66: https://weidingpractice.com/liuhen-zutonggu.html · data: https://weidingpractice.com/structured/BL66.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=BL66
+- 漏谷 Lougu SP7: https://weidingpractice.com/liuhen-lougu.html · data: https://weidingpractice.com/structured/SP7.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=SP7
 
 许可：我们自己的话 CC BY 4.0；林子里留下的原话 CC0；古书原叶的照片属于收藏它的图书馆，只作证据（见本文件开头）。
 Licences: our own words CC BY 4.0; the words people leave in the forest CC0; photographs of old book leaves belong to the libraries that keep them and are evidence only (see the top of this file).
