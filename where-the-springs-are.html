@@ -74,7 +74,7 @@ body:not(.idle):not(.done) .foot{display:none}
   
 </div>
 <div class="go"><button id="go">begin</button></div>
-<div class="again"><button id="ag">again</button></div>
+<div class="again"><button id="ls">listen</button><button id="ag">again</button></div>
 <div class="foot"><a href="eight-springs.html">八泉 · Eight Springs</a> · 位置是示意，准的位置看林子里的找法 · positions are drawn for the eye; the way to find each is in the forest</div>
 <script>
 {
@@ -102,8 +102,71 @@ let T=[];function clearT(){T.forEach(clearTimeout);T=[]}
 function full(){clearT();B.classList.add('a2','a3');phase='a'}
 function answer(){const i=order[k],s=S[i];B.classList.remove('q');$('nm').innerHTML=s[0]+'<span class="l" lang="en">'+s[1]+' · '+s[4]+'</span><span class="g" lang="en">'+G[i]+'</span><span class="c" lang="en">'+s[5]+'</span>';$('im').textContent=IM[i];$('fh').textContent=FH;$('fp').textContent=EN?s[7]:s[6];$('fp').lang=EN?'en':'zh-Hans';L[i].classList.add('on');B.classList.add('a');phase='a1';T.push(setTimeout(()=>B.classList.add('a2'),3000));T.push(setTimeout(full,6500))}
 function finish(){clearT();B.classList.remove('q','a','a2','a3');$('w').textContent='';$('we').textContent='';setTimeout(()=>{L.forEach(l=>l.classList.add('on'));B.classList.add('done');phase='done'},700)}
-function begin(){B.classList.remove('idle','done');order=shuffle([0,1,2,3,4,5,6,7]);k=0;ask()}
+function begin(){T.push(setTimeout(()=>{try{mbuild()}catch(e){}},2500));B.classList.remove('idle','done');order=shuffle([0,1,2,3,4,5,6,7]);k=0;ask()}
 document.addEventListener('click',e=>{if(e.target.closest('a,button'))return;if(phase==='q')answer();else if(phase==='a1')full();else if(phase==='a'){k++;if(k<8)ask();else finish()}});
+/* listen:begin */
+/* 听一遍：一轮做完，把作品的曲子完整放两遍——第一遍带名字，第二遍只有光和声音（曲子数据和合成照作品页） */
+const PS=[
+ {n:'湧泉',u:'liuhen-yongquan.html#open',p:'Yǒngquán · KI1',at:[[137.0,847.9],[183.0,847.9]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',viaEn:"on the Kidney channel",m:'Lento · pp'},
+ {n:'水泉',u:'liuhen-shuiquan.html#open',p:'Shuǐquán · KI5',at:[[146.7,815.2],[173.3,815.2]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',viaEn:"on the Kidney channel",m:''},
+ {n:'陰陵泉',u:'liuhen-yinlingquan.html#open',p:'Yīnlíngquán · SP9',at:[[144.2,627.3],[175.8,627.3]],f:[196.0],tone:'宮',via:'足太陰 · 藏脾',viaEn:"on the Spleen channel",m:'dolce'},
+ {n:'陽陵泉',u:'liuhen-yanglingquan.html#open',p:'Yánglíngquán · GB34',at:[[123.6,630.9],[196.4,630.9]],f:[246.94],tone:'角',via:'足少陽 · 肝合膽 · 藏肝',viaEn:"on the Gallbladder channel",m:'cresc.'},
+ {n:'曲泉',u:'liuhen-ququan.html#open',p:'Qūquán · LR8',at:[[149.1,604.2],[170.9,604.2]],f:[246.94],tone:'角',via:'足厥陰 · 藏肝',viaEn:"on the Liver channel",m:''},
+ {n:'天泉',u:'liuhen-tianquan.html#open',p:'Tiānquán · PC2',at:[[63.6,256.4],[254.5,260.6]],f:[293.66],tone:'徵',via:'手厥陰 · 心之包絡 · 藏心',viaEn:"on the Pericardium channel",m:'tenuto'},
+ {n:'極泉',u:'liuhen-jiquan.html#open',p:'Jíquán · HT1',at:[[74.5,240.0],[244.2,244.8]],f:[293.66],tone:'徵',via:'手少陰 · 藏心',viaEn:"on the Heart channel",m:'dim.'},
+ {n:'廉泉',u:'liuhen-lianquan.html#open',p:'Liánquán · CV23',at:[[160.0,106.7]],f:[],tone:'',via:'任脈 · 少陰 · 兩讀並存，不配音',viaEn:"on the Conception vessel, or shaoyin; two readings, no note assigned",m:'tacet 𝄐'}
+];
+let mp=null,MSTEP=[],pass=0,mraf=0,mlast=-1;const ACC=false;
+function mbuild(){if(mp)return;{const S=PS;
+const SR=44100,TAIL=4.5;
+/* 记号要在声音里做出来：Lento 慢、Piano 轻、Dolce 柔（暗一点、揉弦宽一点）、Forte 响（整个音都饱满，不在开头加重）、
+   Legato 连（从上一个音滑得更长）、Tenuto 撑满（略重）、A tempo 回原速、Fermata 停住、长长地延长。 */
+/* 音量变化用 0.6 秒慢慢过去，像弓压慢慢加上去，不一下子跳。 */
+const ART={'Lento':{d:3.1,sw:.9},'Piano':{g:.45,br:.8},'Dolce':{g:.7,br:.6,vib:1.8,gl:.45},'Forte':{g:1.3,br:1.12},
+  'Legato':{gl:.8,d:2.6},'Tenuto':{d:3.0,g:1.15,acc:.25},'A tempo':{},'Fermata':{d:7.0,g:.95}};
+const PROF=[{d:3.1,sw:.9,g:.5,br:.8},{g:.5,br:.8},{g:.6,br:.6,vib:1.8,gl:.45},{g:.8,br:1},{g:1,br:1.1},{d:3.0,g:.95,acc:.25},{g:.6,br:.8},{d:7.0,g:0}];
+const AR=S.map((x,i)=>Object.assign({d:2.3,g:1,br:1,vib:1,gl:.24,acc:0,sw:0},PROF[i]||{}));
+/* 开幕前先静一会儿：按 Play 后 LEAD 秒才响第一个音、亮第一个泉 */const LEAD=3;const STEP=[];AR.reduce((t,a)=>(STEP.push(+t.toFixed(2)),t+a.d),LEAD);
+const END=STEP[STEP.length-1]+AR[AR.length-1].d;
+/* 像二胡：弓拉出来的音慢慢长出来，音和音之间滑过去，音尾揉弦。旋律是这一页自己的八个音。 */
+function bow(buf,notes,gain){let ph=0;const n=buf.length,H=[1,.42,.22,.12,.06,.03],ease=u=>u<=0?0:u>=1?1:.5-.5*Math.cos(Math.PI*u);
+  for(let j=0;j<n;j++){const t=j/SR;let k=-1;for(let q=0;q<notes.length;q++)if(t>=notes[q].at)k=q;if(k<0)continue;
+    const N=notes[k],dt=t-N.at,stop=N.at+N.dur;if(t>stop)continue;
+    const A=N.a||{g:1,br:1,vib:1,gl:.24,acc:0,sw:0},prev=k>0?notes[k-1].f:N.f*.985,base=prev+(N.f-prev)*ease(dt/A.gl);
+    const f=base*(1+ease((dt-.5)/.8)*.0045*A.vib/Math.sqrt(Math.max(1,N.f/220))*Math.sin(6.2832*5.2*t));ph+=6.2832*f/SR;
+    const u=Math.min(1,dt/Math.max(.4,N.dur));const swell=(k===0||N.solo?ease(dt/(.5+A.sw)):1)*(1+A.acc*Math.exp(-dt/.22))*(.82+.18*Math.sin(Math.PI*Math.min(1,u*1.1)));
+    const tail=(k===notes.length-1||N.solo)?Math.min(1,(stop-t)/(N.solo?.6:2.2)):1;
+    const r=Math.max(1,N.f/220),soft=Math.pow(r,-.6);let v=0;for(let h=0;h<H.length;h++)v+=H[h]*Math.pow(A.br,h)*Math.pow(r,-1.6*h)*Math.sin(ph*(h+1));
+    const g0=k>0&&!N.solo?((notes[k-1].a||{g:1}).g):A.g,gNow=g0+(A.g-g0)*ease(dt/.6);buf[j]+=v*gain*gNow*swell*tail*soft}}
+/* 底下一层雾：一直垫着的低音（宮、徵），慢慢进、慢慢散 */
+function mist(buf,notes){const n=buf.length,ease=u=>u<=0?0:u>=1?1:.5-.5*Math.cos(Math.PI*u),D=[.997,1,1.003];
+  for(let j=0;j<n;j++){const t=j/SR,whole=ease(t/3)*Math.min(1,(n/SR-t)/4);let v=0;
+    for(const f of [98,146.83])for(const d of D)v+=.5*Math.sin(6.2832*f*d*t);
+    v*=.55*whole;
+    buf[j]+=v*.016}}
+/* 隔着水听：声音先变远（高音被水面和空气吃掉一点），再在湖面上散开，左右两边各自回响，尾巴拖得很长 */
+function lp(x,fc){const a=1-Math.exp(-6.2832*fc/SR);let y=0;const o=new Float32Array(x.length);for(let i=0;i<x.length;i++){y+=a*(x[i]-y);o[i]=y}return o}
+function hall(x,sp){const o=new Float32Array(x.length),pre=Math.floor(.05*SR),C=[1116,1188,1277,1356,1422,1491,1557,1617],A=[556,441,341,225];
+  C.forEach(c=>{const n=c+sp,b=new Float32Array(n);let k=0,z=0;for(let i=0;i<x.length;i++){const y=b[k];z=y*.45+z*.55;b[k]=(i>=pre?x[i-pre]:0)*.015+z*.76;o[i]+=y;k=(k+1)%n}});
+  A.forEach(a=>{const n=a+sp,b=new Float32Array(n);let k=0;for(let i=0;i<o.length;i++){const bv=b[k];b[k]=o[i]+bv*.5;o[i]=bv-o[i];k=(k+1)%n}});
+  return o}
+function far(x){const d=lp(lp(x,2000),2000),L=hall(d,0),R=hall(d,23);
+  const l=new Float32Array(x.length),r=new Float32Array(x.length);for(let i=0;i<x.length;i++){l[i]=d[i]*.6+L[i]*.8;r[i]=d[i]*.6+R[i]*.8}
+  let m=0;for(let i=0;i<x.length;i++)m=Math.max(m,Math.abs(l[i]),Math.abs(r[i]));const k=m>0?.98/m:1;for(let i=0;i<x.length;i++){l[i]*=k;r[i]*=k}return[l,r]}
+function wav([L,R]){const n=L.length,b=new ArrayBuffer(44+n*4),d=new DataView(b),w=(o,s)=>{for(let i=0;i<s.length;i++)d.setUint8(o+i,s.charCodeAt(i))};
+  w(0,'RIFF');d.setUint32(4,36+n*4,true);w(8,'WAVE');w(12,'fmt ');d.setUint32(16,16,true);d.setUint16(20,1,true);d.setUint16(22,2,true);
+  d.setUint32(24,SR,true);d.setUint32(28,SR*4,true);d.setUint16(32,4,true);d.setUint16(34,16,true);w(36,'data');d.setUint32(40,n*4,true);
+  for(let i=0;i<n;i++){d.setInt16(44+i*4,Math.max(-1,Math.min(1,L[i]))*32000,true);d.setInt16(46+i*4,Math.max(-1,Math.min(1,R[i]))*32000,true)}
+  return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))}
+
+const whole=new Float32Array(Math.ceil((END+TAIL)*SR));bow(whole,S.map((x,i)=>({at:STEP[i],dur:AR[i].d,f:x.f[0],a:AR[i]})).filter(n=>n.f),.07);S.forEach((x,i)=>x.f.slice(1).forEach(f=>bow(whole,[{at:STEP[i],dur:AR[i].d,f,solo:1,a:AR[i]}],.05)));mist(whole,S.map((x,i)=>({at:STEP[i],f:x.f[0]||0})));mp=new Audio(wav(far(whole)));mp.preload='auto';MSTEP=STEP;mp.addEventListener('ended',mnext)}}
+function mtick(){const t=mp.currentTime;let i=-1;MSTEP.forEach((x,j)=>{if(t>=x)i=j});if(i!==mlast&&i>=0){mlast=i;if(ACC)L[i].classList.add('on');else L.forEach((l,j)=>l.classList.toggle('on',j===i));if(pass===1){const s=S[i];$('nm').innerHTML=s[0]+'<span class="l" lang="en">'+s[1]+' · '+s[4]+'</span>';B.classList.add('a')}}if(!mp.paused&&!mp.ended)mraf=requestAnimationFrame(mtick)}
+function mgo(){L.forEach(l=>l.classList.remove('on'));mlast=-1;mp.currentTime=0;mp.play().then(()=>{mraf=requestAnimationFrame(mtick)}).catch(mend)}
+function mstart(){try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}mbuild();clearT();pass=1;phase='listen';B.classList.remove('done','all','a','a2','a3');B.classList.add('lp');$('nm').innerHTML='';mgo()}
+function mnext(){cancelAnimationFrame(mraf);if(pass===1){pass=2;B.classList.remove('a');T.push(setTimeout(()=>{$('nm').innerHTML='';mgo()},2500))}else mend()}
+function mend(){cancelAnimationFrame(mraf);pass=0;B.classList.remove('lp','a');$('nm').innerHTML='';L.forEach(l=>l.classList.add('on'));B.classList.add('done','all');phase='done'}
+$('ls').onclick=mstart;
+/* listen:end */
 $('go').onclick=begin;$('ag').onclick=()=>{L.forEach(l=>l.classList.remove('on'));begin()};
 }
 </script>
