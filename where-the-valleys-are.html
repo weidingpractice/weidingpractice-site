@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" translate="no">
+<head>
+<meta charset="utf-8"><link rel="stylesheet" href="fonts.css?v=eaa36c82">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>谷在哪里 · Where the valleys are</title>
+<meta name="description" content="A little game: find a valley in your body. 在你身上找一个谷。"><meta property="og:type" content="website"><meta property="og:url" content="https://weidingpractice.com/where-the-valleys-are.html"><meta property="og:title" content="Where the valleys are · 谷在哪里"><meta property="og:description" content="A little game: find a valley in your body. 在你身上找一个谷。"><meta property="og:image" content="https://weidingpractice.com/gallery/where-the-valleys-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:dark;--bg:#381a17;--ink:#efe3d6;--dim:#9c8a7c;--glow:#f2c890;--line:rgba(239,227,214,.14)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:17px/1.55 var(--display);overflow:hidden;-webkit-tap-highlight-color:transparent}
+.zh{font-family:var(--body)}
+.stage{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center}
+.top{position:relative;height:27svh;width:100%;text-align:center;padding:calc(4svh + env(safe-area-inset-top,0px)) 24px 0}.slot{position:relative;margin-top:10px}.slot>div{position:absolute;left:0;right:0;top:0}@media (max-height:720px){.word{font-size:24px}.word-en{margin-top:2px}.name{font-size:18px}.name .l,.name .c{font-size:12px}.top{height:29svh}.body{height:62svh!important}}
+.word{font-size:30px;letter-spacing:.14em;margin-right:-.14em;line-height:1.2;color:var(--glow);opacity:0;transition:opacity 1.4s ease}
+.word-en{font-size:14px;color:var(--dim);letter-spacing:.04em;margin-top:6px;opacity:0;transition:opacity 1.4s ease .2s}
+.ask{font-size:13px;color:var(--dim);letter-spacing:.06em;opacity:0;transition:opacity 1.4s ease .6s}
+.name{font-size:22px;color:var(--ink);line-height:1.3;letter-spacing:.06em;opacity:0;transition:opacity 2.4s ease}
+.name .c{opacity:0;transition:opacity 2.4s ease}body.a2 .name .c{opacity:1}.name .l{display:block;font-size:13px;color:var(--dim);letter-spacing:.04em;margin-top:4px}.name .c{display:block;font-size:13px;color:var(--dim);letter-spacing:.04em;margin-top:2px}
+body.q .word,body.q .word-en{opacity:1}
+body.a .word,body.a .word-en{opacity:1}
+body.a .name{opacity:1}
+.body{position:relative;transition:height 2.4s ease;height:65svh;aspect-ratio:900/1950;max-width:100vw;-webkit-mask-image:radial-gradient(ellipse 60% 52% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 60% 52% at 50% 50%,#000 62%,transparent 100%)}
+.body img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.l2{position:absolute;inset:0;background:url(ten-valleys-portrait-lit.jpg?v=1) center/cover no-repeat;-webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;opacity:0;transition:opacity 1.8s ease;pointer-events:none}
+.l2.on{opacity:.95}
+.l2[data-i="0"]{-webkit-mask-image:url(ten-valleys-portrait-m0.png?v=1);mask-image:url(ten-valleys-portrait-m0.png?v=1)}
+.l2[data-i="1"]{-webkit-mask-image:url(ten-valleys-portrait-m1.png?v=1);mask-image:url(ten-valleys-portrait-m1.png?v=1)}
+.l2[data-i="2"]{-webkit-mask-image:url(ten-valleys-portrait-m2.png?v=1);mask-image:url(ten-valleys-portrait-m2.png?v=1)}
+.l2[data-i="3"]{-webkit-mask-image:url(ten-valleys-portrait-m3.png?v=1);mask-image:url(ten-valleys-portrait-m3.png?v=1)}
+.l2[data-i="4"]{-webkit-mask-image:url(ten-valleys-portrait-m4.png?v=1);mask-image:url(ten-valleys-portrait-m4.png?v=1)}
+.l2[data-i="5"]{-webkit-mask-image:url(ten-valleys-portrait-m5.png?v=1);mask-image:url(ten-valleys-portrait-m5.png?v=1)}
+.l2[data-i="6"]{-webkit-mask-image:url(ten-valleys-portrait-m6.png?v=1);mask-image:url(ten-valleys-portrait-m6.png?v=1)}
+.l2[data-i="7"]{-webkit-mask-image:url(ten-valleys-portrait-m7.png?v=1);mask-image:url(ten-valleys-portrait-m7.png?v=1)}
+.l2[data-i="8"]{-webkit-mask-image:url(ten-valleys-portrait-m8.png?v=1);mask-image:url(ten-valleys-portrait-m8.png?v=1)}
+.l2[data-i="9"]{-webkit-mask-image:url(ten-valleys-portrait-m9.png?v=1);mask-image:url(ten-valleys-portrait-m9.png?v=1)}
+.start,.again{position:fixed;left:0;right:0;text-align:center;z-index:5}
+.start{top:calc(4svh + env(safe-area-inset-top,0px));padding:0 28px}
+.start .t{font-size:22px;letter-spacing:.18em;margin-right:-.18em}
+.start .t small{display:block;font-size:13px;letter-spacing:.08em;color:var(--dim);margin-top:4px}
+.start .how{font-size:14px;color:var(--dim);margin-top:12px;line-height:1.7}
+.start .how span{display:block}
+button{font:inherit;font-size:14px;letter-spacing:.28em;text-transform:lowercase;color:var(--dim);background:none;border:0;padding:12px 18px;cursor:pointer}
+.go{position:fixed;left:0;right:0;bottom:calc(5svh + env(safe-area-inset-bottom,0px));text-align:center;z-index:5}
+body:not(.idle) .start,body:not(.idle) .go{display:none}
+.again{bottom:calc(5svh + env(safe-area-inset-bottom,0px));display:none}
+body.done .again{display:block}
+.end{font-size:14px;color:var(--dim);letter-spacing:.06em;opacity:0;transition:opacity 2s ease 1s}
+body.done .end{opacity:1}
+.foot{position:fixed;left:0;right:0;bottom:calc(1svh + env(safe-area-inset-bottom,0px));text-align:center;font-size:10.5px;line-height:1.5;padding:0 20px;color:var(--dim);opacity:.55}
+.foot a{color:inherit}
+body:not(.idle):not(.done) .foot{display:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.find{position:fixed;left:0;right:0;top:62svh;bottom:calc(3svh + env(safe-area-inset-bottom,0px));padding:0 26px;overflow:auto;opacity:0;transition:opacity 2.4s ease;pointer-events:none;text-align:left}.find .h{font-size:12px;color:var(--dim);letter-spacing:.04em;margin-bottom:4px}.find p{margin:0;font-size:14px;line-height:1.65}body.a3 .body{height:34svh!important}body.a3 .find{opacity:1;pointer-events:auto}@media (max-height:720px){.find{top:61svh}.find p{font-size:13px;line-height:1.55}body.a3 .body{height:31svh!important}}.name .g{display:block;font-size:13px;color:var(--dim);letter-spacing:.04em;margin-top:2px}.find .im{font-size:15px;line-height:1.55;color:var(--ink);margin:0 0 4px}.find .im sup{font-size:.6em;color:var(--dim);margin-left:2px}.find .imb{font-size:11px;line-height:1.5;color:var(--dim);margin:0 0 12px}@media (max-height:720px){.name .g{font-size:12px}.find .im{font-size:14px}}</style>
+</head>
+<body class="idle">
+<div class="stage">
+  <div class="top">
+    <div class="wbox"><div class="word zh" id="w"></div><div class="word-en" id="we" lang="en"></div></div>
+    <div class="slot">
+      
+      <div class="name" id="nm"></div>
+      <div class="end" id="end">十个谷都在这里。<span lang="en" style="display:block">All ten are here.</span></div>
+    </div>
+  </div>
+  <div class="body" id="bd">
+    <img src="eight-springs-portrait.jpg?v=7" alt="一个身体，十谷的位置会一个一个亮起来（位置是示意，不是量出来的）">
+    <div class="l2" data-i="0"></div><div class="l2" data-i="1"></div><div class="l2" data-i="2"></div><div class="l2" data-i="3"></div>
+    <div class="l2" data-i="4"></div><div class="l2" data-i="5"></div><div class="l2" data-i="6"></div><div class="l2" data-i="7"></div><div class="l2" data-i="8"></div><div class="l2" data-i="9"></div>
+  </div>
+</div>
+<div class="find" id="fd"><p class="im" lang="en"><span id="im"></span><sup>*</sup></p><p class="imb" id="imb" lang="en">* The classical texts do not say this. It is our reading of the characters, not the reason for the name.</p><div class="h" id="fh"></div><p id="fp"></p></div>
+<div class="start">
+  <div class="t zh">谷在哪里<small lang="en">Where the valleys are</small></div>
+  
+</div>
+<div class="go"><button id="go">begin</button></div>
+<div class="again"><button id="ag">again</button></div>
+<div class="foot"><a href="ten-valleys.html">十谷 · Ten Valleys</a> · 位置是示意，准的位置看林子里的找法 · positions are drawn for the eye; the way to find each is in the forest</div>
+<script>
+{
+/* 十谷，顺序同十谷页（遮罩 m0–m9）；词、编号、经名、找法、逐字、意象句取自 structured/*.json（2026-12-26） */
+const S=[["足通谷", "Zutonggu", "小脚趾外侧", "outer little toe", "BL66", "Bladder channel · 足太陽", "坐在地上，散盘坐。用中指先摸到小脚趾根部那块最大的骨头，再往小脚趾尖的方向挪一点点，手指陷进一个凹陷里，差不多就是足通谷。", "Sit cross-legged on the floor. Use your middle finger. Find the biggest bone at the base of the little toe. Slide a little towards the tip of the little toe. Your finger sinks into a hollow. That is roughly Zutonggu."], ["然谷", "Rangu", "足弓内侧", "inner arch", "KI2", "Kidney channel · 足少陰", "翘二郎腿。在翘起那只脚的踝骨前下方，用大拇指摸到一块凸出来的大骨头，非常明显。从它往大脚趾和脚心的方向稍稍一摸，沿着骨头有一个窝。差不多就是然谷。", "Sit and cross one leg over the other. Use your thumb on the raised foot. Find the large bone that sticks out in front of and below the anklebone. Notice how clearly it stands out. Feel from it a little towards the big toe and the sole. Follow the bone to a hollow. That is roughly Rangu."], ["陷谷", "Xiangu", "二三趾缝后", "behind the 2nd–3rd toe gap", "ST43", "Stomach channel · 足陽明", "勾脚。用中指在第二、第三脚趾之间的缝里，往脚踝的方向摸，过了脚趾根的关节，再往脚踝那边一点，有一个窝。差不多就是陷谷。", "Draw your foot up towards your shin. Use your middle finger in the gap between the second and third toes. Slide towards the ankle. Pass the joint at the base of the toes. Move a little further towards the ankle. Feel for a hollow. That is roughly Xiangu."], ["漏谷", "Lougu", "小腿内侧", "inner shin", "SP7", "Spleen channel · 足太陰", "用大拇指，从脚踝内侧凸出来的那块大骨头，贴着小腿骨的边往上摸，到不到小腿一半高的地方，有一个窝。差不多就是漏谷。", "Use your thumb. Start at the inner anklebone. Slide up along the inner edge of the shin bone. Stop a little below halfway up the lower leg. Feel for a hollow. That is roughly Lougu."], ["陰谷", "Yingu", "膝内两筋间", "between inner knee cords", "KI10", "Kidney channel · 足少陰", "腿弯着。用对侧手的中指，卡在膝盖内侧两条筋当中。腿一屈一伸，指头底下是一个窝，差不多一个指头大。差不多就是陰谷。", "Bend your knee. Place the middle finger of the opposite hand between the two cords on the inner side of the knee. Bend and straighten the leg. Under the fingertip is a hollow, about one finger wide. That is roughly Yingu."], ["前谷", "Qiangu", "小指根外侧", "outer little finger base", "SI2", "Small Intestine channel · 手太陽", "用食指，先摸到另一只手小指根部的关节，往小指尖的方向一点点，靠小指外侧那条边，有一个凹陷。差不多就是前谷。", "Use the index finger. Find the knuckle at the base of the little finger of your other hand. Slide a little towards the tip of the little finger. Stay on its outer edge. Feel for a hollow. That is roughly Qiangu."], ["合谷", "Hegu", "虎口", "thumb web", "LI4", "Large Intestine channel · 手陽明", "虎口。", "The web between the thumb and index finger."], ["陽谷", "Yanggu", "手腕外侧", "outer wrist", "SI5", "Small Intestine channel · 手太陽", "手背朝上。用另一只手的食指，从小指根部沿着手掌靠小指那一侧的边往手腕滑，在碰到手腕上那块圆圆凸出来的骨头之前，有一个小凹陷。差不多就是陽谷。", "Turn your hand palm down. Use the index finger of your other hand. Start at the base of the little finger. Slide along the little-finger edge of the palm towards the wrist. Stop just before the round bone that sticks out at the wrist. Feel for a small hollow. That is roughly Yanggu."], ["腹通谷", "Futonggu", "上腹正中两旁", "upper belly, either side of the midline", "KI20", "Penetrating vessel · 衝脈 and Kidney channel · 足少陰", "在胸骨最下端的小尖和肚脐之间，从小尖往下三分之一多一点的地方，贴着正中线两旁，左右各一处。", "Between the lowest tip of the breastbone and the navel, a little more than a third of the way down from the tip, close beside the midline: one on each side."], ["率谷", "Shuaigu", "耳上发里", "in the hair above the ear", "GB8", "Bladder channel · 足太陽 and Gallbladder channel · 足少陽", "把食指、中指、无名指放在耳朵上方的头发里。上下两排牙齿完全闭合，咬紧一点，停一两秒，手指底下会鼓起来一片，大约两指宽。在鼓起来的这一片里，有一个小窝。差不多就是率谷。", "Rest your index, middle and ring fingers in the hair just above the ear. Close your teeth fully. Clench a little and hold for a second or two. Feel a patch about two fingers wide swell under your fingers. Find a small hollow in it. That is roughly Shuaigu."]];
+const G=["足 foot · 通 a way through · 谷 valley", "然 burning · 谷 valley", "陷 sunken · 谷 valley", "漏 leak · 谷 valley", "陰 shade · 谷 valley", "前 front · 谷 valley", "合 meeting · 谷 valley", "陽 sunlit · 谷 valley", "腹 belly · 通 a way through · 谷 valley", "率 net · 谷 valley"];
+const IM=["In the foot, a valley you can pass through.", "A valley where the water runs and a fire burns beneath.", "A sunken valley between the bones of the foot.", "A valley where water leaks through.", "A valley on the shaded side, where the knee folds.", "In front of the knuckle, a valley.", "", "On the sunlit side of the wrist, a valley.", "In the belly, a valley you can pass through.", "A net cast over the valley."];
+const IMB='The classical texts do not say this. It is our reading of the characters, not the reason for the name.';
+const EN=/[?&]lang=en\b/.test(location.search)||(!/[?&]lang=zh\b/.test(location.search)&&!/^zh/i.test(navigator.language||''));
+const FH=EN?'One person found it this way:':'有一个人是这样找到的：';
+/* 腹通谷的找法是按古书推出的方位，没有人摸到（structured/KI20.json FTF1 origin），这一题换这一行 */
+const FH2=EN?'Worked out from the old texts:':'按古书推出来的位置：';
+const B=document.body,$=id=>document.getElementById(id),L=[...document.querySelectorAll('.l2')];
+let order=[],k=-1,phase='';
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function ask(){clearT();const s=S[order[k]];L.forEach(l=>l.classList.remove('on'));B.classList.remove('a','a2','a3');
+  setTimeout(()=>{$('w').textContent=s[2];$('we').textContent=s[3];$('nm').innerHTML='';B.classList.add('q');phase='q'},k?700:200)}
+let T=[];function clearT(){T.forEach(clearTimeout);T=[]}
+function full(){clearT();B.classList.add('a2','a3');phase='a'}
+function answer(){const i=order[k],s=S[i];B.classList.remove('q');$('nm').innerHTML=s[0]+'<span class="l" lang="en">'+s[1]+' · '+s[4]+'</span><span class="g" lang="en">'+G[i]+'</span><span class="c" lang="en">'+s[5]+'</span>';$('im').textContent=IM[i];$('im').parentNode.style.display=$('imb').style.display=IM[i]?'':'none';$('fh').textContent=S[i][4]==='KI20'?FH2:FH;$('fp').textContent=EN?s[7]:s[6];$('fp').lang=EN?'en':'zh-Hans';L[i].classList.add('on');B.classList.add('a');phase='a1';T.push(setTimeout(()=>B.classList.add('a2'),3000));T.push(setTimeout(full,6500))}
+function finish(){clearT();B.classList.remove('q','a','a2','a3');$('w').textContent='';$('we').textContent='';setTimeout(()=>{L.forEach(l=>l.classList.add('on'));B.classList.add('done');phase='done'},700)}
+function begin(){B.classList.remove('idle','done');order=shuffle([0,1,2,3,4,5,6,7,8,9]);k=0;ask()}
+document.addEventListener('click',e=>{if(e.target.closest('a,button'))return;if(phase==='q')answer();else if(phase==='a1')full();else if(phase==='a'){k++;if(k<10)ask();else finish()}});
+$('go').onclick=begin;$('ag').onclick=()=>{L.forEach(l=>l.classList.remove('on'));begin()};
+}
+</script>
+</body>
+</html>
