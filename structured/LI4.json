@@ -1,0 +1,164 @@
+{
+ "schema_version": "point/0.2",
+ "id": "LI4",
+ "type": "point",
+ "names": {
+  "zh": "合谷",
+  "trad": "合谷",
+  "pinyin": "Hegu",
+  "alias": "虎口",
+  "gloss_en": {
+   "合": "meeting",
+   "谷": "valley"
+  },
+  "gloss_note": "逐字的英文词：合＝《說文》「合口也」（器盖与器身相扣，B，转录本）；《灵枢》里「合」多作相会、相配（合于陽明、上合手陽明，B，转录本），也有闭拢义（《經筋》「急者目不合」，B）；本站取「相会」一层，用 meeting（两骨在此相会；也与五腧「所入為合」的「合」分开）；Kroll 第三版「合」条未核（C）；谷＝《說文》「泉出通川為谷」（B，转引），Kroll 第三版第 145 页 valley, vale（A · leaf）；英文词由本站选定；这一处不写意象句"
+ },
+ "image": null,
+ "license": {
+  "traces": "CC0-1.0",
+  "site_text": "CC-BY-4.0",
+  "classical_text": "公有领域",
+  "leaf_images": "各收藏馆条款"
+ },
+ "finding_paths": [
+  {
+   "id": "HGF1",
+   "text": "虎口。",
+   "en": "The web between the thumb and index finger.",
+   "en_note": "桥的翻译，不是原文",
+   "origin": "身体痕迹（一个人摸虎口找到的；找法只写「虎口」两个字）",
+   "shown_first": true
+  },
+  {
+   "id": "HGF2",
+   "text": "合谷，在手大指次指間。",
+   "origin": "《针灸甲乙经》卷三 · 四库全书本（浙江大学图书馆藏，archive.org 06049929.cn）· 扫描件第 93 页（扫描件页序，不是原书叶码） · 逐字照录 A · 只说位置 · 这是古书写的，不是国标定位",
+   "grade": "A",
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
+   "glyph_pending": false,
+   "leaf_image": "yuanye/jiayi-siku-3-093.jpg",
+   "scan_page": "扫描件第 93 页",
+   "page_note": "这是扫描件页序，不是原书叶码",
+   "leaf_url": "https://archive.org/details/06049929.cn/page/n92"
+  }
+ ],
+ "finding_paths_not_on_site": [
+  {
+   "id": "国标",
+   "why": "GB/T 12346—2021 的定位原文；国标文本受著作权保护，因版权限制不公开，原文和条号后台留档"
+  }
+ ],
+ "here": {
+  "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
+  "classical": [
+   {
+    "id": "HGB-01",
+    "text": "合谷在大指岐骨之間爲原",
+    "punctuated": "合谷，在大指岐骨之間，爲原。",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "本輸第二",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第11张右叶",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "leaf_image": "yuanye/lingshu-yuan-1-11.jpg",
+     "frame_percent": [
+      [
+       86.75,
+       59.1,
+       89.6,
+       90.1
+      ],
+      [
+       84.4,
+       10.1,
+       86.8,
+       16.6
+      ]
+     ],
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）",
+     "scan_url": "https://archive.org/details/nlc-892-412004000772-383329/page/n10"
+    }
+   },
+   {
+    "id": "HG-01",
+    "text": "合谷一名虎口在手大指次指間手陽明脈之所過也為原",
+    "punctuated": "合谷，一名虎口，在手大指次指間，手陽明脈之所過也，為原。",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《针灸甲乙经》",
+     "chapter": "卷三·手陽明及臂凡二十八穴第二十七",
+     "base_text": "四库全书本",
+     "page": "扫描件第 93 页",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "note": "第 93 页右起第 2–3 栏整句照录，别名「一名虎口」和经气「手陽明脈之所過也，為原」也收；其后是刺灸内容，不收。「為」「間」「脈」照原叶",
+     "leaf_image": "yuanye/jiayi-siku-3-093.jpg",
+     "frame_percent": [
+      [
+       69.6,
+       11.0,
+       77.0,
+       92.4
+      ],
+      [
+       61.7,
+       11.0,
+       69.6,
+       18.2
+      ]
+     ],
+     "held": "浙江大学图书馆藏 四库全书本《鍼灸甲乙經》卷三～卷四，CADAL 扫描（archive.org 06049929.cn）"
+    }
+   }
+  ],
+  "traces": [
+   {
+    "trace_id": "T-LI4-001",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "LI4",
+    "date": "2026-12-25",
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": "attention",
+     "entered_via": "找到了"
+    },
+    "observation": {
+     "what": "找到了。",
+     "how_observed": "留痕的身体自己说的；这一句是留痕的人认可的写法"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   }
+  ]
+ },
+ "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=LI4",
+ "grades": {
+  "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
+  "B": "二手录文，未对原叶"
+ },
+ "explicitly_not_claimed": "记录的是古书原文和身体痕迹；不主张穴位实体存在，不推导疗效；「找到了」只说找到了；「虎口」是找法，不是古书的话，古书作「大指岐骨之間」「手大指次指間」",
+ "channel": [
+  {
+   "zh": "手陽明",
+   "en": "Large Intestine channel"
+  }
+ ],
+ "channel_source": {
+  "text": "《针灸甲乙经》四库全书本（浙江大学图书馆藏，archive.org 06049929.cn）卷三·手陽明及臂凡二十八穴第二十七，扫描件第 93 页（合谷條「手陽明脈之所過也」）",
+  "grade": "A",
+  "note": "经名照《甲乙經》：这一句自己写的「之會」，否则所在篇名；篇名在原叶上看过"
+ }
+}
