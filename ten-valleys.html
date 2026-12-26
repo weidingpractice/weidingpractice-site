@@ -20,14 +20,19 @@ body{font:17px/1.55 var(--display);overflow-x:clip;min-height:100dvh;display:fle
 </head>
 <body>
 <style>
-header{text-align:center;padding:28px 16px 4px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+body{position:relative}
+#ttl{position:absolute;top:calc(env(safe-area-inset-top,0px) + 4svh);right:calc(env(safe-area-inset-right,0px) + 7vw);z-index:3;display:flex;flex-direction:row-reverse;align-items:flex-start;gap:10px;color:var(--ink);opacity:.9;pointer-events:none}
+#ttl .zh{writing-mode:vertical-rl;font-size:22px;letter-spacing:.3em;line-height:1}
+#ttl [lang=en]{writing-mode:vertical-rl;font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.7;line-height:1;margin-top:2px}
+#ttl .ph.zh{font-size:13px;letter-spacing:.32em;opacity:.78;margin-right:6px;margin-top:4px}
+#ttl .ph[lang=en]{font-size:9.5px;letter-spacing:.08em;text-transform:none;font-style:italic;opacity:.55;margin-top:6px}
 h1{font-weight:300;font-size:clamp(30px,8vw,46px);line-height:1.05;margin:0;letter-spacing:.02em}
 h1 .zh{display:block;font-size:.8em;margin-top:6px;color:var(--glow)}
 .sub{color:var(--dim);font-size:15px;margin:10px 0 0}
 </style>
-<header>
-<h1>Ten Valleys<span class="zh">十谷</span></h1>
-</header>
+<h1 class="vh">Ten Valleys · 十谷</h1>
+<div id="ttl"><div class="zh">十谷</div><div lang="en">Ten Valleys</div><div class="ph zh">上德若谷</div><div class="ph" lang="en">The highest virtue is like a valley.</div></div>
 
 <style>
 main{width:100%;max-width:560px;padding:0 16px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
