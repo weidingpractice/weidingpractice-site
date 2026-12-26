@@ -106,6 +106,7 @@ function begin(){T.push(setTimeout(()=>{try{mbuild()}catch(e){}},2500));B.classL
 document.addEventListener('click',e=>{if(e.target.closest('a,button'))return;if(phase==='q')answer();else if(phase==='a1')full();else if(phase==='a'){k++;if(k<8)ask();else finish()}});
 
 
+
 /* listen:begin */
 /* 听一遍：一轮做完，把作品的曲子完整放两遍——放三遍：穴名加经络名／身体部位／经络名加身体部位（曲子数据和合成照作品页） */
 document.head.insertAdjacentHTML('beforeend','<style>body.lp .body{height:84svh!important;flex-shrink:0}</style>');
@@ -119,7 +120,7 @@ const PS=[
  {n:'極泉',u:'liuhen-jiquan.html#open',p:'Jíquán · HT1',at:[[74.5,240.0],[244.2,244.8]],f:[293.66],tone:'徵',via:'手少陰 · 藏心',viaEn:"on the Heart channel",m:'dim.'},
  {n:'廉泉',u:'liuhen-lianquan.html#open',p:'Liánquán · CV23',at:[[160.0,106.7]],f:[],tone:'',via:'任脈 · 少陰 · 兩讀並存，不配音',viaEn:"on the Conception vessel, or shaoyin; two readings, no note assigned",m:'tacet 𝄐'}
 ];
-let mp=null,MSTEP=[],pass=0,mraf=0,mlast=-1;const ACC=false;
+let mp=null,MSTEP=[],pass=0,mraf=0,mlast=-1;const ACC=false,MHOLD=3;
 function mbuild(){if(mp)return;{const S=PS;
 const SR=44100,TAIL=4.5;
 /* 记号要在声音里做出来：Lento 慢、Piano 轻、Dolce 柔（暗一点、揉弦宽一点）、Forte 响（整个音都饱满，不在开头加重）、
@@ -163,7 +164,7 @@ function wav([L,R]){const n=L.length,b=new ArrayBuffer(44+n*4),d=new DataView(b)
   return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))}
 
 const whole=new Float32Array(Math.ceil((END+TAIL)*SR));bow(whole,S.map((x,i)=>({at:STEP[i],dur:AR[i].d,f:x.f[0],a:AR[i]})).filter(n=>n.f),.07);S.forEach((x,i)=>x.f.slice(1).forEach(f=>bow(whole,[{at:STEP[i],dur:AR[i].d,f,solo:1,a:AR[i]}],.05)));mist(whole,S.map((x,i)=>({at:STEP[i],f:x.f[0]||0})));mp=new Audio(wav(far(whole)));mp.preload='auto';MSTEP=STEP;mp.addEventListener('ended',mnext)}}
-function mtick(){const t=mp.currentTime;let i=-1;MSTEP.forEach((x,j)=>{if(t>=x)i=j});if(i!==mlast&&i>=0){mlast=i;if(ACC)L[i].classList.add('on');else L.forEach((l,j)=>l.classList.toggle('on',j===i));{const s=S[i],ch=String(s[5]).split(' and ').map(x=>x.split(' · ')),ce=ch.map(x=>x[0]).join(' and '),cz=ch.map(x=>x[1]||'').join('、');let big,sm;if(pass===1){big=s[0];sm=cz+' · '+ce}else if(pass===2){big=s[2];sm=s[3]}else{big=cz+' · '+s[2];sm=ce+' · '+s[3]}$('nm').innerHTML=big+'<span class="l" lang="en">'+sm+'</span>';B.classList.add('a')}}if(!mp.paused&&!mp.ended)mraf=requestAnimationFrame(mtick)}
+function mtick(){const t=mp.currentTime;let i=-1;MSTEP.forEach((x,j)=>{if(t>=x)i=j});if(i!==mlast&&i>=0){mlast=i;if(ACC)L[i].classList.add('on');else L.forEach((l,j)=>l.classList.toggle('on',j===i));{const s=S[i],ch=String(s[5]).split(' and ').map(x=>x.split(' · ')),ce=ch.map(x=>x[0]).join(' and '),cz=ch.map(x=>x[1]||'').join('、');let big,sm;if(pass===1){big=s[0];sm=cz+' · '+ce}else if(pass===2){big=s[2];sm=s[3]}else{big=cz+' · '+s[2];sm=ce+' · '+s[3]}$('nm').innerHTML=big+'<span class="l" lang="en">'+sm+'</span>';B.classList.add('a')}}if(MHOLD&&t>=MSTEP[MSTEP.length-1]+MHOLD&&!mp.paused){mp.pause();mnext();return}if(!mp.paused&&!mp.ended)mraf=requestAnimationFrame(mtick)}
 function mgo(){L.forEach(l=>l.classList.remove('on'));mlast=-1;mp.currentTime=0;mp.play().then(()=>{mraf=requestAnimationFrame(mtick)}).catch(mend)}
 function mstart(){try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}mbuild();clearT();pass=1;phase='listen';B.classList.remove('done','all','a','a2','a3');B.classList.add('lp');$('nm').innerHTML='';mgo()}
 function mnext(){cancelAnimationFrame(mraf);if(pass<3){pass++;B.classList.remove('a');$('nm').innerHTML='';T.push(setTimeout(()=>{if(!ACC)L.forEach(l=>l.classList.remove('on'));mgo()},2500))}else mend()}
