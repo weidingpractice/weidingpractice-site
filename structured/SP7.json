@@ -1,0 +1,127 @@
+{
+ "schema_version": "point/0.2",
+ "id": "SP7",
+ "type": "point",
+ "names": {
+  "zh": "漏谷",
+  "trad": "漏谷",
+  "pinyin": "Lougu",
+  "gloss_en": {
+   "漏": "leak",
+   "谷": "valley"
+  },
+  "gloss_note": "逐字的英文词：漏＝《說文》大徐本水部「以銅受水，刻節，晝夜百刻」（漏壶，B，转录本）；漏雨义在「屚」字条「屋穿水下也」（B，转录本），《玉篇》「與漏同」（B，转引）；Kroll 第三版「漏」条未核（C）；谷＝《說文》「泉出通川為谷」（B，转引），Kroll 第三版第 145 页 valley, vale（A · leaf）；英文词由本站选定"
+ },
+ "image": {
+  "en": "A valley where water leaks through.",
+  "boundary_en": "The classical texts do not say this. It is our reading of the characters, not the reason for the name.",
+  "note": "意象句：本站写的一个画面，不是原文，不是译名；「漏」「谷」两个字的意思都在句子里"
+ },
+ "license": {
+  "traces": "CC0-1.0",
+  "site_text": "CC-BY-4.0",
+  "classical_text": "公有领域",
+  "leaf_images": "各收藏馆条款"
+ },
+ "finding_paths": [
+  {
+   "id": "LGF1",
+   "text": "用大拇指，从脚踝内侧凸出来的那块大骨头，贴着小腿骨的边往上摸，到不到小腿一半高的地方，有一个窝。差不多就是漏谷。",
+   "en": "Use your thumb. Start at the inner anklebone. Slide up along the inner edge of the shin bone. Stop a little below halfway up the lower leg. Feel for a hollow. That is roughly Lougu.",
+   "en_note": "桥的翻译，不是原文",
+   "origin": "身体痕迹（一个人用大拇指，从脚踝内侧凸出来的那块大骨头贴着小腿骨的边往上摸，在不到小腿一半高的地方摸到一个窝）",
+   "shown_first": true
+  },
+  {
+   "id": "LGF2",
+   "text": "漏谷，在内踝上六寸，骨下陷者中。",
+   "origin": "《针灸甲乙经》卷三 · 四库全书本（浙江大学图书馆藏，archive.org 06049929.cn）· 扫描件第 102 页（扫描件页序，不是原书叶码） · 逐字照录 A · 只说位置 · 这是古书写的，不是国标定位",
+   "grade": "A",
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
+   "glyph_pending": false,
+   "leaf_image": "yuanye/jiayi-siku-3-102.jpg",
+   "scan_page": "扫描件第 102 页",
+   "page_note": "这是扫描件页序，不是原书叶码",
+   "leaf_url": "https://archive.org/details/06049929.cn/page/n101"
+  }
+ ],
+ "finding_paths_not_on_site": [
+  {
+   "id": "国标",
+   "why": "GB/T 12346—2021 的定位原文；国标文本受著作权保护，因版权限制不公开，原文和条号后台留档"
+  }
+ ],
+ "here": {
+  "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
+  "classical": [
+   {
+    "id": "LG-01",
+    "text": "漏谷在内踝上六寸骨下陷者中足太隂絡",
+    "punctuated": "漏谷，在内踝上六寸，骨下陷者中，足太隂絡。",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《针灸甲乙经》",
+     "chapter": "卷三·足太陰及股凡二十二穴第三十",
+     "base_text": "四库全书本",
+     "page": "扫描件第 102 页",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "note": "第 102 页左起第 2 栏整句照录，别名一样的「足太隂絡」也收；其后是刺灸内容，不收。「隂」「内」「絡」照原叶；「六寸」照原叶",
+     "leaf_image": "yuanye/jiayi-siku-3-102.jpg",
+     "frame_percent": [
+      [
+       22.5,
+       11.5,
+       30.5,
+       75
+      ]
+     ],
+     "held": "浙江大学图书馆藏 四库全书本《鍼灸甲乙經》卷三～卷四，CADAL 扫描（archive.org 06049929.cn）"
+    }
+   }
+  ],
+  "traces": [
+   {
+    "trace_id": "T-SP7-001",
+    "schema_version": "trace/0.3",
+    "acupoint_id": "SP7",
+    "date": "2026-12-25",
+    "kind": "body_record",
+    "context": {
+     "posture": null,
+     "method": null,
+     "attention": "attention",
+     "entered_via": "找到了"
+    },
+    "observation": {
+     "what": "找到了。",
+     "how_observed": "留痕的身体自己说的；这一句是留痕的人自己说的，只去了口语词"
+    },
+    "linked_to": [],
+    "license": "CC0-1.0",
+    "explicitly_not_claimed": "单次身体记录；不主张穴位实体存在，不推导疗效"
+   }
+  ]
+ },
+ "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=SP7",
+ "grades": {
+  "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
+  "B": "二手录文，未对原叶"
+ },
+ "explicitly_not_claimed": "记录的是古书原文和身体痕迹；不主张穴位实体存在，不推导疗效；「找到了」只说找到了一个窝，那个窝是不是漏谷不确定；「不到小腿一半高」是按古书「内踝上六寸」和《骨度》比例推出来的，用的是身体本来的比例，不是寸",
+ "channel": [
+  {
+   "zh": "足太陰",
+   "en": "Spleen channel"
+  }
+ ],
+ "channel_source": {
+  "text": "《针灸甲乙经》四库全书本（浙江大学图书馆藏，archive.org 06049929.cn）卷三·足太陰及股凡二十二穴第三十，扫描件第 102 页（漏谷條「足太隂絡」）",
+  "grade": "A",
+  "note": "经名照《甲乙經》：这一句自己写的「之會」，否则所在篇名；篇名在原叶上看过"
+ }
+}
