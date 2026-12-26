@@ -654,15 +654,32 @@ woods(); addEventListener('resize', () => { woods(); fit(); }); if (window.visua
 })();
 </script>
 <style>
-.door-gl{font-family:var(--body);fill:#f2c890;opacity:.22;animation:doorb 5s ease-in-out infinite;cursor:pointer}
-.door-gl.g2{animation-delay:2.5s}
-@keyframes doorb{0%,100%{opacity:.14}50%{opacity:.38}}
-@media (prefers-reduced-motion:reduce){.door-gl{animation:none;opacity:.3}}
+.qg-hit{fill:transparent;cursor:pointer}
+.qg-q{fill:none;stroke:#f6d6a0;stroke-width:4}
+.qg-qc{fill:#f6d6a0}
+.qg-g{fill:none;stroke:#120606;stroke-width:20}
+.qg-gc{fill:#d68c54}
 </style>
 <script>
-/* 试玩：泉、谷两个入口藏在林子的身体里（泉在足下，谷在两腿之间），点进去就是游戏。不改林子本身。 */
+/* 试玩 v2（2026-12-26 16:08）：不用字。泉涌、谷收，一次只动一处：
+   泉——光从那一处往外散开一圈（像水从地里涌出来，跟呼气）；谷——边上暗一圈往里收，中间积起一点光（跟吸气）。
+   正在动的那几秒点它，进那个游戏；平时点，还是林子原来的样子（开卡片）。 */
 addEventListener('load',()=>{const f=document.getElementById('fig');if(!f)return;const NS='http://www.w3.org/2000/svg';
- const add=(ch,x,y,href,cls)=>{const a=document.createElementNS(NS,'a');a.setAttribute('href',href);const t=document.createElementNS(NS,'text');
-  t.setAttribute('x',x);t.setAttribute('y',y);t.setAttribute('text-anchor','middle');t.setAttribute('font-size','40');t.setAttribute('class','door-gl '+cls);t.textContent=ch;a.appendChild(t);f.appendChild(a)};
- add('泉',513,1575,'where-the-springs-are.html','g1');add('谷',513,1235,'where-the-valleys-are.html','g2')});
+ const Q=['KI1','KI5','SP9','GB34','LR8','PC2','HT1','CV23'],G=['BL66','KI2','ST43','SP7','KI10','SI2','LI4','SI5','KI20','GB8'];
+ const el=(t,at)=>{const e=document.createElementNS(NS,t);for(const k in at)e.setAttribute(k,at[k]);return e};
+ const ctr=pid=>[...f.querySelectorAll('.spot')].filter(g=>g.dataset.pid===pid).map(g=>{const b=g.getBBox(),m=g.getCTM(),M=f.getCTM().inverse().multiply(m),pt=f.createSVGPoint();pt.x=b.x+b.width/2;pt.y=b.y+b.height/2;const q=pt.matrixTransform(M);return[q.x,q.y]});
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function play(kind,pid){const pts=ctr(pid);if(!pts.length)return;const href=kind==='q'?'where-the-springs-are.html':'where-the-valleys-are.html';
+  const a=el('a',{href});const g=el('g',{});a.appendChild(g);f.appendChild(a);const D=kind==='q'?3200:4200,t0=performance.now();const parts=[];
+  pts.forEach(([x,y])=>{g.appendChild(el('circle',{cx:x,cy:y,r:95,class:'qg-hit'}));
+   if(kind==='q'){const r=el('circle',{cx:x,cy:y,r:8,class:'qg-q'}),c=el('circle',{cx:x,cy:y,r:6,class:'qg-qc'});g.appendChild(r);g.appendChild(c);parts.push([r,c])}
+   else{const r=el('circle',{cx:x,cy:y,r:90,class:'qg-g'}),c=el('circle',{cx:x,cy:y,r:3,class:'qg-gc'});g.appendChild(r);g.appendChild(c);parts.push([r,c])}});
+  const ease=u=>.5-.5*Math.cos(Math.PI*Math.min(1,Math.max(0,u)));
+  (function tick(now){const u=(now-t0)/D;if(u>=1){a.remove();return}
+   parts.forEach(([r,c])=>{if(kind==='q'){const e=1-Math.pow(1-u,2);r.setAttribute('r',10+80*e);r.style.opacity=(1-u)*.8;c.setAttribute('r',8+6*Math.sin(Math.PI*u));c.style.opacity=.9*Math.sin(Math.PI*u)}
+    else{const e=ease(u);r.setAttribute('r',90-66*e);r.style.opacity=.45*Math.sin(Math.PI*u);c.setAttribute('r',4+12*e);c.style.opacity=.85*Math.sin(Math.PI*Math.min(1,u*1.2))}});
+   requestAnimationFrame(tick)})(t0)}
+ if(reduce)return;
+ let turn=0;const pick=arr=>arr[Math.floor(Math.random()*arr.length)];
+ (function loop(){const kind=turn++%2?'g':'q';if(!document.hidden)play(kind,pick(kind==='q'?Q:G));setTimeout(loop,kind==='q'?5200:6200)})()});
 </script></body></html>
