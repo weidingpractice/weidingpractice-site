@@ -646,6 +646,7 @@ Under each place, sentences from the classics and present-day words left by peop
 - 漏谷 Lougu SP7: https://weidingpractice.com/liuhen-lougu.html · data: https://weidingpractice.com/structured/SP7.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=SP7
 - 前谷 Qiangu SI2: https://weidingpractice.com/liuhen-qiangu.html · data: https://weidingpractice.com/structured/SI2.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=SI2
 - 合谷 Hegu LI4: https://weidingpractice.com/liuhen-hegu.html · data: https://weidingpractice.com/structured/LI4.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=LI4
+- 陽谷 Yanggu SI5: https://weidingpractice.com/liuhen-yanggu.html · data: https://weidingpractice.com/structured/SI5.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=SI5
 
 许可：我们自己的话 CC BY 4.0；林子里留下的原话 CC0；古书原叶的照片属于收藏它的图书馆，只作证据（见本文件开头）。
 Licences: our own words CC BY 4.0; the words people leave in the forest CC0; photographs of old book leaves belong to the libraries that keep them and are evidence only (see the top of this file).
