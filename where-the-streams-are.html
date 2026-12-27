@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" translate="no">
+<head>
+<meta charset="utf-8"><link rel="stylesheet" href="fonts.css?v=eaa36c82">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>溪在哪里 · Where the streams are</title>
+<meta name="description" content="A little game: find a stream in your body. 在你身上找一条溪。"><meta property="og:type" content="website"><meta property="og:url" content="https://weidingpractice.com/where-the-streams-are.html"><meta property="og:title" content="Where the streams are · 溪在哪里"><meta property="og:description" content="A little game: find a stream in your body. 在你身上找一条溪。"><meta property="og:image" content="https://weidingpractice.com/gallery/where-the-streams-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:dark;--bg:#381a17;--ink:#efe3d6;--dim:#9c8a7c;--glow:#f2c890;--line:rgba(239,227,214,.14)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:17px/1.55 var(--display);overflow:hidden;-webkit-tap-highlight-color:transparent}
+.zh{font-family:var(--body)}
+.stage{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center}
+.top{position:relative;height:calc(18svh + env(safe-area-inset-top,0px));width:100%;text-align:center;padding:calc(1.5svh + env(safe-area-inset-top,0px)) 24px 0}.slot{position:relative;margin-top:10px}.slot>div{position:absolute;left:0;right:0;top:0}@media (max-height:720px){.word{font-size:24px}.word-en{margin-top:2px}.name{font-size:18px}.name .l,.name .c{font-size:12px}.top{height:calc(19svh + env(safe-area-inset-top,0px))}.body{height:62svh!important}}
+.word{font-size:30px;letter-spacing:.14em;margin-right:-.14em;line-height:1.2;color:var(--glow);opacity:0;transition:opacity 1.4s ease}
+.word-en{font-size:14px;color:var(--dim);letter-spacing:.04em;margin-top:6px;opacity:0;transition:opacity 1.4s ease .2s}
+.ask{font-size:13px;color:var(--dim);letter-spacing:.06em;opacity:0;transition:opacity 1.4s ease .6s}
+.name{font-size:22px;color:var(--ink);line-height:1.3;letter-spacing:.06em;opacity:0;transition:opacity 2.4s ease}
+.name .c{opacity:0;transition:opacity 2.4s ease}body.a2 .name .c{opacity:1}.name .l{display:block;font-size:13px;color:var(--dim);letter-spacing:.04em;margin-top:4px}.name .c{display:block;font-size:13px;color:var(--dim);letter-spacing:.04em;margin-top:2px}
+body.q .word,body.q .word-en{opacity:1}
+body.a .word,body.a .word-en{opacity:1}
+body.a .name{opacity:1}
+.body{position:relative;transition:height 2.4s ease;height:65svh;aspect-ratio:900/1950;max-width:100vw;-webkit-mask-image:radial-gradient(ellipse 60% 52% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 60% 52% at 50% 50%,#000 62%,transparent 100%)}
+.body img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.l2{position:absolute;inset:0;background:url(six-streams-portrait-lit.jpg?v=1) center/cover no-repeat;-webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;opacity:0;transition:opacity 1.8s ease;pointer-events:none}
+.l2.on{opacity:.95}
+.body{transition:height 2.4s ease,filter 3.2s ease}body.all .body{filter:brightness(1.18)}
+.l2[data-i="0"]{-webkit-mask-image:url(six-streams-portrait-m0.png?v=1);mask-image:url(six-streams-portrait-m0.png?v=1)}
+.l2[data-i="1"]{-webkit-mask-image:url(six-streams-portrait-m1.png?v=1);mask-image:url(six-streams-portrait-m1.png?v=1)}
+.l2[data-i="2"]{-webkit-mask-image:url(six-streams-portrait-m2.png?v=1);mask-image:url(six-streams-portrait-m2.png?v=1)}
+.l2[data-i="3"]{-webkit-mask-image:url(six-streams-portrait-m3.png?v=1);mask-image:url(six-streams-portrait-m3.png?v=1)}
+.l2[data-i="4"]{-webkit-mask-image:url(six-streams-portrait-m4.png?v=1);mask-image:url(six-streams-portrait-m4.png?v=1)}
+.l2[data-i="5"]{-webkit-mask-image:url(six-streams-portrait-m5.png?v=1);mask-image:url(six-streams-portrait-m5.png?v=1)}
+.start,.again{position:fixed;left:0;right:0;text-align:center;z-index:5}
+.start{top:calc(4svh + env(safe-area-inset-top,0px));padding:0 28px}
+.start .t{font-size:22px;letter-spacing:.18em;margin-right:-.18em}
+.start .t small{display:block;font-size:13px;letter-spacing:.08em;color:var(--dim);margin-top:4px}
+.start .how{font-size:14px;color:var(--dim);margin-top:12px;line-height:1.7}
+.start .how span{display:block}
+button{font:inherit;font-size:14px;letter-spacing:.28em;text-transform:lowercase;color:var(--dim);background:none;border:0;padding:12px 18px;cursor:pointer}
+.go{position:fixed;left:0;right:0;bottom:calc(5svh + env(safe-area-inset-bottom,0px));text-align:center;z-index:5}
+body:not(.idle) .start,body:not(.idle) .go{display:none}
+.again{bottom:calc(5svh + env(safe-area-inset-bottom,0px));display:none}
+body.done .again{display:block}
+.end{font-size:14px;color:var(--dim);letter-spacing:.06em;opacity:0;transition:opacity 2s ease 1s}
+body.done .end{opacity:1}
+.foot{position:fixed;left:0;right:0;bottom:calc(1svh + env(safe-area-inset-bottom,0px));text-align:center;font-size:10.5px;line-height:1.5;padding:0 20px;color:var(--dim);opacity:.55}
+.foot a{color:inherit}
+body:not(.idle):not(.done) .foot{display:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.find{position:fixed;left:0;right:0;top:62svh;bottom:calc(3svh + env(safe-area-inset-bottom,0px));padding:0 26px;overflow:auto;opacity:0;transition:opacity 2.4s ease;pointer-events:none;text-align:left}.find .h{font-size:12px;color:var(--dim);letter-spacing:.04em;margin-bottom:4px}.find p{margin:0;font-size:14px;line-height:1.65}body.a3 .body{height:44svh!important}body.a3 .find{top:68svh}body.a3 .find{opacity:1;pointer-events:auto}@media (max-height:720px){.find{top:61svh}.find p{font-size:13px;line-height:1.55}body.a3 .body{height:40svh!important}body.a3 .find{top:65svh}}.name .g{display:block;font-size:13px;color:var(--dim);letter-spacing:.04em;margin-top:2px}.find .im{font-size:15px;line-height:1.55;color:var(--ink);margin:0 0 4px}.find .im sup{font-size:.6em;color:var(--dim);margin-left:2px}.find .imb{font-size:11px;line-height:1.5;color:var(--dim);margin:0 0 12px}@media (max-height:720px){.name .g{font-size:12px}.find .im{font-size:14px}}.again .fo{font-size:14px;letter-spacing:.28em;color:var(--dim);text-decoration:none;padding:12px 18px;display:inline-block}</style>
+</head>
+<body class="idle">
+<div class="stage">
+  <div class="top">
+    <div class="wbox"><div class="word zh" id="w"></div><div class="word-en" id="we" lang="en"></div></div>
+    <div class="slot">
+      
+      <div class="name" id="nm"></div>
+      <div class="end" id="end">六个谿都在这里。<span lang="en" style="display:block">All six are here.</span></div>
+    </div>
+  </div>
+  <div class="body" id="bd">
+    <img src="eight-springs-portrait.jpg?v=7" alt="一个身体，六谿的位置会一个一个亮起来（位置是示意，不是量出来的）">
+    <div class="l2" data-i="0"></div><div class="l2" data-i="1"></div><div class="l2" data-i="2"></div><div class="l2" data-i="3"></div>
+    <div class="l2" data-i="4"></div><div class="l2" data-i="5"></div>
+  </div>
+</div>
+<div class="find" id="fd"><p class="im" lang="en"><span id="im"></span><sup>*</sup></p><p class="imb" id="imb" lang="en">* The classical texts do not say this. It is our reading of the characters, not the reason for the name.</p><div class="h" id="fh"></div><p id="fp"></p></div>
+<div class="start">
+  <div class="t zh">溪在哪里<small lang="en">Where the streams are</small></div>
+  
+</div>
+<div class="go"><button id="go">begin</button></div>
+<div class="again"><button id="ls">listen</button><button id="ag">again</button><a class="fo" href="index.html">forest</a><a class="fo" href="six-streams.html">listen</a><a class="fo" href="journal-six-streams-made.html">read</a></div>
+<div class="foot"><a href="six-streams.html">六谿（溪） · Six Streams</a> · 位置是示意，准的位置看林子里的找法 · positions are drawn for the eye; the way to find each is in the forest</div>
+<script>
+{
+/* 六谿，从下往上（遮罩 m0–m5）；词、编号、经名、找法、逐字、意象句取自 structured/*.json（2026-12-27） */
+const S=[["俠谿", "Xiaxi", "四五趾缝", "4th–5th toe gap", "GB43", "Gallbladder channel · 足少陽", "四五趾缝。", "The gap between the fourth and little toes."], ["解谿", "Jiexi", "脚踝前", "front of ankle", "ST41", "Stomach channel · 足陽明", "脚背和小腿接起来的窝。", "The hollow where the foot meets the leg."], ["太谿", "Taixi", "脚踝内侧后", "behind inner ankle", "KI3", "Kidney channel · 足少陰", "跷二郎腿坐着，用对侧手的中指，摸脚后跟上方的内侧，有一个窝。差不多就是太谿。", "Sit and cross one leg over the other. Use the middle finger of the opposite hand. Touch just above the heel, on the inner side. There is a hollow. That is roughly Taixi."], ["後谿", "Houxi", "手外侧", "little-finger edge of hand", "SI3", "Small Intestine channel · 手太陽", "手外侧，小指根关节往手腕那边的窝。", "On the little-finger side of the hand, the hollow just below the base of the little finger."], ["陽谿", "Yangxi", "大拇指根", "base of thumb", "LI5", "Large Intestine channel · 手陽明", "五指使劲撑开，大拇指和小指往相反方向延展。大拇指和手腕交接处，两根筋当中有一个窝。", "Spread your fingers wide, stretching the thumb and little finger apart. Where the thumb meets the wrist, there is a hollow between two cords."], ["天谿", "Tianxi", "胸外侧", "outer chest", "SP18", "Spleen channel · 足太陰", "胸口外侧，乳头正外方约三横指，与乳头同高。", "At nipple height on the outer chest, about three finger-widths out to the side."]];
+const G=["俠 narrow · 谿 streambed", "解 parting · 谿 streambed", "太 great · 谿 streambed", "後 behind · 谿 streambed", "陽 sunlit · 谿 streambed", "天 top · 谿 streambed"];
+const IM=["A narrow streambed between the two smallest toes.", "A parting in the streambed, where the foot meets the leg.", "A great streambed, behind the inner ankle.", "Just below the base of the little finger, a streambed.", "A sunlit streambed between two cords, where the thumb meets the wrist.", "A streambed at the top of the body, on the side of the chest."];
+const IMB='The classical texts do not say this. It is our reading of the characters, not the reason for the name.';
+const EN=/[?&]lang=en\b/.test(location.search)||(!/[?&]lang=zh\b/.test(location.search)&&!/^zh/i.test(navigator.language||''));
+const FH=EN?'One person found it this way:':'有一个人是这样找到的：';
+/* 天谿只写位置，不是谁找到的（structured/SP18.json），这一题换这一行 */
+const FH2=EN?'Where it is:':'在哪里：';
+const B=document.body,$=id=>document.getElementById(id),L=[...document.querySelectorAll('.l2')];
+let order=[],k=-1,phase='';
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function ask(){clearT();const s=S[order[k]];L.forEach(l=>l.classList.remove('on'));B.classList.remove('a','a2','a3');
+  setTimeout(()=>{$('w').textContent=s[2];$('we').textContent=s[3];$('nm').innerHTML='';B.classList.add('q');phase='q'},k?700:200)}
+let T=[];function clearT(){T.forEach(clearTimeout);T=[]}
+function full(){clearT();B.classList.add('a2','a3');phase='a'}
+function answer(){const i=order[k],s=S[i];B.classList.remove('q');$('nm').innerHTML=s[0]+'<span class="l" lang="en">'+s[1]+' · '+s[4]+'</span><span class="g" lang="en">'+G[i]+'</span><span class="c" lang="en">'+s[5]+'</span>';$('im').textContent=IM[i];$('im').parentNode.style.display=$('imb').style.display=IM[i]?'':'none';$('fh').textContent=S[i][4]==='SP18'?FH2:FH;$('fp').textContent=EN?s[7]:s[6];$('fp').lang=EN?'en':'zh-Hans';L[i].classList.add('on');B.classList.add('a');phase='a1';T.push(setTimeout(()=>B.classList.add('a2'),3000));T.push(setTimeout(full,6500))}
+/* 一轮做完：六个谿从脚往上一个一个亮，全亮后身体再亮一点，然后出字（同谷） */
+function finish(){clearT();B.classList.remove('q','a','a2','a3');$('w').textContent='';$('we').textContent='';L.forEach((l,j)=>T.push(setTimeout(()=>l.classList.add('on'),700+j*650)));T.push(setTimeout(()=>{B.classList.add('all')},700+6*650+400));T.push(setTimeout(()=>{B.classList.add('done');phase='done'},700+6*650+1600))}
+function begin(){T.push(setTimeout(()=>{try{mbuild()}catch(e){}},2500));B.classList.remove('idle','done','all');order=shuffle([0,1,2,3,4,5]);k=0;ask()}
+document.addEventListener('click',e=>{if(e.target.closest('a,button'))return;if(phase==='q')answer();else if(phase==='a1')full();else if(phase==='a'){k++;if(k<6)ask();else finish()}});
+
+
+
+
+
+/* listen:begin */
+/* 听一遍：一轮做完，把作品的曲子完整放两遍——放三遍：穴名加经络名／身体部位／经络名加身体部位（曲子数据和合成照作品页） */
+document.head.insertAdjacentHTML('beforeend','<style>body.lp .body{height:84svh!important;flex-shrink:0}</style>');
+const PS=[
+ {n:'俠谿',u:'liuhen-xiaxi.html',p:'Xiáxī · GB43',at:[[130.8,856],[189.2,856]],f:[246.94],tone:'角',via:'足少陽 · 肝合膽 · 藏肝',viaEn:"on the Gallbladder channel",m:'Lento · pp'},
+ {n:'解谿',u:'liuhen-jiexi.html',p:'Jiěxī · ST41',at:[[134,826],[186,826]],f:[196.0],tone:'宮',via:'足陽明 · 脾合胃 · 藏脾',viaEn:"on the Stomach channel",m:''},
+ {n:'太谿',u:'liuhen-taixi.html',p:'Tàixī · KI3',at:[[150,800],[170,800]],f:[164.81],tone:'羽',via:'足少陰 · 藏腎',viaEn:"on the Kidney channel",m:'dolce'},
+ {n:'後谿',u:'liuhen-houxi.html',p:'Hòuxī · SI3',at:[[31,410],[289,410]],f:[293.66],tone:'徵',via:'手太陽 · 心合小腸 · 藏心',viaEn:"on the Small Intestine channel",m:'cresc.'},
+ {n:'陽谿',u:'liuhen-yangxi.html',p:'Yángxī · LI5',at:[[14,362],[306,362]],f:[220.0],tone:'商',via:'手陽明 · 肺合大腸 · 藏肺',viaEn:"on the Large Intestine channel",m:'tenuto'},
+ {n:'天谿',u:'liuhen-tianxi.html',p:'Tiānxī · SP18',at:[[104,215],[216,215]],f:[196.0],tone:'宮',via:'足太陰 · 藏脾',viaEn:"on the Spleen channel",m:'dim. 𝄐'}
+];
+let mp=null,MSTEP=[],pass=0,mraf=0,mlast=-1;const ACC=true,MHOLD=0;
+function mbuild(){if(mp)return;{const S=PS;
+const SR=44100,TAIL=4.5;
+/* 记号要在声音里做出来：Lento 慢、Piano 轻、Dolce 柔（暗一点、揉弦宽一点）、Forte 响（整个音都饱满，不在开头加重）、
+   Legato 连（从上一个音滑得更长）、Tenuto 撑满（略重）、A tempo 回原速、Fermata 停住、长长地延长。 */
+/* 音量变化用 0.6 秒慢慢过去，像弓压慢慢加上去，不一下子跳。 */
+const ART={'Lento · pp':{d:3.1,sw:.9,g:.5,br:.8},'':{g:.5,br:.8},'dolce':{g:.6,br:.6,vib:1.8,gl:.45},'cresc.':{g:.8,br:1},'tenuto':{d:3.0,g:1.05,acc:.25},'dim. 𝄐':{d:7.0,g:.6,br:.8},/* ↑ 六谿照八泉 PROF（2026-12-27 17:03 定）；↓ 十谷旧表留着不用 */'Adagio':{d:3.0,sw:.8},'Sotto voce':{g:.45,br:.75},'Cantabile':{vib:1.6,gl:.4,d:2.6},'Leggero':{g:.7,br:.85,d:1.9},
+  'Sostenuto':{d:3.0,g:1.05},'Animato':{d:1.7,acc:.15},'Forte':{g:1.3,br:1.12},'Espressivo':{vib:1.8,g:1.1,gl:.45},'Calando':{g:.6,d:2.8},'Fermata':{d:7.0,g:.95}};
+/* 十谷的记号：Adagio 慢、Sotto voce 压低、Cantabile 如歌（揉弦宽、滑得长）、Leggero 轻快、Sostenuto 撑住、Animato 活起来、
+   Forte 响（商第一次出现）、Espressivo 有表情、Calando 渐弱渐慢、Fermata 停住（两个音一起）。 */
+
+const AR=S.map(x=>Object.assign({d:2.3,g:1,br:1,vib:1,gl:.24,acc:0,sw:0},ART[x.m]||{}));
+const STEP=[];AR.reduce((t,a)=>(STEP.push(+t.toFixed(2)),t+a.d),0);
+const END=STEP[STEP.length-1]+AR[AR.length-1].d;
+/* 像二胡：弓拉出来的音慢慢长出来，音和音之间滑过去，音尾揉弦。旋律是这一页自己的十个音。 */
+function bow(buf,notes,gain){let ph=0;const n=buf.length,H=[1,.42,.22,.12,.06,.03],ease=u=>u<=0?0:u>=1?1:.5-.5*Math.cos(Math.PI*u);
+  for(let j=0;j<n;j++){const t=j/SR;let k=-1;for(let q=0;q<notes.length;q++)if(t>=notes[q].at)k=q;if(k<0)continue;
+    const N=notes[k],dt=t-N.at,stop=N.at+N.dur;if(t>stop)continue;
+    const A=N.a||{g:1,br:1,vib:1,gl:.24,acc:0,sw:0},prev=k>0?notes[k-1].f:N.f*.985,base=prev+(N.f-prev)*ease(dt/A.gl);
+    const f=base*(1+ease((dt-.5)/.8)*.0045*A.vib/Math.sqrt(Math.max(1,N.f/220))*Math.sin(6.2832*5.2*t));ph+=6.2832*f/SR;
+    const u=Math.min(1,dt/Math.max(.4,N.dur));const swell=(k===0||N.solo?ease(dt/(.5+A.sw)):1)*(1+A.acc*Math.exp(-dt/.22))*(.82+.18*Math.sin(Math.PI*Math.min(1,u*1.1)));
+    const tail=(k===notes.length-1||N.solo)?Math.min(1,(stop-t)/(N.solo?.6:2.2)):1;
+    const r=Math.max(1,N.f/220),soft=Math.pow(r,-.6);let v=0;for(let h=0;h<H.length;h++)v+=H[h]*Math.pow(A.br,h)*Math.pow(r,-1.6*h)*Math.sin(ph*(h+1));
+    const g0=k>0&&!N.solo?((notes[k-1].a||{g:1}).g):A.g,gNow=g0+(A.g-g0)*ease(dt/.6);buf[j]+=v*gain*gNow*swell*tail*soft}}
+/* 底下一层雾：一直垫着的低音（宮、徵），慢慢进、慢慢散 */
+function mist(buf,notes){const n=buf.length,ease=u=>u<=0?0:u>=1?1:.5-.5*Math.cos(Math.PI*u),D=[.997,1,1.003];
+  for(let j=0;j<n;j++){const t=j/SR,whole=ease(t/3)*Math.min(1,(n/SR-t)/4);let v=0;
+    for(const f of [98,146.83])for(const d of D)v+=.5*Math.sin(6.2832*f*d*t);
+    v*=.55*whole;
+    buf[j]+=v*.016}}
+/* 隔着水听：声音先变远（高音被水面和空气吃掉一点），再在湖面上散开，左右两边各自回响，尾巴拖得很长 */
+function lp(x,fc){const a=1-Math.exp(-6.2832*fc/SR);let y=0;const o=new Float32Array(x.length);for(let i=0;i<x.length;i++){y+=a*(x[i]-y);o[i]=y}return o}
+function hall(x,sp){const o=new Float32Array(x.length),pre=Math.floor(.05*SR),C=[1116,1188,1277,1356,1422,1491,1557,1617],A=[556,441,341,225];
+  C.forEach(c=>{const n=c+sp,b=new Float32Array(n);let k=0,z=0;for(let i=0;i<x.length;i++){const y=b[k];z=y*.45+z*.55;b[k]=(i>=pre?x[i-pre]:0)*.015+z*.76;o[i]+=y;k=(k+1)%n}});
+  A.forEach(a=>{const n=a+sp,b=new Float32Array(n);let k=0;for(let i=0;i<o.length;i++){const bv=b[k];b[k]=o[i]+bv*.5;o[i]=bv-o[i];k=(k+1)%n}});
+  return o}
+function far(x){const d=lp(lp(x,2000),2000),L=hall(d,0),R=hall(d,23);
+  const l=new Float32Array(x.length),r=new Float32Array(x.length);for(let i=0;i<x.length;i++){l[i]=d[i]*.6+L[i]*.8;r[i]=d[i]*.6+R[i]*.8}
+  let m=0;for(let i=0;i<x.length;i++)m=Math.max(m,Math.abs(l[i]),Math.abs(r[i]));const k=m>0?.8/m:1;for(let i=0;i<x.length;i++){l[i]*=k;r[i]*=k}return[l,r]}
+function wav([L,R]){const n=L.length,b=new ArrayBuffer(44+n*4),d=new DataView(b),w=(o,s)=>{for(let i=0;i<s.length;i++)d.setUint8(o+i,s.charCodeAt(i))};
+  w(0,'RIFF');d.setUint32(4,36+n*4,true);w(8,'WAVE');w(12,'fmt ');d.setUint32(16,16,true);d.setUint16(20,1,true);d.setUint16(22,2,true);
+  d.setUint32(24,SR,true);d.setUint32(28,SR*4,true);d.setUint16(32,4,true);d.setUint16(34,16,true);w(36,'data');d.setUint32(40,n*4,true);
+  for(let i=0;i<n;i++){d.setInt16(44+i*4,Math.max(-1,Math.min(1,L[i]))*32000,true);d.setInt16(46+i*4,Math.max(-1,Math.min(1,R[i]))*32000,true)}
+  return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))}
+
+const whole=new Float32Array(Math.ceil((END+TAIL)*SR));bow(whole,S.map((x,i)=>({at:STEP[i],dur:AR[i].d,f:x.f[0],a:AR[i]})).filter(n=>n.f),.07);S.forEach((x,i)=>x.f.slice(1).forEach(f=>bow(whole,[{at:STEP[i],dur:AR[i].d,f,solo:1,a:AR[i]}],.05)));mist(whole,S.map((x,i)=>({at:STEP[i],f:x.f[0]||0})));mp=new Audio(wav(far(whole)));mp.preload='auto';MSTEP=STEP;mp.addEventListener('ended',mnext)}}
+function mtick(){const t=mp.currentTime;let i=-1;MSTEP.forEach((x,j)=>{if(t>=x)i=j});if(i!==mlast&&i>=0){mlast=i;if(ACC)L[i].classList.add('on');else L.forEach((l,j)=>l.classList.toggle('on',j===i));{const s=S[i],ch=String(s[5]).split(' and ').map(x=>x.split(' · ')),ce=ch.map(x=>x[0]).join(' and '),cz=ch.map(x=>x[1]||'').join('、');let big,sm;const ln=x=>'<span class="l">'+x+'</span>';if(pass===1){big=s[0];sm=ln(s[1])+ln(cz+' · '+ce)}else if(pass===2){big=s[2];sm=ln(s[3])}else{big=s[0];sm=ln(s[1])+ln(cz+' · '+s[2])+ln(ce+' · '+s[3])}$('nm').innerHTML=big+sm;B.classList.add('a')}}if(MHOLD&&t>=MSTEP[MSTEP.length-1]+MHOLD&&!mp.paused){mp.pause();mnext();return}if(!mp.paused&&!mp.ended)mraf=requestAnimationFrame(mtick)}
+function mgo(){L.forEach(l=>l.classList.remove('on'));mlast=-1;mp.currentTime=0;mp.play().then(()=>{mraf=requestAnimationFrame(mtick)}).catch(mend)}
+function mstart(){try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}mbuild();clearT();pass=1;phase='listen';B.classList.remove('done','all','a','a2','a3');B.classList.add('lp');$('nm').innerHTML='';mgo()}
+function mnext(){cancelAnimationFrame(mraf);if(pass<3){pass++;B.classList.remove('a');$('nm').innerHTML='';T.push(setTimeout(()=>{if(!ACC)L.forEach(l=>l.classList.remove('on'));mgo()},2500))}else mend()}
+function mend(){cancelAnimationFrame(mraf);pass=0;B.classList.remove('lp','a');$('nm').innerHTML='';L.forEach(l=>l.classList.add('on'));B.classList.add('done','all');phase='done'}
+$('ls').onclick=mstart;
+/* listen:end */
+$('go').onclick=begin;$('ag').onclick=()=>{L.forEach(l=>l.classList.remove('on'));begin()};
+}
+</script>
+<style>.ways{position:fixed;left:0;right:0;bottom:0;z-index:1000;display:flex;justify-content:center;gap:4px;padding:0 0 calc(4px + env(safe-area-inset-bottom));opacity:0;pointer-events:none;transition:opacity 1.2s ease}body:not(.idle):not(.done) .ways{opacity:.7;pointer-events:auto}#ls{display:none!important}body:not(.idle):not(.done) .find{bottom:calc(48px + env(safe-area-inset-bottom,0px))}.ways a{font:inherit;font-weight:300;font-size:13px;letter-spacing:.28em;text-transform:lowercase;color:var(--dim,#9c8a7c);text-decoration:none;padding:12px 16px;min-height:44px;display:inline-flex;align-items:center}</style><nav class="ways" aria-label="listen or read"><a href="six-streams.html">listen</a><a href="journal-six-streams-made.html">read</a></nav><!-- 2026-12-27 08:29：练习到一半也能停下，去 listen（入口页）或 read。08:33：做完不再放（结尾的 listen 按钮藏起来），想听从入口页的 listen 听；做完页的 listen · read 放在 again · forest 那一行 -->
+<style>/* 身体不动：大小、位置从头到尾一样；字不被身体挡（2026-12-27，先在溪在哪里上试定） */body .body,body.a3 .body{height:50svh!important;transition:filter 3.2s ease}body .find,body.a3 .find{top:70svh}@media (max-height:700px){body .body,body.a3 .body{height:47svh!important}body .find,body.a3 .find{top:67svh}}</style>
+</body>
+</html>
