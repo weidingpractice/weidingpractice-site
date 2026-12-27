@@ -362,7 +362,7 @@ function openPoint(pid){ if (document.body.classList.contains('walk')) { /* 2026
 /* 返回键（2026-12-09 07:12：Google App 左下角箭头直接把页面关了）：碰一处、写一句各记一步；返回从写一句回到找法，再返回回到林子；写了一半的字留着 */
 let HS = 0, IGN = 0, STEP = '', DRAFT = '';
 function hpush(){ try { history.pushState({wd: 1}, ''); HS++; } catch (e) {} }
-function closePoint(){ if ($('leaf').classList.contains('on')) shutLeaf(); PEEK = false; panel.classList.remove('on', 'peek'); if (NEXT) setTimeout(() => nextLit(true), 450); document.body.classList.remove('walk'); setTimeout(() => { panel.innerHTML = ''; }, 400);
+function closePoint(){ if ($('leaf').classList.contains('on')) shutLeaf(); PEEK = false; panel.style.transition = 'opacity .45s ease'; panel.classList.remove('on'); setTimeout(() => { if (!panel.classList.contains('on')) panel.classList.remove('peek'); panel.style.transition = ''; }, 500);  /* 2026-12-27：合上时只淡出，不先往上滑一下（原来 on 和 peek 一起去掉，top 往上走时卡片还没淡完） */ if (NEXT) setTimeout(() => nextLit(true), 450); document.body.classList.remove('walk'); setTimeout(() => { panel.innerHTML = ''; }, 400);
   STEP = ''; if (HS > 0) { IGN++; try { history.go(-HS); } catch (e) { IGN--; } } HS = 0; }
 /* 词汇表的词在林子里出现，就链到词汇表那一条（2026-12-16 定）：找法、界面、痕迹、古书原文都算；
    只在是词汇表那个意思时加（吸气、呼气是呼吸，氣府論是书名，氣街是地名，尺寸是大小，都不加）；一张卡片里同一个词只加第一次。 */
