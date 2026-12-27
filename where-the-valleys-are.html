@@ -11,7 +11,7 @@
 html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:17px/1.55 var(--display);overflow:hidden;-webkit-tap-highlight-color:transparent}
 .zh{font-family:var(--body)}
 .stage{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center}
-.top{position:relative;height:27svh;width:100%;text-align:center;padding:calc(4svh + env(safe-area-inset-top,0px)) 24px 0}.slot{position:relative;margin-top:10px}.slot>div{position:absolute;left:0;right:0;top:0}@media (max-height:720px){.word{font-size:24px}.word-en{margin-top:2px}.name{font-size:18px}.name .l,.name .c{font-size:12px}.top{height:29svh}.body{height:62svh!important}}
+.top{position:relative;height:calc(18svh + env(safe-area-inset-top,0px));width:100%;text-align:center;padding:calc(1.5svh + env(safe-area-inset-top,0px)) 24px 0}.slot{position:relative;margin-top:10px}.slot>div{position:absolute;left:0;right:0;top:0}@media (max-height:720px){.word{font-size:24px}.word-en{margin-top:2px}.name{font-size:18px}.name .l,.name .c{font-size:12px}.top{height:calc(19svh + env(safe-area-inset-top,0px))}.body{height:62svh!important}}
 .word{font-size:30px;letter-spacing:.14em;margin-right:-.14em;line-height:1.2;color:var(--glow);opacity:0;transition:opacity 1.4s ease}
 .word-en{font-size:14px;color:var(--dim);letter-spacing:.04em;margin-top:6px;opacity:0;transition:opacity 1.4s ease .2s}
 .ask{font-size:13px;color:var(--dim);letter-spacing:.06em;opacity:0;transition:opacity 1.4s ease .6s}
@@ -178,5 +178,6 @@ $('go').onclick=begin;$('ag').onclick=()=>{L.forEach(l=>l.classList.remove('on')
 }
 </script>
 <style>.ways{position:fixed;left:0;right:0;bottom:0;z-index:1000;display:flex;justify-content:center;gap:4px;padding:0 0 calc(4px + env(safe-area-inset-bottom));opacity:0;pointer-events:none;transition:opacity 1.2s ease}body:not(.idle):not(.done) .ways{opacity:.7;pointer-events:auto}#ls{display:none!important}body:not(.idle):not(.done) .find{bottom:calc(48px + env(safe-area-inset-bottom,0px))}.ways a{font:inherit;font-weight:300;font-size:13px;letter-spacing:.28em;text-transform:lowercase;color:var(--dim,#9c8a7c);text-decoration:none;padding:12px 16px;min-height:44px;display:inline-flex;align-items:center}</style><nav class="ways" aria-label="listen or read"><a href="ten-valleys.html">listen</a><a href="journal-ten-valleys-made.html">read</a></nav><!-- 2026-12-27 08:29：练习到一半也能停下，去 listen（入口页）或 read。08:33：做完不再放（结尾的 listen 按钮藏起来），想听从入口页的 listen 听；做完页的 listen · read 放在 again · forest 那一行 -->
+<style>/* 身体不动：大小、位置从头到尾一样；字不被身体挡（2026-12-27，先在溪在哪里上试定） */body .body,body.a3 .body{height:50svh!important;transition:filter 3.2s ease}body .find,body.a3 .find{top:70svh}@media (max-height:700px){body .body,body.a3 .body{height:47svh!important}body .find,body.a3 .find{top:67svh}}</style>
 </body>
 </html>
