@@ -1,0 +1,112 @@
+{
+ "schema_version": "point/0.2",
+ "id": "SP18",
+ "type": "point",
+ "names": {
+  "zh": "天谿",
+  "trad": "天谿",
+  "pinyin": "Tianxi",
+  "gloss_en": {
+   "天": "top",
+   "谿": "streambed"
+  },
+  "gloss_note": "逐字的英文词：天＝top，与天泉同字同词；谿＝streambed，与太谿、俠谿、解谿、後谿、陽谿同字同词；英文词由本站选定"
+ },
+ "image": {
+  "en": "A streambed at the top of the body, on the side of the chest.",
+  "boundary_en": "The classical texts do not say this. It is our reading of the characters, not the reason for the name.",
+  "note": "意象句：本站写的一个画面，不是原文，不是译名；「天」「谿」两个字的意思都在句子里；照天泉「A spring at the top of the arm.」；六个谿里唯一不在手脚上、位置最高的一个，是读法"
+ },
+ "license": {
+  "traces": "CC0-1.0",
+  "site_text": "CC-BY-4.0",
+  "classical_text": "公有领域",
+  "leaf_images": "各收藏馆条款"
+ },
+ "finding_paths": [
+  {
+   "id": "TIXF1",
+   "text": "胸口外侧，乳头正外方约三横指，与乳头同高。",
+   "en": "At nipple height on the outer chest, about three finger-widths out to the side.",
+   "en_note": "桥的翻译，不是原文",
+   "origin": "方位，不是找到的：乳头外二寸据《甲乙經》章名「俠氣戶兩傍各二寸」与氣戶一列（乳中所在）离任脉四寸推出；「约三横指」「与乳头同高（第 4 肋间）」是今人标准（B，研究助手 12-27 核）；守林人 12-27 16:22–16:43 定：这一串穴挤在一个手掌长的地方，不必用手找，只写位置；不写窝（胸口有肉、有脂肪摸不到）；不写姿势",
+   "shown_first": true
+  },
+  {
+   "id": "TIXF2",
+   "text": "天谿在胷鄉下一寸六分陷者中。",
+   "origin": "《针灸甲乙经》卷三 · 四库全书本（浙江大学图书馆藏，archive.org 06049929.cn）· 扫描件第 64 页（扫描件页序，不是原书叶码） · 逐字照录 A · 只说位置 · 这是古书写的，不是国标定位",
+   "grade": "A",
+   "grade_level": "verbatim",
+   "grade_label": "逐字照录 A",
+   "glyph_pending": false,
+   "leaf_image": "yuanye/jiayi-siku-3-064.jpg",
+   "scan_page": "扫描件第 64 页",
+   "page_note": "这是扫描件页序，不是原书叶码",
+   "leaf_url": "https://archive.org/details/06049929.cn/page/n63"
+  }
+ ],
+ "finding_paths_not_on_site": [
+  {
+   "id": "国标",
+   "why": "GB/T 12346—2021 的定位原文；国标文本受著作权保护，因版权限制不公开，原文和条号后台留档"
+  }
+ ],
+ "here": {
+  "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
+  "classical": [
+   {
+    "id": "TIX-01",
+    "text": "天谿在胷鄉下一寸六分陷者中足太隂脈氣所發仰而取之",
+    "punctuated": "天谿在胷鄉下一寸六分陷者中，足太隂脈氣所發，仰而取之。",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《针灸甲乙经》",
+     "chapter": "卷三·胷自雲門俠氣戶兩傍各二寸下行至食竇凡十二穴第十七",
+     "base_text": "四库全书本",
+     "page": "扫描件第 64 页",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "note": "第 64 页左起第 2 栏接第 1 栏整句照录（含「仰而取之」，同陰陵泉收「伸足乃得之」）；其后是刺灸内容，不收。「胷」照原叶（胸的异体），「隂」守林人 认",
+     "leaf_image": "yuanye/jiayi-siku-3-064.jpg",
+     "frame_percent": [
+      [
+       24.0,
+       12.0,
+       31.5,
+       89.5
+      ],
+      [
+       15.0,
+       12.0,
+       22.5,
+       25.5
+      ]
+     ],
+     "held": "浙江大学图书馆藏 四库全书本《鍼灸甲乙經》卷三～卷四，CADAL 扫描（archive.org 06049929.cn）"
+    }
+   }
+  ],
+  "traces": []
+ },
+ "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=SP18",
+ "grades": {
+  "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
+  "B": "二手录文，未对原叶"
+ },
+ "explicitly_not_claimed": "记录的是古书原文和身体痕迹；不主张穴位实体存在，不推导疗效；这里只写位置，不是谁找到的；「与乳头同高」借今人第 4 肋间标准，古书只说「胷鄉下一寸六分」；乳房下垂、哺乳后、手术后的人乳头不一定在第 4 肋间；「三横指」是今人换算，古书是「二寸」（由章名推出）",
+ "channel": [
+  {
+   "zh": "足太陰",
+   "en": "Spleen channel"
+  }
+ ],
+ "channel_source": {
+  "text": "《针灸甲乙经》四库全书本（浙江大学图书馆藏，archive.org 06049929.cn）卷三·胷自雲門俠氣戶兩傍各二寸下行至食竇凡十二穴第十七，扫描件第 64 页（天谿條「足太隂脈氣所發」）",
+  "grade": "A",
+  "note": "经名照《甲乙經》：这一句自己写的「之會」，否则所在篇名；篇名在原叶上看过"
+ }
+}
