@@ -198,5 +198,6 @@ document.getElementById('play').addEventListener('click',play);
 g.addEventListener('click',e=>{const i=e.target.dataset&&e.target.dataset.i;if(i===undefined)return;stop();document.querySelectorAll(`[data-i="${i}"]`).forEach(x=>x.dataset.lit='1');show(+i);build();const a=single[+i];if(a){a.currentTime=0;a.play().catch(()=>{})};});
 }
 </script>
+<style>.ways{position:fixed;left:0;right:0;bottom:0;z-index:1000;display:flex;justify-content:center;gap:4px;padding:0 0 calc(10px + env(safe-area-inset-bottom));opacity:0;pointer-events:none;transition:opacity 1.2s ease}.ways.on{opacity:.75;pointer-events:auto}.ways a{font:inherit;font-weight:300;font-size:13px;letter-spacing:.28em;text-transform:lowercase;color:var(--dim);text-decoration:none;padding:12px 16px;min-height:44px;display:inline-flex;align-items:center}</style><nav class="ways" aria-label="read or practise"><a href="journal-ten-valleys-made.html">read</a><a href="where-the-valleys-are.html">practise</a></nav><script>{/* 2026-12-27 08:22：听到一半也能去 read、practise：曲子在走（三个字隐去）时，底下留这两个 */const C=document.querySelector('.ctl'),W=document.querySelector('.ways');if(C&&W){const u=()=>W.classList.toggle('on',C.classList.contains('quiet'));new MutationObserver(u).observe(C,{attributes:true,attributeFilter:['class']});u()}}</script>
 </body>
 </html>
