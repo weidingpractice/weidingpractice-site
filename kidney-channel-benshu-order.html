@@ -27,6 +27,16 @@ body{font:17px/1.55 var(--display);overflow-x:clip;min-height:100dvh;display:fle
 #ord button.no{animation:no .5s}
 @keyframes no{0%,100%{transform:none}35%{transform:translateY(-3px)}70%{transform:translateY(2px)}}
 #ord.fin button{opacity:.78}
+#info{position:fixed;left:0;right:0;top:30svh;max-height:31svh;overflow:auto;padding:0 26px;z-index:6;opacity:0;transition:opacity 1.6s;text-align:left;text-shadow:0 0 8px rgba(30,12,10,.9)}
+#info.on{opacity:1}
+#info p{margin:0}
+#info .nm{font-size:19px;line-height:1.3}
+#info .nm .l{font-size:12px;color:var(--dim);letter-spacing:.04em;margin-left:6px}
+#info .g{font-size:12.5px;color:var(--dim);letter-spacing:.03em;margin:2px 0 8px}
+#info .im{font-size:14px;line-height:1.5}
+#info .imb{font-size:10.5px;line-height:1.45;color:var(--dim);margin:0 0 8px}
+#info .h{font-size:11.5px;color:var(--dim);margin-bottom:2px}
+#info .fp{font-size:13.5px;line-height:1.6}
 body.prac #ttl{display:none}
 #hint{position:fixed;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom));margin:0;text-align:center;font-size:12px;letter-spacing:.12em;color:var(--dim);opacity:.7;z-index:6;transition:opacity 1.5s}
 #ord.fin~#hint{opacity:0}
@@ -233,7 +243,13 @@ const box=document.createElement('div');box.id='ord';box.setAttribute('aria-labe
 const hint=document.createElement('p');hint.id='hint';hint.innerHTML='<span class="zh">照書裏的次序</span> · <span lang="en">in the order of the book</span>';document.body.appendChild(hint);
 const idx=[0,1,2,3,4];for(let i=4;i>0;i--){const j=Math.floor(Math.random()*(i+1));[idx[i],idx[j]]=[idx[j],idx[i]]}
 while(idx[0]===0||idx.join()==='0,1,2,3,4'){for(let i=4;i>0;i--){const j=Math.floor(Math.random()*(i+1));[idx[i],idx[j]]=[idx[j],idx[i]]}}
-const D=window.__S||[];
+const INFO=[{"n": "湧泉", "p": "Yǒngquán · KI1", "u": "liuhen-yongquan.html", "c": "Kidney channel · 足少陰", "g": "湧 surge · 泉 spring", "im": "Where your sole meets the ground, water from deep in the earth comes up by itself.", "zh": "坐在地上，双手抱膝。脚趾像手指一样往内卷，足心里那个窝，差不多就是湧泉。", "en": "Sit on the floor. Hug your knees. Curl your toes in, the way you curl your fingers. Find the hollow in the centre of your sole. That is roughly Yongquan."}, {"n": "然谷", "p": "Rángǔ · KI2", "u": "liuhen-rangu.html", "c": "Kidney channel · 足少陰", "g": "然 burning · 谷 valley", "im": "A valley where the water runs and a fire burns beneath.", "zh": "翘二郎腿。在翘起那只脚的踝骨前下方，用大拇指摸到一块凸出来的大骨头，非常明显。从它往大脚趾和脚心的方向稍稍一摸，沿着骨头有一个窝。差不多就是然谷。", "en": "Sit and cross one leg over the other. Use your thumb on the raised foot. Find the large bone that sticks out in front of and below the anklebone. Notice how clearly it stands out. Feel from it a little towards the big toe and the sole. Follow the bone to a hollow. That is roughly Rangu."}, {"n": "太谿", "p": "Tàixī · KI3", "u": "liuhen-taixi.html", "c": "Kidney channel · 足少陰", "g": "太 great · 谿 streambed", "im": "A great streambed, behind the inner ankle.", "zh": "跷二郎腿坐着，用对侧手的中指，摸脚后跟上方的内侧，有一个窝。差不多就是太谿。", "en": "Sit and cross one leg over the other. Use the middle finger of the opposite hand. Touch just above the heel, on the inner side. There is a hollow. That is roughly Taixi."}, {"n": "復溜", "p": "Fùliū · KI7", "u": "liuhen-fuliu.html", "c": "Kidney channel · 足少陰", "g": "", "im": "", "zh": "用大拇指，从脚踝内侧凸出来的那块大骨头往上摸，大约三根手指宽的地方，有一个窝，按下去有点酸。差不多就是復溜。", "en": ""}, {"n": "陰谷", "p": "Yīngǔ · KI10", "u": "liuhen-yingu.html", "c": "Kidney channel · 足少陰", "g": "陰 shade · 谷 valley", "im": "A valley on the shaded side, where the knee folds.", "zh": "腿弯着。用对侧手的中指，卡在膝盖内侧两条筋当中。腿一屈一伸，指头底下是一个窝，差不多一个指头大。差不多就是陰谷。", "en": "Bend your knee. Place the middle finger of the opposite hand between the two cords on the inner side of the knee. Bend and straighten the leg. Under the fingertip is a hollow, about one finger wide. That is roughly Yingu."}];
+const EN=/[?&]lang=en\b/.test(location.search)||(!/[?&]lang=zh\b/.test(location.search)&&!/^zh/i.test(navigator.language||''));
+const IMB='The classical texts do not say this. It is our reading of the characters, not the reason for the name.';
+const FH=EN?'One person found it this way:':'有一个人是这样找到的：';
+const pane=document.createElement('div');pane.id='info';document.body.appendChild(pane);
+function showInfo(i){const x=INFO[i];const fp=(EN&&x.en)?x.en:x.zh;const fl=(EN&&x.en)?'en':'zh-Hans';
+ pane.classList.remove('on');setTimeout(()=>{pane.innerHTML=`<p class="nm"><a class="pl" href="${x.u}" target="_blank" rel="noopener"><span class="zh">${x.n}</span></a> <span class="l" lang="en">${x.p}</span></p><p class="g" lang="en">${x.c}${x.g?' · '+x.g:''}</p>`+(x.im?`<p class="im" lang="en">${x.im}</p><p class="imb" lang="en">${IMB}</p>`:'')+`<p class="h">${FH}</p><p class="fp" lang="${fl}">${fp}</p>`;pane.classList.add('on')},250)}
 function lab(i){const x=S[i];return `<span class="z">${x.v}</span><span class="e" lang="en">${x.e}</span>`}
 idx.forEach(i=>{const b=document.createElement('button');b.type='button';b.dataset.k=i;b.innerHTML=lab(i);box.appendChild(b)});
 let next=0;K.build();
@@ -241,6 +257,7 @@ box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.cla
   if(i!==next){b.classList.remove('no');void b.offsetWidth;b.classList.add('no');return}
   b.classList.add('done');document.querySelectorAll('.dot,.halo').forEach(x=>x.classList.toggle('on',x.dataset.i==String(i)));
   const a=K.single&&K.single[i];if(a){try{K.single.forEach(z=>z&&z.pause());a.currentTime=0;a.play().catch(()=>{})}catch(err){}}
+  showInfo(i);hint.style.opacity=0;
   next++;
   if(next===5){setTimeout(()=>{[...box.children].sort((p,q)=>p.dataset.k-q.dataset.k).forEach(c=>box.appendChild(c));box.classList.add('fin')},1800)}
 });
