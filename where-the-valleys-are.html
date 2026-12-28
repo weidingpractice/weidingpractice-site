@@ -100,7 +100,7 @@ function answer(){const i=order[k],s=S[i];B.classList.remove('q');$('nm').innerH
 /* 一轮做完：十个谷从脚往头一个一个亮（顺序同十谷页的乐音顺序），全亮后身体再亮一点，然后出字 */
 function finish(){clearT();B.classList.remove('q','a','a2','a3');$('w').textContent='';$('we').textContent='';phase='reveal';L.forEach((l,i)=>T.push(setTimeout(()=>l.classList.add('on'),900+i*650)));T.push(setTimeout(()=>B.classList.add('all'),900+10*650+400));T.push(setTimeout(()=>{B.classList.add('done');phase='done'},900+10*650+2600))}
 function begin(){T.push(setTimeout(()=>{try{mbuild()}catch(e){}},2500));B.classList.remove('idle','done','all');order=shuffle([0,1,2,3,4,5,6,7,8,9]);k=0;ask()}
-document.addEventListener('click',e=>{if(e.target.closest('a,button'))return;if(phase==='q')answer();else if(phase==='a1')full();else if(phase==='a'){k++;if(k<10)ask();else finish()}});
+document.addEventListener('click',e=>{if(e.target.closest('a,button'))return;if(B.classList.contains('idle')){begin();return}/* 2026-12-28 开始页点哪里都能开始 */if(phase==='q')answer();else if(phase==='a1')full();else if(phase==='a'){k++;if(k<10)ask();else finish()}});
 
 
 
@@ -178,6 +178,6 @@ $('go').onclick=begin;$('ag').onclick=()=>{L.forEach(l=>l.classList.remove('on')
 }
 </script>
 <style>.ways{position:fixed;left:0;right:0;bottom:0;z-index:1000;display:flex;justify-content:center;gap:4px;padding:0 0 calc(4px + env(safe-area-inset-bottom));opacity:0;pointer-events:none;transition:opacity 1.2s ease}body:not(.idle):not(.done) .ways{opacity:.7;pointer-events:auto}#ls{display:none!important}body:not(.idle):not(.done) .find{bottom:calc(48px + env(safe-area-inset-bottom,0px))}.ways a{font:inherit;font-weight:300;font-size:13px;letter-spacing:.28em;text-transform:lowercase;color:var(--dim,#9c8a7c);text-decoration:none;padding:12px 16px;min-height:44px;display:inline-flex;align-items:center}</style><nav class="ways" aria-label="listen or read"><a href="ten-valleys.html">listen</a><a href="journal-ten-valleys-made.html">read</a></nav><!-- 2026-12-27 08:29：练习到一半也能停下，去 listen（入口页）或 read。08:33：做完不再放（结尾的 listen 按钮藏起来），想听从入口页的 listen 听；做完页的 listen · read 放在 again · forest 那一行 -->
-<style>/* 身体不动：大小、位置从头到尾一样；字不被身体挡（2026-12-27，先在溪在哪里上试定） */body .body,body.a3 .body{height:50svh!important;transition:filter 3.2s ease}body .find,body.a3 .find{top:70svh}@media (max-height:700px){body .body,body.a3 .body{height:47svh!important}body .find,body.a3 .find{top:67svh}}</style>
+<style>/* 身体不动：大小、位置从头到尾一样；字不被身体挡（2026-12-27，先在溪在哪里上试定） */body .body,body.a3 .body{height:50svh!important;transition:filter 3.2s ease}body .find,body.a3 .find{top:62svh;padding-top:2.2em;background:linear-gradient(to bottom,rgba(56,26,23,0) 0,rgba(56,26,23,.78) 2.2em,rgba(56,26,23,.88) 100%)}@media (max-height:700px){body .body,body.a3 .body{height:47svh!important}body .find,body.a3 .find{top:59svh}}/* 2026-12-28：字可以盖过身体一点，盖住的地方要看得清（底下一层渐深的底色） */</style>
 </body>
 </html>
