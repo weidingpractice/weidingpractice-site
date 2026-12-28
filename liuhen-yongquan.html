@@ -339,6 +339,9 @@ const PART = {'KI7':['内踝上三指','three fingers above the inner anklebone'
 const partEn = () => PART[D.id] ? ' · ' + PART[D.id][1] : '', partZh = () => PART[D.id] ? ' · ' + PART[D.id][0] : '';
 /* 组的总表（2026-12-27 07:57–07:59 定架构）：卡片上凡是说到这一组的地方（英文逐字、底下「八泉 →」「十谷 →」）都从这里取链接；加一组＝加一行。
    eight-springs.html 是给 Austin 的那一页（/austin 跳过去），在系统外面，冻住不动；林子不链它。 */
+/* 作品不是按字分的组：肾经《本輸》一图，五站卡片底下各一行入口（2026-12-28 定） */
+const WORKS = [{ids: ['KI1', 'KI2', 'KI3', 'KI7', 'KI10'], u: 'kidney-channel-benshu.html', zh: '足少陰 · 《本輸》', en: 'Kidney Channel · Benshu'}];
+const workHtml = () => WORKS.filter(w => w.ids.includes(D.id)).map(w => '<p class="nt' + (EN ? ' en' : '') + '"><a class="ntw" href="' + w.u + '">' + esc(T(w.zh, w.en)) + ' →</a></p>').join('');
 const GROUPS = {'泉': {u: 'springs.html', zh: '八泉', en: 'Eight Springs'}, '谷': {u: 'ten-valleys.html', zh: '十谷', en: 'Ten Valleys'}, '谿': {u: 'six-streams.html', zh: '六谿', en: 'Six Streams'}};
 const nameTop = () => '<div class="name">' + D.name + '<small lang="en">' + D.en + partEn() + (/^REGION-/.test(D.id) ? '' : ' · ' + D.id) + '</small></div>' + chLine() + (D.gloss ? '<p class="gl" lang="en">' + esc(D.gloss).split(' · ').map(it => { const g = GROUPS[it.split(' ')[0]]; return g ? '<a class="gl-q" href="' + g.u + '">' + it + '</a>' : it; }).join(' · ') + '</p>' : '');  /* 2026-12-27：逐字里属于一组的字（如「泉 spring」）整个是链接，进那一组的入口页（GROUPS） */
 /* 名字那块折起来（2026-12-13 起，所有地方都这样）：只显示名字＋逐字；点名字才展开意象句，边界句紧跟在意象句下面 */
@@ -469,7 +472,7 @@ panel.addEventListener('click', e => { const b = e.target.closest && e.target.cl
 function findHtml(){
   return nameH() + enSign() +
     '<details class="fd"><summary>' + esc(EN && D.frontLabelEn ? D.frontLabelEn : D.frontLabel) + '</summary><p class="t"' + (EN && D.front.en ? ' lang="en"' : '') + '>' + esc(EN && D.front.en ? D.front.en : D.front.text) + '</p></details>' +  /* 找法折起来（2026-12-18：字越少越好，经络点亮后看得清那条线；要看再点） */
-    restHtml(false) + flowHtml() + (D.spring !== undefined ? noteHtml(D.spring, GROUPS['泉'].u, T(GROUPS['泉'].zh, GROUPS['泉'].en), D.spring ? T('这一泉在《八泉》里是「' + D.spring + '」', 'This spring sounds ' + D.spring + ' in Eight Springs') : T('这一泉在《八泉》里不响：古书没给任脈配音', 'This spring is silent in Eight Springs: the books give its vessel no note')) + esNext() : '') + (D.valley !== undefined ? noteHtml(D.valley, GROUPS['谷'].u, T(GROUPS['谷'].zh, GROUPS['谷'].en), T('这一谷在《十谷》里是「' + D.valley + '」', 'This valley sounds ' + D.valley + ' in Ten Valleys')) + vsNext() : '') + (D.stream !== undefined ? noteHtml(D.stream, GROUPS['谿'].u, T(GROUPS['谿'].zh, GROUPS['谿'].en), T('这一谿在《六谿》里是「' + D.stream + '」', 'This stream sounds ' + D.stream + ' in Six Streams')) + xsNext() : '') +
+    restHtml(false) + flowHtml() + (D.spring !== undefined ? noteHtml(D.spring, GROUPS['泉'].u, T(GROUPS['泉'].zh, GROUPS['泉'].en), D.spring ? T('这一泉在《八泉》里是「' + D.spring + '」', 'This spring sounds ' + D.spring + ' in Eight Springs') : T('这一泉在《八泉》里不响：古书没给任脈配音', 'This spring is silent in Eight Springs: the books give its vessel no note')) + esNext() : '') + (D.valley !== undefined ? noteHtml(D.valley, GROUPS['谷'].u, T(GROUPS['谷'].zh, GROUPS['谷'].en), T('这一谷在《十谷》里是「' + D.valley + '」', 'This valley sounds ' + D.valley + ' in Ten Valleys')) + vsNext() : '') + (D.stream !== undefined ? noteHtml(D.stream, GROUPS['谿'].u, T(GROUPS['谿'].zh, GROUPS['谿'].en), T('这一谿在《六谿》里是「' + D.stream + '」', 'This stream sounds ' + D.stream + ' in Six Streams')) + xsNext() : '') + workHtml() +
     '<div class="row"><button type="button" class="b" id="nf">' + T('没找到', "Didn't find it") + '</button><button type="button" class="b solid" id="yf">' + T('找到了', 'Found it') + '</button></div>';
 }
 function wireFind(){ wireLeaves(); wireSign();
