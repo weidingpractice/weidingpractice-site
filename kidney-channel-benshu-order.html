@@ -50,7 +50,13 @@ body:not(.idle):not(.done) .foot{display:none}
 <link rel="canonical" href="https://weidingpractice.com/kidney-channel-benshu-order.html">
 <style>.ways{position:fixed;left:0;right:0;bottom:0;z-index:1000;display:flex;justify-content:center;gap:4px;padding:0 0 calc(4px + env(safe-area-inset-bottom));opacity:0;pointer-events:none;transition:opacity 1.2s ease}body:not(.idle):not(.done) .ways{opacity:.7;pointer-events:auto}#ls{display:none!important}body:not(.idle):not(.done) .find{bottom:calc(48px + env(safe-area-inset-bottom,0px))}.ways a{font:inherit;font-weight:300;font-size:13px;letter-spacing:.28em;text-transform:lowercase;color:var(--dim,#9c8a7c);text-decoration:none;padding:12px 16px;min-height:44px;display:inline-flex;align-items:center}/* 身体不动：大小、位置从头到尾一样；字不被身体挡（2026-12-27，先在溪在哪里上试定） */body .body,body.a3 .body{height:50svh!important;transition:filter 3.2s ease}body .find,body.a3 .find{top:62svh;padding-top:2.2em;background:linear-gradient(to bottom,rgba(56,26,23,0) 0,rgba(56,26,23,.78) 2.2em,rgba(56,26,23,.88) 100%)}@media (max-height:700px){body .body,body.a3 .body{height:47svh!important}body .find,body.a3 .find{top:59svh}}/* 2026-12-28：字可以盖过身体一点，盖住的地方要看得清（底下一层渐深的底色） */
 /* 排次序：五列竖排代替八泉的部位词（2026-12-28） */
-.top{height:calc(22svh + env(safe-area-inset-top,0px))}
+.top{height:calc(25svh + env(safe-area-inset-top,0px))}
+/* 主题要看得见：开始页大字「足少陰 Kidney Channel」，做题时顶上一行小字 */
+.start .t small.kc{text-transform:uppercase;letter-spacing:.22em;font-size:12px}
+.start .sub2{font-size:14px;color:var(--dim);margin-top:14px;letter-spacing:.06em}
+.kt{font-size:12px;letter-spacing:.28em;color:var(--dim);opacity:0;transition:opacity 1.4s ease;margin:0 0 6px}
+.kt .zh{font-size:14px;letter-spacing:.3em;color:var(--ink);opacity:.8}
+body:not(.idle) .kt{opacity:1}
 #ord{display:flex;flex-direction:row-reverse;justify-content:center;gap:12px;opacity:0;transition:opacity 1.4s ease}
 body:not(.idle) #ord{opacity:1}
 #ord button{padding:4px 3px;letter-spacing:0;text-transform:none;color:var(--ink);display:flex;flex-direction:row-reverse;gap:4px;align-items:flex-start;transition:opacity 1.2s,transform .3s}
@@ -60,17 +66,17 @@ body:not(.idle) #ord{opacity:1}
 #ord button.no{animation:no .5s}
 #ord button.now{opacity:1}
 @keyframes no{0%,100%{transform:none}35%{transform:translateY(-3px)}70%{transform:translateY(2px)}}
-#nm{position:fixed;left:0;right:0;top:calc(23svh + env(safe-area-inset-top,0px));text-align:center;z-index:4;text-shadow:0 0 8px rgba(56,26,23,.9)}
-body .body,body.a3 .body{height:46svh!important}
+#nm{position:fixed;left:0;right:0;top:calc(26svh + env(safe-area-inset-top,0px));text-align:center;z-index:4;text-shadow:0 0 8px rgba(56,26,23,.9)}
+body .body,body.a3 .body{height:44svh!important}
 body.done .name{opacity:1}
 #nm .w{display:block;font-size:26px;letter-spacing:.14em;margin-right:-.14em;line-height:1.2;color:var(--glow)}
 #nm .we{display:block;font-size:13px;color:var(--dim);letter-spacing:.04em;margin:4px 0 10px}
-@media (max-height:700px){body .body,body.a3 .body{height:43svh!important}}
+@media (max-height:700px){body .body,body.a3 .body{height:41svh!important}}
 </style>
 </head>
 <body class="idle">
 <div class="stage">
-  <div class="top"><div id="ord" aria-label="Tap the five stations in the order the book gives them"></div></div>
+  <div class="top"><div class="kt"><span class="zh">足少陰</span> <span lang="en">KIDNEY CHANNEL</span></div><div id="ord" aria-label="Tap the five stations in the order the book gives them"></div></div>
   <div class="body" id="bd">
     <img src="eight-springs-portrait.jpg?v=7" alt="一个身体，肾经《本輸》五站的位置会亮起来（位置是示意，不是量出来的）">
     <div class="l2" data-i="0"></div><div class="l2" data-i="1"></div><div class="l2" data-i="2"></div><div class="l2" data-i="3"></div><div class="l2" data-i="4"></div>
@@ -79,7 +85,8 @@ body.done .name{opacity:1}
 <div class="name" id="nm"></div>
 <div class="find" id="fd"><p class="im" lang="en" id="imw"><span id="im"></span><sup>*</sup></p><p class="imb" lang="en" id="imb">* The classical texts do not say this. It is our reading of the characters, not the reason for the name.</p><div class="h" id="fh"></div><p id="fp"></p></div>
 <div class="start">
-  <div class="t zh">五站的次序<small lang="en">The order of the five stations</small></div>
+  <div class="t zh">足少陰<small lang="en" class="kc">Kidney Channel</small></div>
+  <div class="sub2"><span class="zh">五站的次序</span> · <span lang="en">The order of the five stations</span></div>
   <div class="how"><span class="zh">照《本輸》的次序点</span><span lang="en">in the order of the Benshu</span></div>
 </div>
 <div class="go"><button id="go">begin</button></div>
