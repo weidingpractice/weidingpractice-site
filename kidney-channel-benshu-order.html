@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" translate="no">
+<head>
+<meta charset="utf-8"><link rel="stylesheet" href="fonts.css?v=eaa36c82">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>五站的次序 · The order of the five stations · Kidney Channel · 足少陰 · 《本輸》</title>
+<meta name="description" content="A little game: tap the five stations of the Kidney channel in the order the Benshu gives them. 照《本輸》的次序，点出肾经的五站。">
+<style>
+:root{color-scheme:dark;--bg:#381a17;--ink:#efe3d6;--dim:#9c8a7c;--glow:#f2c890;--line:rgba(239,227,214,.14)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:17px/1.55 var(--display);overflow:hidden;-webkit-tap-highlight-color:transparent}
+.zh{font-family:var(--body)}
+.stage{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center}
+.top{position:relative;height:calc(18svh + env(safe-area-inset-top,0px));width:100%;text-align:center;padding:calc(1.5svh + env(safe-area-inset-top,0px)) 24px 0}.slot{position:relative;margin-top:10px}.slot>div{position:absolute;left:0;right:0;top:0}@media (max-height:720px){.word{font-size:24px}.word-en{margin-top:2px}.name{font-size:18px}.name .l,.name .c{font-size:12px}.top{height:calc(19svh + env(safe-area-inset-top,0px))}.body{height:62svh!important}}
+.word{font-size:30px;letter-spacing:.14em;margin-right:-.14em;line-height:1.2;color:var(--glow);opacity:0;transition:opacity 1.4s ease}
+.word-en{font-size:14px;color:var(--dim);letter-spacing:.04em;margin-top:6px;opacity:0;transition:opacity 1.4s ease .2s}
+.ask{font-size:13px;color:var(--dim);letter-spacing:.06em;opacity:0;transition:opacity 1.4s ease .6s}
+.name{font-size:22px;color:var(--ink);line-height:1.3;letter-spacing:.06em;opacity:0;transition:opacity 2.4s ease}
+.name .c{opacity:0;transition:opacity 2.4s ease}body.a2 .name .c{opacity:1}.name .l{display:block;font-size:13px;color:var(--dim);letter-spacing:.04em;margin-top:4px}.name .c{display:block;font-size:13px;color:var(--dim);letter-spacing:.04em;margin-top:2px}
+body.q .word,body.q .word-en{opacity:1}
+body.a .word,body.a .word-en{opacity:1}
+body.a .name{opacity:1}
+.body{position:relative;transition:height 2.4s ease;height:65svh;aspect-ratio:900/1950;max-width:100vw;-webkit-mask-image:radial-gradient(ellipse 60% 52% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 60% 52% at 50% 50%,#000 62%,transparent 100%)}
+.body img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.l2{position:absolute;inset:0;background:url(eight-springs-portrait-lit.jpg?v=7) center/cover no-repeat;-webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;opacity:0;transition:opacity 1.8s ease;pointer-events:none}
+.l2.on{opacity:.95}
+.l2[data-i="0"]{-webkit-mask-image:url(kidney-benshu-portrait-m0.png?v=1);mask-image:url(kidney-benshu-portrait-m0.png?v=1)}
+.l2[data-i="1"]{-webkit-mask-image:url(kidney-benshu-portrait-m1.png?v=1);mask-image:url(kidney-benshu-portrait-m1.png?v=1)}
+.l2[data-i="2"]{-webkit-mask-image:url(kidney-benshu-portrait-m2.png?v=1);mask-image:url(kidney-benshu-portrait-m2.png?v=1)}
+.l2[data-i="3"]{-webkit-mask-image:url(kidney-benshu-portrait-m3.png?v=1);mask-image:url(kidney-benshu-portrait-m3.png?v=1)}
+.l2[data-i="4"]{-webkit-mask-image:url(kidney-benshu-portrait-m4.png?v=1);mask-image:url(kidney-benshu-portrait-m4.png?v=1)}
+.start,.again{position:fixed;left:0;right:0;text-align:center;z-index:5}
+.start{top:calc(4svh + env(safe-area-inset-top,0px));padding:0 28px}
+.start .t{font-size:22px;letter-spacing:.18em;margin-right:-.18em}
+.start .t small{display:block;font-size:13px;letter-spacing:.08em;color:var(--dim);margin-top:4px}
+.start .how{font-size:14px;color:var(--dim);margin-top:12px;line-height:1.7}
+.start .how span{display:block}
+button{font:inherit;font-size:14px;letter-spacing:.28em;text-transform:lowercase;color:var(--dim);background:none;border:0;padding:12px 18px;cursor:pointer}
+.go{position:fixed;left:0;right:0;bottom:calc(5svh + env(safe-area-inset-bottom,0px));text-align:center;z-index:5}
+body:not(.idle) .start,body:not(.idle) .go{display:none}
+.again{bottom:calc(5svh + env(safe-area-inset-bottom,0px));display:none}
+body.done .again{display:block}
+.end{font-size:14px;color:var(--dim);letter-spacing:.06em;opacity:0;transition:opacity 2s ease 1s}
+body.done .end{opacity:1}
+.foot{position:fixed;left:0;right:0;bottom:calc(1svh + env(safe-area-inset-bottom,0px));text-align:center;font-size:10.5px;line-height:1.5;padding:0 20px;color:var(--dim);opacity:.55}
+.foot a{color:inherit}
+body:not(.idle):not(.done) .foot{display:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.find{position:fixed;left:0;right:0;top:62svh;bottom:calc(3svh + env(safe-area-inset-bottom,0px));padding:0 26px;overflow:auto;opacity:0;transition:opacity 2.4s ease;pointer-events:none;text-align:left}.find .h{font-size:12px;color:var(--dim);letter-spacing:.04em;margin-bottom:4px}.find p{margin:0;font-size:14px;line-height:1.65}body.a3 .body{height:44svh!important}body.a3 .find{top:68svh}body.a3 .find{opacity:1;pointer-events:auto}@media (max-height:720px){.find{top:61svh}.find p{font-size:13px;line-height:1.55}body.a3 .body{height:40svh!important}body.a3 .find{top:65svh}}.name .g{display:block;font-size:13px;color:var(--dim);letter-spacing:.04em;margin-top:2px}.find .im{font-size:15px;line-height:1.55;color:var(--ink);margin:0 0 4px}.find .im sup{font-size:.6em;color:var(--dim);margin-left:2px}.find .imb{font-size:11px;line-height:1.5;color:var(--dim);margin:0 0 12px}@media (max-height:720px){.name .g{font-size:12px}.find .im{font-size:14px}}.again .fo{font-size:14px;letter-spacing:.28em;color:var(--dim);text-decoration:none;padding:12px 18px;display:inline-block}.pl{color:inherit;text-decoration:none;border-bottom:1px dotted rgba(240,206,140,.45);padding-bottom:1px}.slot>.end,.slot>.ask{pointer-events:none}</style>
+<link rel="canonical" href="https://weidingpractice.com/kidney-channel-benshu-order.html">
+<style>.ways{position:fixed;left:0;right:0;bottom:0;z-index:1000;display:flex;justify-content:center;gap:4px;padding:0 0 calc(4px + env(safe-area-inset-bottom));opacity:0;pointer-events:none;transition:opacity 1.2s ease}body:not(.idle):not(.done) .ways{opacity:.7;pointer-events:auto}#ls{display:none!important}body:not(.idle):not(.done) .find{bottom:calc(48px + env(safe-area-inset-bottom,0px))}.ways a{font:inherit;font-weight:300;font-size:13px;letter-spacing:.28em;text-transform:lowercase;color:var(--dim,#9c8a7c);text-decoration:none;padding:12px 16px;min-height:44px;display:inline-flex;align-items:center}/* 身体不动：大小、位置从头到尾一样；字不被身体挡（2026-12-27，先在溪在哪里上试定） */body .body,body.a3 .body{height:50svh!important;transition:filter 3.2s ease}body .find,body.a3 .find{top:62svh;padding-top:2.2em;background:linear-gradient(to bottom,rgba(56,26,23,0) 0,rgba(56,26,23,.78) 2.2em,rgba(56,26,23,.88) 100%)}@media (max-height:700px){body .body,body.a3 .body{height:47svh!important}body .find,body.a3 .find{top:59svh}}/* 2026-12-28：字可以盖过身体一点，盖住的地方要看得清（底下一层渐深的底色） */
+/* 排次序：五列竖排代替八泉的部位词（2026-12-28） */
+.top{height:calc(22svh + env(safe-area-inset-top,0px))}
+#ord{display:flex;flex-direction:row-reverse;justify-content:center;gap:12px;opacity:0;transition:opacity 1.4s ease}
+body:not(.idle) #ord{opacity:1}
+#ord button{padding:4px 3px;letter-spacing:0;text-transform:none;color:var(--ink);display:flex;flex-direction:row-reverse;gap:4px;align-items:flex-start;transition:opacity 1.2s,transform .3s}
+#ord .z{writing-mode:vertical-rl;font-family:var(--body);font-size:19px;letter-spacing:.3em;line-height:1;opacity:.85}
+#ord .e{writing-mode:vertical-rl;font-size:9.5px;letter-spacing:.1em;line-height:1;opacity:.55;margin-top:3px}
+#ord button.done{opacity:.3}
+#ord button.no{animation:no .5s}
+#ord button.now{opacity:1}
+@keyframes no{0%,100%{transform:none}35%{transform:translateY(-3px)}70%{transform:translateY(2px)}}
+#nm{position:fixed;left:0;right:0;top:calc(23svh + env(safe-area-inset-top,0px));text-align:center;z-index:4;text-shadow:0 0 8px rgba(56,26,23,.9)}
+body .body,body.a3 .body{height:46svh!important}
+body.done .name{opacity:1}
+#nm .w{display:block;font-size:26px;letter-spacing:.14em;margin-right:-.14em;line-height:1.2;color:var(--glow)}
+#nm .we{display:block;font-size:13px;color:var(--dim);letter-spacing:.04em;margin:4px 0 10px}
+@media (max-height:700px){body .body,body.a3 .body{height:43svh!important}}
+</style>
+</head>
+<body class="idle">
+<div class="stage">
+  <div class="top"><div id="ord" aria-label="Tap the five stations in the order the book gives them"></div></div>
+  <div class="body" id="bd">
+    <img src="eight-springs-portrait.jpg?v=7" alt="一个身体，肾经《本輸》五站的位置会亮起来（位置是示意，不是量出来的）">
+    <div class="l2" data-i="0"></div><div class="l2" data-i="1"></div><div class="l2" data-i="2"></div><div class="l2" data-i="3"></div><div class="l2" data-i="4"></div>
+  </div>
+</div>
+<div class="name" id="nm"></div>
+<div class="find" id="fd"><p class="im" lang="en" id="imw"><span id="im"></span><sup>*</sup></p><p class="imb" lang="en" id="imb">* The classical texts do not say this. It is our reading of the characters, not the reason for the name.</p><div class="h" id="fh"></div><p id="fp"></p></div>
+<div class="start">
+  <div class="t zh">五站的次序<small lang="en">The order of the five stations</small></div>
+  <div class="how"><span class="zh">照《本輸》的次序点</span><span lang="en">in the order of the Benshu</span></div>
+</div>
+<div class="go"><button id="go">begin</button></div>
+<div class="again"><button id="ag">again</button><a class="fo" href="index.html#open">forest</a><a class="fo" href="kidney-channel-benshu.html">listen</a><a class="fo" href="journal-kidney-channel-benshu-made.html">read</a></div>
+<div class="foot"><a href="kidney-channel-benshu.html">足少陰 · Kidney Channel · 《本輸》</a> · 位置是示意，准的位置看林子里的找法 · positions are drawn for the eye; the way to find each is in the forest</div>
+<nav class="ways"><a href="kidney-channel-benshu.html">listen</a><a href="journal-kidney-channel-benshu-made.html">read</a></nav>
+<script>
+{
+const S=[["湧泉", "Yongquan", "湧 surge · 泉 spring", "KI1", "Kidney channel · 足少陰", "坐在地上，双手抱膝。脚趾像手指一样往内卷，足心里那个窝，差不多就是湧泉。", "Sit on the floor. Hug your knees. Curl your toes in, the way you curl your fingers. Find the hollow in the centre of your sole. That is roughly Yongquan.", "Where your sole meets the ground, water from deep in the earth comes up by itself.", "liuhen-yongquan.html", "出于湧泉", "emerges at Yǒngquán", [[0, 0.55], [0.75, 0.55]], "足心", "sole centre"], ["然谷", "Rangu", "然 burning · 谷 valley", "KI2", "Kidney channel · 足少陰", "翘二郎腿。在翘起那只脚的踝骨前下方，用大拇指摸到一块凸出来的大骨头，非常明显。从它往大脚趾和脚心的方向稍稍一摸，沿着骨头有一个窝。差不多就是然谷。", "Sit and cross one leg over the other. Use your thumb on the raised foot. Find the large bone that sticks out in front of and below the anklebone. Notice how clearly it stands out. Feel from it a little towards the big toe and the sole. Follow the bone to a hollow. That is roughly Rangu.", "A valley where the water runs and a fire burns beneath.", "liuhen-rangu.html", "溜于然谷", "flows to Rángǔ", [[0, 1.9]], "足弓内侧", "inner arch"], ["太谿", "Taixi", "太 great · 谿 streambed", "KI3", "Kidney channel · 足少陰", "跷二郎腿坐着，用对侧手的中指，摸脚后跟上方的内侧，有一个窝。差不多就是太谿。", "Sit and cross one leg over the other. Use the middle finger of the opposite hand. Touch just above the heel, on the inner side. There is a hollow. That is roughly Taixi.", "A great streambed, behind the inner ankle.", "liuhen-taixi.html", "注于大谿", "pours into Dàxī", [[0, 0.4], [0.5, 0.4], [1.0, 0.4]], "脚踝内侧后", "behind inner ankle"], ["復溜", "Fuliu", "", "KI7", "Kidney channel · 足少陰", "用大拇指，从脚踝内侧凸出来的那块大骨头往上摸，大约三根手指宽的地方，有一个窝，按下去有点酸。差不多就是復溜。", "", "", "liuhen-fuliu.html", "行于復留", "proceeds to Fùliú", [[0, 0.45], [1.45, 0.45]], "内踝上三指", "three fingers above the inner anklebone"], ["陰谷", "Yingu", "陰 shade · 谷 valley", "KI10", "Kidney channel · 足少陰", "腿弯着。用对侧手的中指，卡在膝盖内侧两条筋当中。腿一屈一伸，指头底下是一个窝，差不多一个指头大。差不多就是陰谷。", "Bend your knee. Place the middle finger of the opposite hand between the two cords on the inner side of the knee. Bend and straighten the leg. Under the fingertip is a hollow, about one finger wide. That is roughly Yingu.", "A valley on the shaded side, where the knee folds.", "liuhen-yingu.html", "入于陰谷", "enters Yīngǔ", [[0, 0.9], [1.05, 0.3], [1.45, 0.3]], "膝内两筋间", "between inner knee cords"]];
+const $=id=>document.getElementById(id),B=document.body,L=[...document.querySelectorAll('.l2')],box=$('ord');
+const EN=/[?&]lang=en\b/.test(location.search)||(!/[?&]lang=zh\b/.test(location.search)&&!/^zh/i.test(navigator.language||''));
+const FH=EN?'One person found it this way:':'有一个人是这样找到的：';
+const SR=44100,TAIL=4.5,SLOT=4.2;const A0={g:1,br:1,vib:1,gl:.24,acc:0,sw:0};
+function bow(buf,notes,gain){let ph=0;const n=buf.length,H=[1,.42,.22,.12,.06,.03],ease=u=>u<=0?0:u>=1?1:.5-.5*Math.cos(Math.PI*u);
+  for(let j=0;j<n;j++){const t=j/SR;let k=-1;for(let q=0;q<notes.length;q++)if(t>=notes[q].at)k=q;if(k<0)continue;
+    const N=notes[k],dt=t-N.at,stop=N.at+N.dur;if(t>stop)continue;
+    const A=N.a||{g:1,br:1,vib:1,gl:.24,acc:0,sw:0},prev=k>0?notes[k-1].f:N.f*.985,base=prev+(N.f-prev)*ease(dt/A.gl);
+    const f=base*(1+ease((dt-.5)/.8)*.0045*A.vib/Math.sqrt(Math.max(1,N.f/220))*Math.sin(6.2832*5.2*t));ph+=6.2832*f/SR;
+    const u=Math.min(1,dt/Math.max(.4,N.dur));const swell=(k===0||N.solo?ease(dt/(.5+A.sw)):1)*(1+A.acc*Math.exp(-dt/.22))*(.82+.18*Math.sin(Math.PI*Math.min(1,u*1.1)));
+    const tail=(k===notes.length-1||N.solo)?Math.min(1,(stop-t)/(N.solo?.6:2.2)):1;
+    const r=Math.max(1,N.f/220),soft=Math.pow(r,-.6);let v=0;for(let h=0;h<H.length;h++)v+=H[h]*Math.pow(A.br,h)*Math.pow(r,-1.6*h)*Math.sin(ph*(h+1));
+    const g0=k>0&&!N.solo?((notes[k-1].a||{g:1}).g):A.g,gNow=g0+(A.g-g0)*ease(dt/.6);buf[j]+=v*gain*gNow*swell*tail*soft}}
+/* 隔着水听：声音先变远（高音被水面和空气吃掉一点），再在湖面上散开，左右两边各自回响，尾巴拖得很长 */
+function lp(x,fc){const a=1-Math.exp(-6.2832*fc/SR);let y=0;const o=new Float32Array(x.length);for(let i=0;i<x.length;i++){y+=a*(x[i]-y);o[i]=y}return o}
+function hall(x,sp){const o=new Float32Array(x.length),pre=Math.floor(.05*SR),C=[1116,1188,1277,1356,1422,1491,1557,1617],A=[556,441,341,225];
+  C.forEach(c=>{const n=c+sp,b=new Float32Array(n);let k=0,z=0;for(let i=0;i<x.length;i++){const y=b[k];z=y*.45+z*.55;b[k]=(i>=pre?x[i-pre]:0)*.015+z*.76;o[i]+=y;k=(k+1)%n}});
+  A.forEach(a=>{const n=a+sp,b=new Float32Array(n);let k=0;for(let i=0;i<o.length;i++){const bv=b[k];b[k]=o[i]+bv*.5;o[i]=bv-o[i];k=(k+1)%n}});
+  return o}
+function far(x){const d=lp(lp(x,2000),2000),L=hall(d,0),R=hall(d,23);
+  const l=new Float32Array(x.length),r=new Float32Array(x.length);for(let i=0;i<x.length;i++){l[i]=d[i]*.6+L[i]*.8;r[i]=d[i]*.6+R[i]*.8}
+  let m=0;for(let i=0;i<x.length;i++)m=Math.max(m,Math.abs(l[i]),Math.abs(r[i]));const k=m>0?.8/m:1;for(let i=0;i<x.length;i++){l[i]*=k;r[i]*=k}return[l,r]}
+function wav([L,R]){const n=L.length,b=new ArrayBuffer(44+n*4),d=new DataView(b),w=(o,s)=>{for(let i=0;i<s.length;i++)d.setUint8(o+i,s.charCodeAt(i))};
+  w(0,'RIFF');d.setUint32(4,36+n*4,true);w(8,'WAVE');w(12,'fmt ');d.setUint32(16,16,true);d.setUint16(20,1,true);d.setUint16(22,2,true);
+  d.setUint32(24,SR,true);d.setUint32(28,SR*4,true);d.setUint16(32,4,true);d.setUint16(34,16,true);w(36,'data');d.setUint32(40,n*4,true);
+  for(let i=0;i<n;i++){d.setInt16(44+i*4,Math.max(-1,Math.min(1,L[i]))*32000,true);d.setInt16(46+i*4,Math.max(-1,Math.min(1,R[i]))*32000,true)}
+  return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))}
+
+let single=null,piece=null;
+function build(){if(single)return;single=S.map(x=>{const b=new Float32Array(Math.ceil((SLOT+TAIL)*SR));x[11].forEach(([a,d])=>bow(b,[{at:a,dur:d,f:164.81,solo:1,a:A0}],.07));return new Audio(wav(far(b)))});
+  const w=new Float32Array(Math.ceil((5*SLOT+TAIL)*SR));S.forEach((x,i)=>x[11].forEach(([a,d])=>bow(w,[{at:i*SLOT+a,dur:d,f:164.81,solo:1,a:A0}],.07)));piece=new Audio(wav(far(w)))}
+let T=[];function clearT(){T.forEach(clearTimeout);T=[]}
+function nmLink(i){return '<a class="pl" href="'+S[i][8]+'#open" target="_blank" rel="noopener">'+S[i][0]+'</a>'}
+let next=0,order=[];
+function shuffle(){const o=[0,1,2,3,4];do{for(let i=4;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}}while(o[0]===0);return o}
+function lay(o){box.innerHTML='';o.forEach(i=>{const b=document.createElement('button');b.type='button';b.dataset.k=i;b.innerHTML='<span class="z">'+S[i][9]+'</span><span class="e" lang="en">'+S[i][10]+'</span>';box.appendChild(b)})}
+function full(){B.classList.add('a2','a3')}
+function answer(i){clearT();const s=S[i];B.classList.remove('a2','a3');
+  $('nm').innerHTML='<span class="w zh">'+s[12]+'</span><span class="we" lang="en">'+s[13]+'</span>'+nmLink(i)+'<span class="l" lang="en">'+s[1]+' · '+s[3]+'</span>'+(s[2]?'<span class="g" lang="en">'+s[2]+'</span>':'')+'<span class="c" lang="en">'+s[4]+'</span>';
+  $('im').textContent=s[7];$('imw').hidden=!s[7];$('imb').hidden=!s[7];$('fh').textContent=FH;
+  const useEn=EN&&s[6];$('fp').textContent=useEn?s[6]:s[5];$('fp').lang=useEn?'en':'zh-Hans';
+  L[i].classList.add('on');B.classList.add('a');
+  try{single.forEach(a=>a.pause());single[i].currentTime=0;single[i].play().catch(()=>{})}catch(e){}
+  T.push(setTimeout(()=>B.classList.add('a2'),3000));T.push(setTimeout(full,6500))}
+function finish(){T.push(setTimeout(()=>{clearT();B.classList.remove('a','a2','a3');$('nm').innerHTML='<span class="end">五站都在这里。<span lang="en" style="display:block">All five stations are here.</span></span>';
+  [...box.children].sort((p,q)=>p.dataset.k-q.dataset.k).forEach(c=>{c.classList.remove('done');box.appendChild(c)});
+  L.forEach(l=>l.classList.add('on'));B.classList.add('done');
+  /* 一轮做完，放一遍曲子：哪一站在响，哪一列就亮 */
+  try{piece.currentTime=0;piece.play().catch(()=>{});[...box.children].forEach((c,i)=>{T.push(setTimeout(()=>{[...box.children].forEach(x=>x.classList.remove('now'));c.classList.add('now')},i*SLOT*1000))});T.push(setTimeout(()=>[...box.children].forEach(x=>x.classList.remove('now')),5*SLOT*1000+1500))}catch(e){}},7000))}
+function begin(){B.classList.remove('idle','done','a','a2','a3');$('nm').innerHTML='';L.forEach(l=>l.classList.remove('on'));next=0;order=shuffle();lay(order);B.classList.add('q');try{build()}catch(e){}}
+box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||B.classList.contains('done')||b.classList.contains('done'))return;const i=+b.dataset.k;
+  if(i!==next){b.classList.remove('no');void b.offsetWidth;b.classList.add('no');return}
+  b.classList.add('done');answer(i);next++;if(next===5)finish()});
+$('go').addEventListener('click',begin);$('ag').addEventListener('click',()=>{try{piece&&piece.pause()}catch(e){}clearT();begin()});
+document.addEventListener('click',e=>{if(e.target.closest('a,button'))return;if(B.classList.contains('idle'))begin()});
+setTimeout(()=>{try{build()}catch(e){}},1200);
+window._p={get next(){return next},get order(){return order}};
+}
+</script>
+</body>
+</html>
