@@ -102,7 +102,7 @@ function full(){clearT();B.classList.add('a2','a3');phase='a'}
 function answer(){const i=order[k],s=S[i];B.classList.remove('q');$('nm').innerHTML=s[0]+'<span class="l" lang="en">'+s[1]+' · '+s[4]+'</span><span class="g" lang="en">'+G[i]+'</span><span class="c" lang="en">'+s[5]+'</span>';$('im').textContent=IM[i];$('fh').textContent=FH;$('fp').textContent=EN?s[7]:s[6];$('fp').lang=EN?'en':'zh-Hans';L[i].classList.add('on');B.classList.add('a');phase='a1';T.push(setTimeout(()=>B.classList.add('a2'),3000));T.push(setTimeout(full,6500))}
 function finish(){clearT();B.classList.remove('q','a','a2','a3');$('w').textContent='';$('we').textContent='';setTimeout(()=>{L.forEach(l=>l.classList.add('on'));B.classList.add('done');phase='done'},700)}
 function begin(){T.push(setTimeout(()=>{try{mbuild()}catch(e){}},2500));B.classList.remove('idle','done');order=shuffle([0,1,2,3,4,5,6,7]);k=0;ask()}
-document.addEventListener('click',e=>{if(e.target.closest('a,button'))return;if(phase==='q')answer();else if(phase==='a1')full();else if(phase==='a'){k++;if(k<8)ask();else finish()}});
+document.addEventListener('click',e=>{if(e.target.closest('a,button'))return;if(B.classList.contains('idle')){begin();return}/* 2026-12-28 开始页点哪里都能开始 */if(phase==='q')answer();else if(phase==='a1')full();else if(phase==='a'){k++;if(k<8)ask();else finish()}});
 
 
 

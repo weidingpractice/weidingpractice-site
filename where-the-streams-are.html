@@ -96,7 +96,7 @@ function answer(){const i=order[k],s=S[i];B.classList.remove('q');$('nm').innerH
 /* 一轮做完：六个谿从脚往上一个一个亮，全亮后身体再亮一点，然后出字（同谷） */
 function finish(){clearT();B.classList.remove('q','a','a2','a3');$('w').textContent='';$('we').textContent='';L.forEach((l,j)=>T.push(setTimeout(()=>l.classList.add('on'),700+j*650)));T.push(setTimeout(()=>{B.classList.add('all')},700+6*650+400));T.push(setTimeout(()=>{B.classList.add('done');phase='done'},700+6*650+1600))}
 function begin(){T.push(setTimeout(()=>{try{mbuild()}catch(e){}},2500));B.classList.remove('idle','done','all');order=shuffle([0,1,2,3,4,5]);k=0;ask()}
-document.addEventListener('click',e=>{if(e.target.closest('a,button'))return;if(phase==='q')answer();else if(phase==='a1')full();else if(phase==='a'){k++;if(k<6)ask();else finish()}});
+document.addEventListener('click',e=>{if(e.target.closest('a,button'))return;if(B.classList.contains('idle')){begin();return}/* 2026-12-28 开始页点哪里都能开始 */if(phase==='q')answer();else if(phase==='a1')full();else if(phase==='a'){k++;if(k<6)ask();else finish()}});
 
 
 
