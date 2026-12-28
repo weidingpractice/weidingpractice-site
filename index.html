@@ -352,7 +352,7 @@ const PART = {'KI7':['内踝上三指','three fingers above the inner anklebone'
 const partEn = () => PART[D.id] ? ' · ' + PART[D.id][1] : '', partZh = () => PART[D.id] ? ' · ' + PART[D.id][0] : '';
 /* 组的总表（2026-12-27 07:57–07:59 定架构）：卡片上凡是说到这一组的地方（英文逐字、底下「八泉 →」「十谷 →」）都从这里取链接；加一组＝加一行。
    eight-springs.html 是给 Austin 的那一页（/austin 跳过去），在系统外面，冻住不动；林子不链它。 */
-/* 作品不是按字分的组：肾经《本輸》一图，五站卡片底下各一行入口（owner 2026-12-28 17:50 选） */
+/* 作品不是按字分的组：肾经《本輸》一图，五站卡片底下各一行入口（2026-12-28 定） */
 const WORKS = [{ids: ['KI1', 'KI2', 'KI3', 'KI7', 'KI10'], u: 'kidney-channel-benshu.html', zh: '足少陰 · 《本輸》', en: 'Kidney Channel · Benshu'}];
 const workHtml = () => WORKS.filter(w => w.ids.includes(D.id)).map(w => '<p class="nt' + (EN ? ' en' : '') + '"><a class="ntw" href="' + w.u + '">' + esc(T(w.zh, w.en)) + ' →</a></p>').join('');
 const GROUPS = {'泉': {u: 'springs.html', zh: '八泉', en: 'Eight Springs'}, '谷': {u: 'ten-valleys.html', zh: '十谷', en: 'Ten Valleys'}, '谿': {u: 'six-streams.html', zh: '六谿', en: 'Six Streams'}};
