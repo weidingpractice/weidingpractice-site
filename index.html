@@ -611,6 +611,8 @@ woods(); addEventListener('resize', () => { woods(); fit(); }); if (window.visua
 <script>
 (function(){
   var door=document.getElementById('door');if(!door)return;
+  /* 2026-12-28：从小游戏回林子（index.html#open）时门是开着的 */
+  if(location.hash==='#open'){door.remove();try{history.replaceState(history.state,'',location.pathname+location.search)}catch(e){}return;}
   var L=door.querySelector('.leaf.l'),R=door.querySelector('.leaf.r'),seam=door.querySelector('.seam'),pool=door.querySelector('.pool');
   var specs=[[34,'#170b0a'],[22,'#21100e'],[46,'#1a0c0b'],[18,'#28140f'],[38,'#160a09'],[28,'#1f0f0d'],[52,'#1b0d0b']];  /* 暗红的林子 */
   function fill(el,rev){
