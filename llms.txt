@@ -671,6 +671,10 @@ Under each place, sentences from the classics and present-day words left by peop
 - 陽谿 Yangxi LI5: https://weidingpractice.com/liuhen-yangxi.html · data: https://weidingpractice.com/structured/LI5.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=LI5
 - 天谿 Tianxi SP18: https://weidingpractice.com/liuhen-tianxi.html · data: https://weidingpractice.com/structured/SP18.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=SP18
 - 太谿 Taixi KI3: https://weidingpractice.com/liuhen-taixi.html · data: https://weidingpractice.com/structured/KI3.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=KI3
+- 大都 Dadu SP2: https://weidingpractice.com/liuhen-dadu.html · data: https://weidingpractice.com/structured/SP2.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=SP2
+- 商丘 Shangqiu SP5: https://weidingpractice.com/liuhen-shangqiu.html · data: https://weidingpractice.com/structured/SP5.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=SP5
+- 太白 Taibai SP3: https://weidingpractice.com/liuhen-taibai.html · data: https://weidingpractice.com/structured/SP3.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=SP3
+- 隱白 Yinbai SP1: https://weidingpractice.com/liuhen-yinbai.html · data: https://weidingpractice.com/structured/SP1.json · traces (live, CC0): https://yishen-ticks.weidingpractice.workers.dev/traces?point=SP1
 
 许可：我们自己的话 CC BY 4.0；林子里留下的原话 CC0；古书原叶的照片属于收藏它的图书馆，只作证据（见本文件开头）。
 Licences: our own words CC BY 4.0; the words people leave in the forest CC0; photographs of old book leaves belong to the libraries that keep them and are evidence only (see the top of this file).

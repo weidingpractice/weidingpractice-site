@@ -1,0 +1,88 @@
+{
+ "schema_version": "point/0.2",
+ "id": "SP5",
+ "type": "point",
+ "names": {
+  "zh": "商丘",
+  "trad": "商丘",
+  "pinyin": "Shangqiu"
+ },
+ "license": {
+  "traces": "CC0-1.0",
+  "site_text": "CC-BY-4.0",
+  "classical_text": "公有领域",
+  "leaf_images": "各收藏馆条款"
+ },
+ "finding_paths": [
+  {
+   "id": "SQBF1",
+   "text": "脚踝内侧凸出来的那块大骨头下面，靠脚背那一侧，有一个窝。",
+   "origin": "只说在哪里；一个人的手在这里确认过有一个窝",
+   "shown_first": true
+  }
+ ],
+ "finding_paths_not_on_site": [
+  {
+   "id": "国标",
+   "why": "GB/T 12346—2021 的定位原文；国标文本受著作权保护，因版权限制不公开，原文和条号后台留档"
+  }
+ ],
+ "here": {
+  "arrangement": "同一个地方：古书的句子和今人的原话并排摆放，不互相解释。古书带出处、版本、页码、等级；痕迹是原话，不分类。",
+  "classical": [
+   {
+    "id": "SQB-01",
+    "text": "商丘内踝之下陷者之中也",
+    "punctuated": "商丘，内踝之下，陷者之中也。",
+    "punctuation": "标点是我们加的，原叶无标点",
+    "source": {
+     "book": "《灵枢》",
+     "chapter": "本輸第二",
+     "base_text": "元刻《新刊黄帝内经灵枢》",
+     "page": "第1册第9张左叶",
+     "page_note": "这是扫描件页序，不是原书叶码",
+     "grade": "A",
+     "grade_level": "verbatim",
+     "grade_label": "逐字照录 A",
+     "glyph_pending": false,
+     "note": "「丘」原叶少一笔，录作「丘」",
+     "leaf_image": "yuanye/lingshu-yuan-1-09.jpg",
+     "frame_percent": [
+      [
+       30.6,
+       61.9,
+       33.8,
+       89.6
+      ],
+      [
+       27.5,
+       7.0,
+       30.9,
+       17.7
+      ]
+     ],
+     "held": "中国国家图书馆藏 元刻《新刊黄帝内经灵枢》（胡氏古林书堂刻），影像来自 Wikimedia Commons／archive.org（NLC892-412004000772-383329，公有领域）",
+     "scan_url": "https://archive.org/details/nlc-892-412004000772-383329/page/n8"
+    }
+   }
+  ],
+  "traces": []
+ },
+ "traces_live": "https://yishen-ticks.weidingpractice.workers.dev/traces?point=SP5",
+ "grades": {
+  "A": "对过原叶。字形分三级，不合并，所有穴位对象统一：grade_level＝verbatim（逐字照录 A：每个字都能看清、确认原叶字形，页面字形与原叶一致）／recognizable_but_ink_unclear（内容 A，字可辨但墨迹不清，字形未逐笔核：知道是哪个字，但原叶墨断、半字或草写）／indistinguishable（内容 A，字形待核：分不清是哪个字，保留现写法不猜）；grade_label 是中文显示句；glyph_pending 只在 indistinguishable 时为 true；note 写是哪个字、怎么不清",
+  "B": "二手录文，未对原叶"
+ },
+ "explicitly_not_claimed": "记录的是古书原文和身体上的一个地方；不主张穴位实体存在，不推导疗效；这里只说在哪里，那个地方是不是古书说的商丘不确定；同一块骨头正下方还有一个窝，不是这里说的这一个",
+ "channel": [
+  {
+   "zh": "足太陰",
+   "en": "Spleen channel"
+  }
+ ],
+ "channel_source": {
+  "text": "《针灸甲乙经》四库全书本（浙江大学图书馆藏，archive.org 06049929.cn）卷三·足太陰及股凡二十二穴第三十，扫描件第 102 页（商丘條「足太隂脈之所行也」）",
+  "grade": "A",
+  "note": "经名照《甲乙經》：这一句自己写的「之會」，否则所在篇名；篇名在原叶上看过"
+ }
+}
